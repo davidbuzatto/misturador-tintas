@@ -55,21 +55,21 @@ if ('serviceWorker' in navigator && window.isSecureContext) addEventListener('lo
     <h2 id="h-mix" data-i18n="card.mix">1 · Mistura</h2>
     <p class="muted help" data-i18n="mix.help"></p>
     <div class="row" style="margin-bottom:6px">
-      <label class="muted"><span data-i18n="mix.set.label">tintas</span> <select id="ingSet" data-i18n-title="mix.set.title"></select></label>
+      <label class="muted"><span data-i18n="mix.set.label">Tintas</span> <select id="ingSet" data-i18n-title="mix.set.title"></select></label>
       <span class="muted" id="ingSetInfo"></span>
     </div>
     <div id="ings"></div>
     <div class="row" style="margin-top:10px">
-      <button class="pri" id="btnAdd" data-i18n="mix.add">+ adicionar tinta</button>
+      <button class="pri" id="btnAdd" data-i18n="mix.add">+ Adicionar tinta</button>
       <button id="btnNorm" data-i18n="mix.norm" data-i18n-title="mix.norm.title">normalizar 100%</button>
-      <button id="btnClear" data-i18n="mix.clear">limpar</button>
+      <button id="btnClear" data-i18n="mix.clear">Limpar</button>
       <span style="flex:1"></span>
-      <label class="muted"><span data-i18n="mix.total">total</span> <input type="number" id="total" min="0.5" step="0.5" value="10" style="width:70px" data-i18n-title="mix.total.title"> ml</label>
+      <label class="muted"><span data-i18n="mix.total">Total</span> <input type="number" id="total" min="0.5" step="0.5" value="10" style="width:70px" data-i18n-title="mix.total.title"> ml</label>
     </div>
     <div class="muted" id="sumInfo" style="margin-top:6px" aria-live="polite"></div>
     <details style="margin-top:8px"><summary data-i18n="mix.model.summary">Modelo de mistura e força de tingimento</summary>
       <div style="margin-top:8px" class="row">
-        <label><span data-i18n="mix.model.label">modelo</span>
+        <label><span data-i18n="mix.model.label">Modelo</span>
           <select id="model">
             <option value="km" data-i18n="model.km"></option>
             <option value="kmeq" data-i18n="model.kmeq"></option>
@@ -88,7 +88,7 @@ if ('serviceWorker' in navigator && window.isSecureContext) addEventListener('lo
     <p class="muted help" data-i18n="target.help"></p>
     <div class="tabs" id="tgtTabs"></div>
     <div class="tabs sub" id="tgtLines" style="display:none"></div>
-    <div class="row" style="margin-bottom:8px"><input type="text" id="tgtSearch" data-i18n-placeholder="target.search" data-i18n-aria-label="target.search" style="flex:1;min-width:140px"><label class="muted"><input type="checkbox" id="tgtFinish"> <span data-i18n="target.showFinish">mostrar acabamento</span></label><span id="freeBox" style="display:none"><input type="color" id="freeColor" value="#808080" data-i18n-aria-label="target.free.color"> <input type="text" id="freeHex" value="#808080" style="width:90px" data-i18n-aria-label="target.free.hex"></span></div>
+    <div class="row" style="margin-bottom:8px"><input type="text" id="tgtSearch" data-i18n-placeholder="target.search" data-i18n-aria-label="target.search" style="flex:1;min-width:140px"><label class="muted"><input type="checkbox" id="tgtFinish"> <span data-i18n="target.showFinish">Mostrar acabamento</span></label><span id="freeBox" style="display:none"><input type="color" id="freeColor" value="#808080" data-i18n-aria-label="target.free.color"> <input type="text" id="freeHex" value="#808080" style="width:90px" data-i18n-aria-label="target.free.hex"></span></div>
     <div class="grid" id="tgtGrid"></div>
   </section>
 
@@ -99,13 +99,13 @@ if ('serviceWorker' in navigator && window.isSecureContext) addEventListener('lo
         <div class="big"><div id="bigT"></div><div id="bigM"></div></div>
         <div class="cap"><span id="capT"></span><span id="capM"></span></div>
         <div class="row" style="margin-top:10px"><span class="de" id="deVal">–</span><span id="deTxt" class="muted"></span></div>
-        <div class="row" style="margin-top:10px"><button id="btnSave" class="pri" data-i18n="result.save">salvar receita</button><button id="btnSug" data-i18n="result.suggest">sugerir mistura automática</button>
-          <label class="muted"><span data-i18n="result.upto">até</span> <select id="maxN"><option>1</option><option>2</option><option selected>3</option><option>4</option></select> <span data-i18n="result.paints">tintas</span></label>
-          <label class="muted"><input type="checkbox" id="onlyOwn"> <span data-i18n="result.onlyOwn">só as que tenho</span></label></div>
+        <div class="row" style="margin-top:10px"><button id="btnSave" class="pri" data-i18n="result.save">Salvar receita</button><button id="btnSug" data-i18n="result.suggest">Sugerir mistura automática</button>
+          <label class="muted"><span data-i18n="result.upto">Até</span> <select id="maxN"><option>1</option><option>2</option><option selected>3</option><option>4</option></select> <span data-i18n="result.paints">tintas</span></label>
+          <label class="muted"><input type="checkbox" id="onlyOwn"> <span data-i18n="result.onlyOwn">Só as que tenho</span></label></div>
         <div id="sugOut" aria-live="polite"></div>
       </div>
       <div>
-        <table><thead><tr><th data-i18n="result.col.model">modelo</th><th data-i18n="result.col.color">cor</th><th data-i18n="result.col.de">ΔE00</th></tr></thead><tbody id="cmp"></tbody></table>
+        <table><thead><tr><th data-i18n="result.col.model">Modelo</th><th data-i18n="result.col.color">Cor</th><th data-i18n="result.col.de">ΔE00</th></tr></thead><tbody id="cmp"></tbody></table>
         <p class="muted" style="margin-top:8px" data-i18n-html="result.scale"></p>
         <div class="warn" data-i18n="result.warn"></div>
       </div>
@@ -115,7 +115,7 @@ if ('serviceWorker' in navigator && window.isSecureContext) addEventListener('lo
   <section class="card full" id="eqSec" aria-labelledby="h-eq">
     <h2 id="h-eq" data-i18n="card.equiv">4 · Equivalentes em outras marcas</h2>
     <div class="row" style="margin-bottom:8px">
-      <label class="muted"><span data-i18n="eq.from">a partir da</span>
+      <label class="muted"><span data-i18n="eq.from">A partir da</span>
         <select id="eqFrom"><option value="target" data-i18n="eq.from.target"></option><option value="mix" data-i18n="eq.from.mix"></option></select>
       </label>
       <span class="muted" id="eqInfo"></span>
@@ -145,15 +145,15 @@ if ('serviceWorker' in navigator && window.isSecureContext) addEventListener('lo
 </main>
 
 <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle"><div class="box">
-  <div class="row"><b style="flex:1" id="mTitle"></b><button class="ajuda" id="pHelpBtn" aria-expanded="false" aria-controls="pHelp" data-i18n-title="common.helpOwn" data-i18n-aria-label="common.helpOwn">?</button><button id="mClose" data-i18n="common.close">fechar</button></div>
-  <div class="row" style="margin:8px 0"><input type="text" id="pSearch" data-i18n-placeholder="picker.search" data-i18n-aria-label="picker.search" style="flex:1"><label class="muted"><input type="checkbox" id="pOwn"> <span data-i18n="result.onlyOwn">só as que tenho</span></label></div>
+  <div class="row"><b style="flex:1" id="mTitle"></b><button class="ajuda" id="pHelpBtn" aria-expanded="false" aria-controls="pHelp" data-i18n-title="common.helpOwn" data-i18n-aria-label="common.helpOwn">?</button><button id="mClose" data-i18n="common.close">Fechar</button></div>
+  <div class="row" style="margin:8px 0"><input type="text" id="pSearch" data-i18n-placeholder="picker.search" data-i18n-aria-label="picker.search" style="flex:1"><label class="muted"><input type="checkbox" id="pOwn"> <span data-i18n="result.onlyOwn">Só as que tenho</span></label></div>
   <p class="dica" id="pHelp" hidden data-i18n="picker.help"></p>
   <div class="row" style="margin:0 0 8px"><button class="sm" id="pMarkAll"></button><button class="sm" id="pUnmarkAll"></button><span class="muted" id="pOwnCount" aria-live="polite"></span></div>
   <div class="grid" id="pGrid" style="max-height:60vh"></div>
 </div></div>
 
 <div class="modal" id="catModal" role="dialog" aria-modal="true" aria-labelledby="catTitle"><div class="box wide">
-  <div class="row"><b style="flex:1" id="catTitle" data-i18n="cat.title">Catálogo completo</b><button class="ajuda" id="catHelpBtn" aria-expanded="false" aria-controls="catHelp" data-i18n-title="common.helpOwn" data-i18n-aria-label="common.helpOwn">?</button><button id="catClose" data-i18n="common.close">fechar</button></div>
+  <div class="row"><b style="flex:1" id="catTitle" data-i18n="cat.title">Catálogo completo</b><button class="ajuda" id="catHelpBtn" aria-expanded="false" aria-controls="catHelp" data-i18n-title="common.helpOwn" data-i18n-aria-label="common.helpOwn">?</button><button id="catClose" data-i18n="common.close">Fechar</button></div>
   <p class="dica" id="catHelp" hidden data-i18n="own.help"></p>
   <p class="muted" style="margin:6px 0" data-i18n="cat.help"></p>
   <div class="tabs" id="catTabs" role="group" data-i18n-aria-label="cat.tabs"></div>

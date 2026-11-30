@@ -27,21 +27,21 @@ faz a previsão chegar perto do que acontece na bancada. JavaScript puro, módul
 No topo da página há o guia **"Como usar, passo a passo"**, com um exemplo completo (reproduzir a Tamiya XF-18) e o botão **"Fazer o exemplo para mim"**, que executa os primeiros passos na tela. Em resumo:
 
 1. Em **1 · Mistura**, escolha a marca e a linha das tintas que você tem (cada receita usa uma linha só) e adicione
-   tintas com "adicionar tinta".
+   tintas com "Adicionar tinta".
 2. Em **2 · Cor-alvo**, escolha a cor que quer reproduzir (abas por marca; "Livre" aceita qualquer cor).
-3. Em **3 · Resultado**, veja a cor calculada e o ΔE. Use "sugerir mistura automática" para o app procurar a receita.
+3. Em **3 · Resultado**, veja a cor calculada e o ΔE. Use "Sugerir mistura automática" para o app procurar a receita.
 4. Em **4 · Equivalentes**, veja as tintas mais parecidas em outras marcas.
 5. Salve a receita e, depois de misturar de verdade, registre a "cor obtida".
 
 Na primeira visita o app abre limpo (sem mistura nem receitas, com a Tamiya X-2 White como cor-alvo) e o guia começa fechado. Os dados ficam só no seu navegador (nada é enviado a servidor algum); o botão **"Restaurar configurações"**, no topo, apaga receitas, "tenho" e preferências e volta ao estado inicial. Atalhos: nos seletores de cor, **Enter** escolhe;
-na janela de tintas, no catálogo completo e nas cores-alvo, a tecla **T** marca "tenho esta tinta" (também botão direito ou toque longo; a borda fica verde e a marca vale em todo o app), **marcar as visíveis** marca de uma vez as tintas filtradas pela busca e **Esc** fecha.
+na janela de tintas, no catálogo completo e nas cores-alvo, a tecla **T** marca "tenho esta tinta" (também botão direito ou toque longo; a borda fica verde e a marca vale em todo o app), **Marcar as visíveis** marca de uma vez as tintas filtradas pela busca e **Esc** fecha.
 
 ## Instalar no celular ou no computador
 
 O app é instalável (PWA) e, depois da primeira visita, funciona sem internet (útil na bancada). No Chrome ou Edge, use
 "Instalar app" no menu (ou o ícone de instalar na barra de endereço); no Android, "Adicionar à tela inicial"; no iPhone
 (Safari), Compartilhar → "Adicionar à Tela de Início". As receitas e as tintas marcadas ficam no armazenamento do
-navegador daquele aparelho, então use "exportar backup" para levá-las de um aparelho a outro. Uma versão nova do app
+navegador daquele aparelho, então use "Exportar backup" para levá-las de um aparelho a outro. Uma versão nova do app
 aparece na abertura seguinte à publicação.
 
 ## Como executar

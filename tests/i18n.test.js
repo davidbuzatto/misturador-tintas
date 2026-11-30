@@ -102,20 +102,20 @@ test('t, tn, has, lineName e setLang', () => {
   assert.deepEqual(IDIOMAS.map(([c]) => c), ['pt-BR', 'en']);
   setLang('pt-BR');
   assert.equal(getLang(), 'pt-BR');
-  assert.equal(t('mix.add'), '+ adicionar tinta');
-  assert.equal(t('mix.sum', { n: 100 }), 'soma das quantidades: 100');
+  assert.equal(t('mix.add'), '+ Adicionar tinta');
+  assert.equal(t('mix.sum', { n: 100 }), 'Soma das quantidades: 100');
   assert.equal(tn('sug.count', 1), '1 tinta');
   assert.equal(tn('sug.count', 3), '3 tintas');
   assert.equal(lineName('Acrylic'), 'Acrílica');
   assert.equal(lineName('Model Air'), 'Model Air'); // nome comercial: igual em todos os idiomas
   setLang('en');
-  assert.equal(t('mix.add'), '+ add paint');
+  assert.equal(t('mix.add'), '+ Add paint');
   assert.equal(tn('sug.count', 1), '1 paint');
   assert.equal(tn('sug.count', 2), '2 paints');
   assert.equal(lineName('Acrylic'), 'Acrylic');
   // chave inexistente devolve a própria chave; marcador sem valor fica como está
   assert.equal(t('nao.existe'), 'nao.existe');
-  assert.equal(t('mix.sum'), 'sum of amounts: {n}');
+  assert.equal(t('mix.sum'), 'Sum of amounts: {n}');
   assert.equal(has('nao.existe'), false);
   // idioma desconhecido volta ao padrão
   assert.equal(setLang('xx'), 'pt-BR');

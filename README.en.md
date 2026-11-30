@@ -29,21 +29,21 @@ The interface is available in Brazilian Portuguese and English (switch it at the
 At the top of the page there is a **"How to use it, step by step"** guide, with a complete example (reproducing Tamiya XF-18) and a **"Do the example for me"** button that performs the first steps on screen. In short:
 
 1. In **1 · Mix**, choose the brand and line of the paints you own (each recipe uses a single line) and add paints with
-   "add paint".
+   "Add paint".
 2. In **2 · Target color**, choose the color to reproduce (one tab per brand; "Free" accepts any color).
-3. In **3 · Result**, see the computed color and the ΔE. Use "suggest an automatic mix" to let the app look for a recipe.
+3. In **3 · Result**, see the computed color and the ΔE. Use "Suggest an automatic mix" to let the app look for a recipe.
 4. In **4 · Equivalents**, see the closest paints in other brands.
 5. Save the recipe and, after really mixing, record the "color obtained".
 
 On the first visit the app opens clean (no mix or recipes, with Tamiya X-2 White as the target color) and the guide starts closed. Data stays in your browser (nothing is sent to any server); the **"Reset settings"** button at the top deletes recipes, "owned" paints and preferences and returns to the initial state. Shortcuts: in the color pickers, **Enter** chooses; in the
-paint dialog, the full catalog and the target colors, the **T** key marks "I own this paint" (also right-click or long press; the border turns green and the mark applies across the app), **mark the visible** marks every paint filtered by the search box at once, and **Esc** closes.
+paint dialog, the full catalog and the target colors, the **T** key marks "I own this paint" (also right-click or long press; the border turns green and the mark applies across the app), **Mark the visible** marks every paint filtered by the search box at once, and **Esc** closes.
 
 ## Installing on a phone or computer
 
 The app is installable (PWA) and, after the first visit, works offline (handy at the workbench). In Chrome or Edge use
 "Install app" in the menu (or the install icon in the address bar); on Android, "Add to Home screen"; on iPhone
 (Safari), Share → "Add to Home Screen". Saved recipes and "I have it" marks live in that device's browser storage, so use
-"export backup" to move them between devices. A new version of the app shows up the next time it is opened after publishing.
+"Export backup" to move them between devices. A new version of the app shows up the next time it is opened after publishing.
 
 ## Running it
 
