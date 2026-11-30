@@ -52,3 +52,40 @@ test('marcarEmLote e contarMarcadas', () => {
   assert.equal(marcarEmLote(mapa, ['A', 'Z'], false), 1);
   assert.deepEqual(mapa, { B: true, C: true });
 });
+
+import { tenhoPorCatalogo, alternarTenho } from '../js/state/tenho.js';
+import { abaDoConjunto } from '../js/data/sets.js';
+
+test('"tenho" por catálogo: os conjuntos da mesma marca se unem (inclusive os combinados)', () => {
+  const antigo = {
+    acrilex: { 519: true, 520: false },
+    'acrilex-fosca-brilhante': { 'Brilhante 519': true },
+    'tomcolors-acrylic': { 'TC-0001': true },
+    'tomcolors-acrylic-up': { 'TCUP-06': true },
+    'phoenix-duco': { X1: true },
+    'phoenix-poliester': { X2: true },
+  };
+  assert.deepEqual(tenhoPorCatalogo(antigo, abaDoConjunto), {
+    acrilex: { 519: true, 'Brilhante 519': true },
+    tomcolors: { 'TC-0001': true, 'TCUP-06': true },
+    phoenix: { X1: true, X2: true },
+  });
+  // chaves que já são abas ficam como estão
+  assert.deepEqual(tenhoPorCatalogo({ talento: { 100: true } }, abaDoConjunto), { talento: { 100: true } });
+});
+
+test('alternarTenho marca e desmarca uma tinta de um catálogo', () => {
+  const own = {};
+  assert.equal(alternarTenho(own, 'occre', '19402'), true);
+  assert.deepEqual(own, { occre: { 19402: true } });
+  assert.equal(alternarTenho(own, 'occre', '19402'), false);
+  assert.deepEqual(own, { occre: {} });
+});
+
+test('backup versão 2 ("tenho" por conjunto) é convertido para catálogo na importação; a versão 3 não', () => {
+  const v2 = lerBackup(JSON.stringify({ app: APP_ID, versao: 2, receitas: [], tenho: { 'vallejo-model-air': { '71.001': true } } }));
+  assert.deepEqual(v2.tenho, { vallejo: { '71.001': true } });
+  const v3 = lerBackup(JSON.stringify({ app: APP_ID, versao: 3, receitas: [], tenho: { vallejo: { '71.001': true } } }));
+  assert.deepEqual(v3.tenho, { vallejo: { '71.001': true } });
+  assert.equal(VERSAO_BACKUP, 3);
+});

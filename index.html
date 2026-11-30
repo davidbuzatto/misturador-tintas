@@ -83,7 +83,8 @@ if ('serviceWorker' in navigator && window.isSecureContext) addEventListener('lo
   </section>
 
   <section class="card" aria-labelledby="h-target">
-    <h2 id="h-target" data-i18n="card.target">2 · Cor-alvo</h2>
+    <div class="cardhead"><h2 id="h-target" data-i18n="card.target">2 · Cor-alvo</h2><button class="ajuda" id="tgtHelpBtn" aria-expanded="false" aria-controls="tgtHelp" data-i18n-title="common.helpOwn" data-i18n-aria-label="common.helpOwn">?</button></div>
+    <p class="dica" id="tgtHelp" hidden data-i18n="own.help"></p>
     <p class="muted help" data-i18n="target.help"></p>
     <div class="tabs" id="tgtTabs"></div>
     <div class="tabs sub" id="tgtLines" style="display:none"></div>
@@ -144,15 +145,16 @@ if ('serviceWorker' in navigator && window.isSecureContext) addEventListener('lo
 </main>
 
 <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle"><div class="box">
-  <div class="row"><b style="flex:1" id="mTitle"></b><button id="mClose" data-i18n="common.close">fechar</button></div>
+  <div class="row"><b style="flex:1" id="mTitle"></b><button class="ajuda" id="pHelpBtn" aria-expanded="false" aria-controls="pHelp" data-i18n-title="common.helpOwn" data-i18n-aria-label="common.helpOwn">?</button><button id="mClose" data-i18n="common.close">fechar</button></div>
   <div class="row" style="margin:8px 0"><input type="text" id="pSearch" data-i18n-placeholder="picker.search" data-i18n-aria-label="picker.search" style="flex:1"><label class="muted"><input type="checkbox" id="pOwn"> <span data-i18n="result.onlyOwn">só as que tenho</span></label></div>
-  <p class="muted" style="margin:0 0 6px" data-i18n="picker.help"></p>
+  <p class="dica" id="pHelp" hidden data-i18n="picker.help"></p>
   <div class="row" style="margin:0 0 8px"><button class="sm" id="pMarkAll"></button><button class="sm" id="pUnmarkAll"></button><span class="muted" id="pOwnCount" aria-live="polite"></span></div>
   <div class="grid" id="pGrid" style="max-height:60vh"></div>
 </div></div>
 
 <div class="modal" id="catModal" role="dialog" aria-modal="true" aria-labelledby="catTitle"><div class="box wide">
-  <div class="row"><b style="flex:1" id="catTitle" data-i18n="cat.title">Catálogo completo</b><button id="catClose" data-i18n="common.close">fechar</button></div>
+  <div class="row"><b style="flex:1" id="catTitle" data-i18n="cat.title">Catálogo completo</b><button class="ajuda" id="catHelpBtn" aria-expanded="false" aria-controls="catHelp" data-i18n-title="common.helpOwn" data-i18n-aria-label="common.helpOwn">?</button><button id="catClose" data-i18n="common.close">fechar</button></div>
+  <p class="dica" id="catHelp" hidden data-i18n="own.help"></p>
   <p class="muted" style="margin:6px 0" data-i18n="cat.help"></p>
   <div class="tabs" id="catTabs" role="group" data-i18n-aria-label="cat.tabs"></div>
   <div class="tabs sub" id="catLines" role="group" data-i18n-aria-label="cat.lines"></div>

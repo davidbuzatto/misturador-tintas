@@ -68,6 +68,14 @@ export const INGREDIENT_SETS = [
   { id: 'talento-acrylic', marca: 'Talento', rotulo: 'Acrylic Color + Artes + Game', quimica: 'acrilica', tab: 'talento', line: ['Acrylic Color', 'Artes', 'Game'] },
 ];
 
+/**
+ * Catálogo (aba) a que pertence um conjunto de ingredientes, pelo id (`undefined` se o id não existe).
+ * Usado para converter o "tenho" antigo, que era guardado por conjunto.
+ * @param {string} id id do conjunto.
+ * @returns {string|undefined}
+ */
+export const abaDoConjunto = (id) => INGREDIENT_SETS.find((s) => s.id === id)?.tab;
+
 /** Séries (campo `series`) cujas tintas o modelo de mistura não representa. */
 const SERIE_NAO_MISTURAVEL = /metal|wash|special fx|fluo|ink|pearl|candy|primer/i;
 /** Nomes que indicam tinta metálica, translúcida ou fluorescente. */

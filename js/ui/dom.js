@@ -84,6 +84,52 @@ export const setRotulo = (s) => (has(`set.${s.id}`) ? t(`set.${s.id}`) : s.rotul
 export const setNome = (s) => `${s.marca} ${setRotulo(s)}`;
 
 /**
+ * Liga um botão "?" ao painel de dica que ele mostra e esconde (`hidden`), mantendo `aria-expanded` em dia.
+ * @param {string} botaoId id do botão.
+ * @param {string} painelId id do painel.
+ */
+export function ligarAjuda(botaoId, painelId) {
+  const b = $(botaoId);
+  const painel = $(painelId);
+  b.onclick = () => {
+    painel.hidden = !painel.hidden;
+    b.setAttribute('aria-expanded', String(!painel.hidden));
+    b.classList.toggle('on', !painel.hidden);
+  };
+}
+
+/** Duração do toque longo que marca "tenho", em ms. */
+const TOQUE_LONGO_MS = 600;
+
+/**
+ * Liga os gestos que marcam/desmarcam "tenho" numa célula de tinta: botão direito e toque longo
+ * (a tecla T vem de {@link ativavel}, pelo `onAlt`). O toque longo não dispara também o clique.
+ * @param {HTMLElement} el célula.
+ * @param {() => void} alternar ação que alterna a marca.
+ */
+export function ligarTenho(el, alternar) {
+  el.addEventListener('contextmenu', (e) => {
+    e.preventDefault();
+    alternar();
+  });
+  let timer = null;
+  let disparou = false;
+  el.addEventListener('touchstart', () => {
+    disparou = false;
+    timer = setTimeout(() => {
+      disparou = true;
+      alternar();
+    }, TOQUE_LONGO_MS);
+  }, { passive: true });
+  const cancelar = () => clearTimeout(timer);
+  el.addEventListener('touchend', (e) => {
+    cancelar();
+    if (disparou) e.preventDefault(); // não deixa o toque longo virar clique
+  });
+  el.addEventListener('touchmove', cancelar, { passive: true });
+}
+
+/**
  * Torna um elemento (div/span) um botão: clique do mouse, ou teclado (foco por Tab; Enter e Espaço ativam).
  * `onAlt` (opcional) é a ação alternativa, ligada à tecla T (usada para marcar "tenho").
  * @param {HTMLElement} el elemento.

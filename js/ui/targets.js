@@ -4,10 +4,11 @@
  * se dividem em linhas, como a Vallejo), busca, grade de cores e cor livre.
  */
 
-import { TARGET_TABS, catalogLines, catalogName, displayName, targetOf } from '../data/catalogs.js';
+import { TARGET_TABS, catalogLines, catalogName, displayName, ehMarcaDeTintas, targetOf } from '../data/catalogs.js';
+import { alternarTenho } from '../state/tenho.js';
 import { acabamentoDe } from '../data/acabamento.js';
 import { lineName, t } from '../i18n/index.js';
-import { $, ativavel, dicaAprox, eAprox, esc } from './dom.js';
+import { $, ativavel, dicaAprox, eAprox, esc, ligarAjuda, ligarTenho } from './dom.js';
 
 /** Valor de `state.lines[aba]` que significa "todas as linhas". */
 const ALL_LINES = '*';
@@ -85,6 +86,9 @@ export function createTargets(ctx) {
     g.style.display = '';
     const q = $('tgtSearch').value.trim().toLowerCase();
     const line = currentLine();
+    // marcas de tintas aceitam "tenho" (botão direito, toque longo ou T); cartelas de norma (FS 595, RAL) não
+    const aba = state.tab;
+    const tenho = ehMarcaDeTintas(aba) ? ctx.ownedIn(aba) : null;
     catalogs[state.tab].forEach((p) => {
       if (line !== null && line !== ALL_LINES && p.line !== line) return;
       if (q && (p.code + ' ' + displayName(p)).toLowerCase().indexOf(q) < 0) return;
@@ -93,14 +97,16 @@ export function createTargets(ctx) {
       const acab = acabamentoDe(state.tab, p);
       // o brilho metálico da amostra aparece sempre; a opção "mostrar acabamento" controla só a etiqueta de texto
       const { tipo, inferido } = state.showFinish ? acab : { tipo: null, inferido: false };
-      c.className = 'cell' + (eAprox(p) ? ' deg' : '') + (escolhida ? ' sel' : '');
+      const minha = !!tenho && !!tenho[p.code];
+      c.className = 'cell' + (eAprox(p) ? ' deg' : '') + (escolhida ? ' sel' : '') + (minha ? ' own' : '');
       c.setAttribute('aria-pressed', escolhida);
       c.title =
         `${p.code} ${displayName(p)} ${p.hex}` +
         (p.line ? ` · ${lineName(p.line)}${p.series ? ' / ' + p.series : ''}` : '') +
         (p.finish ? ` · ${p.finish}` : '') +
         (tipo ? ` · ${t(`fin.${tipo}`)}${inferido ? ' ' + t('cat.estimated') : ''}` : '') +
-        (eAprox(p) ? ` · ${dicaAprox(p)}` : '');
+        (eAprox(p) ? ` · ${dicaAprox(p)}` : '') +
+        (minha ? ` · ${t('own.tag')}` : '');
       // "Todas as linhas": mostra a linha junto do código para distinguir
       const sub = p.code + (line === ALL_LINES && p.line ? ` · ${lineName(p.line)}` : '') + (p.series ? ` · ${p.series}` : '');
       c.innerHTML =
@@ -112,9 +118,19 @@ export function createTargets(ctx) {
         ctx.ui.result.render();
         renderGrid(); // atualiza o destaque da cor escolhida
         $('resSec').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-      });
+      }, tenho ? () => alternar(aba, p.code) : undefined);
+      if (tenho) ligarTenho(c, () => alternar(aba, p.code));
       g.appendChild(c);
     });
+  }
+
+  /** Marca ou desmarca "tenho" numa tinta da grade e redesenha (o foco volta para a mesma tinta). */
+  function alternar(aba, code) {
+    alternarTenho(state.own, aba, code);
+    save();
+    renderGrid();
+    const cel = [...$('tgtGrid').children].find((el) => el.title.startsWith(code + ' '));
+    if (cel && document.activeElement === document.body) cel.focus();
   }
 
   /**
@@ -133,6 +149,7 @@ export function createTargets(ctx) {
 
   /** Liga os eventos da seção e faz a primeira renderização. */
   function bind() {
+    ligarAjuda('tgtHelpBtn', 'tgtHelp');
     $('freeColor').oninput = function () { setFree(this.value); };
     $('freeHex').onchange = function () { setFree(this.value.trim()); };
     $('tgtSearch').oninput = renderGrid;
@@ -154,5 +171,5 @@ export function createTargets(ctx) {
     renderGrid();
   }
 
-  return { bind, refresh };
+  return { bind, refresh, renderGrid };
 }

@@ -35,6 +35,16 @@ import { lineName, t } from '../i18n/index.js';
  */
 export const TARGET_TABS = ['tamiya', 'revell', 'fs595', 'vallejo', 'mrhobby', 'humbrol', 'ral', 'ak', 'ammo', 'scale75', 'tomcolors', 'phoenix', 'talento', 'artesania', 'occre', 'acrilex', 'free'];
 
+/** Cartelas de cor de norma (não são tintas que se compram): não têm marca "tenho". */
+export const CARTELAS = ['fs595', 'ral'];
+
+/**
+ * A aba é o catálogo de uma marca de tintas (e não uma cartela de norma nem a cor livre)?
+ * @param {string} aba
+ * @returns {boolean}
+ */
+export const ehMarcaDeTintas = (aba) => aba !== 'free' && !CARTELAS.includes(aba);
+
 /**
  * Abas de versões anteriores → aba equivalente atual (Tamiya e Revell já tiveram uma aba por
  * linha). Usado para restaurar a aba e a origem do alvo salvos no `localStorage`.

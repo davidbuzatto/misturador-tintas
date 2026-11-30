@@ -36,7 +36,7 @@ At the top of the page there is a **"How to use it, step by step"** guide, with 
 5. Save the recipe and, after really mixing, record the "color obtained".
 
 On the first visit the app opens clean (no mix or recipes, with Tamiya X-2 White as the target color) and the guide starts closed. Data stays in your browser (nothing is sent to any server); the **"Reset settings"** button at the top deletes recipes, "owned" paints and preferences and returns to the initial state. Shortcuts: in the color pickers, **Enter** chooses; in the
-paint dialog, the **T** key marks "I own this paint" (also right-click or long press), **mark the visible** marks every paint filtered by the search box at once, and **Esc** closes.
+paint dialog, the full catalog and the target colors, the **T** key marks "I own this paint" (also right-click or long press; the border turns green and the mark applies across the app), **mark the visible** marks every paint filtered by the search box at once, and **Esc** closes.
 
 ## Installing on a phone or computer
 
@@ -100,7 +100,7 @@ extraction, in Portuguese) and [`legado/README.md`](legado/README.md) (the Acril
 
 Each recipe uses **a single line**: paints with different chemistries (acrylic, lacquer, enamel) do not mix on the bench.
 Metallic, pearl, translucent and fluorescent paints are hidden as ingredients, because the model is valid for opaque,
-matte pigments. "Owned" paints are stored per line. The automatic suggestion uses anchor paints (white, black, primaries),
+matte pigments. "Owned" paints are stored per catalog paint (they apply to every set that has the paint). The automatic suggestion uses anchor paints (white, black, primaries),
 chosen by color proximity in each line (fixed for Acrilex); in lines with more than 120 paints, the pair search uses the 60
 closest to the target, so it answers in about 1 s. Phoenix sells every color in two types, **Duco** (lacquer) and **polyester**, so it shows up as two ingredient lines with the same colors. For Talento, Acrylic Color, Artes and Game (the same water-based acrylic) form a single line; metallics, Clear, Speed and neon are only in the reference catalog.
 
@@ -137,7 +137,7 @@ js/
     sets.js           paint lines that can be ingredients (filters and anchors)
     equivalences.js   equivalences declared by manufacturers
   data/acabamento.js  normalized finish (matte, satin, gloss, metallic, clear, effect) and filters
-  state/              store.js (state and localStorage), backup.js (export/import), tenho.js (bulk marking)
+  state/              store.js (state and localStorage), backup.js (export/import), tenho.js ("owned" per catalog and bulk marking)
   ui/                 one module per screen section (help.js: step-by-step guide and example)
 tests/                tests (node --test)
 tools/servidor.mjs    static server for development

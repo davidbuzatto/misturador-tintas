@@ -3,7 +3,8 @@
  * Estado da aplicação com persistência no `localStorage`.
  */
 
-import { DEFAULT_SET } from '../data/sets.js';
+import { DEFAULT_SET, abaDoConjunto } from '../data/sets.js';
+import { tenhoPorCatalogo } from './tenho.js';
 
 /** Chave do `localStorage` (mantida para preservar receitas já salvas). */
 export const STORAGE_KEY = 'misturador-tintas-v1';
@@ -36,7 +37,8 @@ export const STORAGE_KEY = 'misturador-tintas-v1';
  *                                     o `main.js` define o alvo padrão quando os catálogos estão carregados).
  * @property {string} model            modelo de mistura selecionado.
  * @property {number} total            volume total, em ml.
- * @property {Object<string,Object<string,boolean>>} own  tintas marcadas como "tenho", por linha de ingredientes.
+ * @property {Object<string,Object<string,boolean>>} own  tintas marcadas como "tenho", por catálogo (`own[aba][codigo]`).
+ * @property {boolean} [tenhoPorCatalogo]  `true` depois que o "tenho" antigo (por conjunto de mistura) foi convertido.
  * @property {Recipe[]} hist           receitas salvas.
  * @property {string} tab              aba de alvo selecionada.
  * @property {'target'|'mix'} eqFrom   cor de partida das equivalências: alvo ou mistura calculada.
@@ -95,6 +97,11 @@ export function createStore() {
   }
   // "tenho" antes era um mapa código → booleano (só da Acrilex); agora é por linha de ingredientes
   if (Object.values(state.own).some((v) => typeof v === 'boolean')) state.own = { [DEFAULT_SET]: state.own };
+  // depois, era por conjunto de mistura; agora é por tinta do catálogo (vale em todos os conjuntos que têm a tinta)
+  if (!state.tenhoPorCatalogo) {
+    state.own = tenhoPorCatalogo(state.own, abaDoConjunto);
+    state.tenhoPorCatalogo = true;
+  }
 
   /** Grava o estado atual. */
   function save() {

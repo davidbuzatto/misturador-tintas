@@ -1,21 +1,25 @@
 /**
  * @module state/backup
- * Backup do que o usuário construiu: **receitas salvas** e **tintas "tenho"** (por linha de ingredientes).
+ * Backup do que o usuário construiu: **receitas salvas** e **tintas "tenho"** (por catálogo).
  *
- * Formato (versão 2):
- *   { app: "misturador-tintas", versao: 2, exportadoEm: "<ISO>",
+ * Formato (versão 3):
+ *   { app: "misturador-tintas", versao: 3, exportadoEm: "<ISO>",
  *     receitas: [ ...receitas... ],
- *     tenho: { "<id da linha>": { "<código da tinta>": true, ... }, ... } }
+ *     tenho: { "<catálogo>": { "<código da tinta>": true, ... }, ... } }
  *
- * A importação também aceita o formato antigo (versão 1: só a lista de receitas) e **soma** ao que já existe,
+ * A importação também aceita os formatos antigos (versão 2: "tenho" por conjunto de mistura, convertido para catálogo;
+ * versão 1: só a lista de receitas) e **soma** ao que já existe,
  * sem substituir nem duplicar. Para começar do zero, use "Restaurar configurações" antes.
  * Tudo aqui é puro (sem DOM), para poder ser testado no Node.
  */
 
+import { abaDoConjunto } from '../data/sets.js';
+import { tenhoPorCatalogo } from './tenho.js';
+
 /** Identificador gravado no arquivo, para reconhecê-lo na importação. */
 export const APP_ID = 'misturador-tintas';
 /** Versão atual do formato do backup. */
-export const VERSAO_BACKUP = 2;
+export const VERSAO_BACKUP = 3;
 
 /** Cópia profunda de dados simples (JSON). */
 const clone = (o) => JSON.parse(JSON.stringify(o));
@@ -78,6 +82,8 @@ export function lerBackup(texto) {
   } else if (dados && typeof dados === 'object' && (Array.isArray(dados.receitas) || (dados.tenho && typeof dados.tenho === 'object'))) {
     receitasBrutas = Array.isArray(dados.receitas) ? dados.receitas : [];
     tenhoBruto = dados.tenho || {};
+    // até a versão 2, o "tenho" era por conjunto de mistura
+    if (!(dados.versao >= 3)) tenhoBruto = tenhoPorCatalogo(tenhoBruto, abaDoConjunto);
   } else {
     throw new Error('formato desconhecido');
   }
@@ -94,7 +100,7 @@ const chaveReceita = (r) => `${r.date || ''}|${r.name || ''}|${r.mix}|${JSON.str
  *
  * @param {{hist: object[], own: object}} state estado (alterado).
  * @param {{receitas: object[], tenho: object}} dados resultado de `lerBackup`.
- * @param {(linha: string, codigo: string) => boolean} [existe] diz se a tinta existe no app (as demais são ignoradas).
+ * @param {(aba: string, codigo: string) => boolean} [existe] diz se a tinta existe no catálogo (as demais são ignoradas).
  * @returns {{receitasNovas: number, tintasNovas: number, linhas: number, tintasIgnoradas: number}}
  */
 export function mesclarBackup(state, dados, existe = () => true) {

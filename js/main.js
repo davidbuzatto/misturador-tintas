@@ -33,7 +33,8 @@ import { createTargets } from './ui/targets.js';
  * @property {ReturnType<typeof import('./data/sets.js').buildSets>} sets  linhas de tintas que podem ser ingredientes.
  * @property {() => import('./data/sets.js').IngredientSet} ingSet  linha de ingredientes da receita atual.
  * @property {(code: string) => import('./data/catalogs.js').CatalogPaint|undefined} ingPaint  tinta (com `fit`) da linha atual.
- * @property {() => Object<string, boolean>} owned  tintas "tenho" da linha atual.
+ * @property {() => Object<string, boolean>} owned  tintas "tenho" do catálogo da linha de ingredientes atual.
+ * @property {(aba: string) => Object<string, boolean>} ownedIn  tintas "tenho" de um catálogo.
  * @property {() => void} update  redesenha lista de ingredientes e resultado.
  * @property {() => void} refreshLanguage  aplica o idioma atual a todos os textos (estáticos e dinâmicos).
  * @property {Object} ui  API dos módulos de interface, preenchida na inicialização.
@@ -65,7 +66,8 @@ async function init() {
     sets,
     ingSet: () => sets.get(state.ingSet),
     ingPaint: (code) => sets.paint(state.ingSet, code),
-    owned: () => (state.own[state.ingSet] ||= {}),
+    owned: () => (state.own[sets.get(state.ingSet).tab] ||= {}),
+    ownedIn: (aba) => (state.own[aba] ||= {}),
     ui: {},
     update: () => {},
     refreshLanguage: () => {},

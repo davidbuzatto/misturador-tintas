@@ -112,7 +112,7 @@ export function createRecipes(ctx) {
         alert(t('rec.badFile'));
         return;
       }
-      const existe = (linha, codigo) => ctx.sets.byId.has(linha) && ctx.sets.byId.get(linha).porCodigo.has(codigo);
+      const existe = (aba, codigo) => !!ctx.catalogs[aba] && ctx.catalogs[aba].some((p) => p.code === codigo);
       const r = mesclarBackup(state, dados, existe);
       save();
       render();

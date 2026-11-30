@@ -8,12 +8,13 @@
  * tintas parecidas em outras marcas (com o selo quando o fabricante declara a equivalência).
  */
 
-import { TARGET_TABS, catalogLines, catalogName, displayName } from '../data/catalogs.js';
+import { TARGET_TABS, catalogLines, catalogName, displayName, ehMarcaDeTintas } from '../data/catalogs.js';
+import { alternarTenho } from '../state/tenho.js';
 import { ACABAMENTOS, acabamentoDe, contarPorTipo, filtrarCatalogo } from '../data/acabamento.js';
 import { buildLinks } from '../data/equivalences.js';
 import { deToPaint, nearest } from '../color/nearest.js';
 import { lineName, t } from '../i18n/index.js';
-import { $, ativavel, deText, dicaAprox, eAprox, esc } from './dom.js';
+import { $, ativavel, deText, dicaAprox, eAprox, esc, ligarAjuda, ligarTenho } from './dom.js';
 
 /** Marcas consultáveis (todas as abas de alvo, exceto a de cor livre). */
 const ABAS = TARGET_TABS.filter((k) => k !== 'free');
@@ -136,14 +137,18 @@ export function createCatalogo(ctx) {
     const { tipo: k } = acabamentoDe(aba, p);
     const sel = !!escolhida && escolhida.paint === p;
     const c = document.createElement('div');
-    c.className = 'cell' + (sel ? ' sel' : '');
+    const marca = ehMarcaDeTintas(aba);
+    const minha = marca && !!ctx.ownedIn(aba)[p.code];
+    c.className = 'cell' + (sel ? ' sel' : '') + (minha ? ' own' : '');
     c.setAttribute('aria-pressed', sel);
     const sub = p.code + (linha === TODOS && p.line ? ` · ${lineName(p.line)}` : '') + (p.series ? ` · ${p.series}` : '');
-    c.title = `${p.code} ${displayName(p)} ${p.hex} · ${rotuloTipo(k)}${eAprox(p) ? ' · ' + dicaAprox(p) : ''}`;
+    c.title = `${p.code} ${displayName(p)} ${p.hex} · ${rotuloTipo(k)}${eAprox(p) ? ' · ' + dicaAprox(p) : ''}${minha ? ' · ' + t('own.tag') : ''}`;
     c.innerHTML =
       `<span class="sw${k === 'metallic' ? ' met' : ''}${eAprox(p) ? ' deg' : ''}" style="background-color:${p.hex}"></span>` +
       `<span>${esc(displayName(p))}<b>${esc(sub)}</b>${k ? `<i class="tag">${esc(rotuloTipo(k))}</i>` : ''}${eAprox(p) ? `<i class="tag">${esc(t('approx.tag'))}</i>` : ''}</span>`;
-    ativavel(c, () => mostrar(aba, p));
+    const a = aba;
+    ativavel(c, () => mostrar(a, p), marca ? () => alternar(a, p) : undefined);
+    if (marca) ligarTenho(c, () => alternar(a, p));
     return c;
   }
 
@@ -174,7 +179,11 @@ export function createCatalogo(ctx) {
     let html =
       `<div class="detop"><span class="sw big${k === 'metallic' ? ' met' : ''}${eAprox(p) ? ' deg' : ''}" style="background-color:${p.hex}"></span>` +
       `<div><b>${esc(displayName(p))}</b><div class="muted">${esc(p.code)} · ${esc(origem)}</div>` +
-      `<div class="muted">${esc(p.hex)} · ${esc(t('cat.det.finish'))}: ${esc(acab)}${eAprox(p) ? ' · ' + esc(dicaAprox(p)) : ''}</div></div></div>`;
+      `<div class="muted">${esc(p.hex)} · ${esc(t('cat.det.finish'))}: ${esc(acab)}${eAprox(p) ? ' · ' + esc(dicaAprox(p)) : ''}</div>` +
+      (ehMarcaDeTintas(a)
+        ? `<button class="sm owntg${ctx.ownedIn(a)[p.code] ? ' on' : ''}" aria-pressed="${!!ctx.ownedIn(a)[p.code]}">${esc(t(ctx.ownedIn(a)[p.code] ? 'own.yes' : 'own.no'))}</button>`
+        : '') +
+      `</div></div>`;
 
     const itens = [];
     const declaradas = links.declaradasPara(a, p.code);
@@ -191,6 +200,8 @@ export function createCatalogo(ctx) {
     html += '</div>';
     box.innerHTML = html;
 
+    const bt = box.querySelector('.owntg');
+    if (bt) bt.onclick = () => alternar(a, p);
     const sim = box.querySelector('.catsim');
     itens.forEach(([outra, lista]) => {
       const card = document.createElement('div');
@@ -214,6 +225,16 @@ export function createCatalogo(ctx) {
       });
       sim.appendChild(card);
     });
+  }
+
+  /** Marca ou desmarca "tenho" numa tinta e redesenha a grade e o painel (o foco volta para a mesma tinta). */
+  function alternar(a, p) {
+    alternarTenho(ctx.state.own, a, p.code);
+    ctx.save();
+    renderDetalhe();
+    renderGrade();
+    const cel = [...$('catGrid').children].find((el) => el.title && el.title.startsWith(p.code + ' '));
+    if (cel && document.activeElement === document.body) cel.focus();
   }
 
   /** Seleciona uma tinta e mostra seus detalhes (a marca atual não muda). */
@@ -257,6 +278,7 @@ export function createCatalogo(ctx) {
   /** Fecha a janela e devolve o foco. */
   function close() {
     modal.classList.remove('on');
+    ctx.ui.targets.renderGrid(); // as marcas "tenho" feitas aqui aparecem também nas cores-alvo
     if (anterior && anterior.focus) anterior.focus();
   }
 
@@ -264,6 +286,7 @@ export function createCatalogo(ctx) {
   function bind() {
     $('btnCatalog').onclick = open;
     $('catClose').onclick = close;
+    ligarAjuda('catHelpBtn', 'catHelp');
     modal.onclick = (e) => { if (e.target === modal) close(); };
     $('catSearch').oninput = renderGrade;
     document.addEventListener('keydown', (e) => {

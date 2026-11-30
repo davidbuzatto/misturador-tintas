@@ -41,6 +41,7 @@ export default {
   'common.all': 'All',
   'common.noName': 'No name',
   'common.close': 'close',
+  'common.helpOwn': 'help: how to mark the paints I own',
   'common.approx': 'gradient/metallic swatch: approximate color',
 
   // ---- "How it works" ----
@@ -53,7 +54,7 @@ export default {
   'help.step5': 'If you like, adjust it: drag the amount controls, change a paint’s <b>strength</b> or set the <b>total</b> in ml to know how much of each paint to use.',
   'help.step6': 'Don’t own the right paints? In card 4, see the <b>ready-made paints closest</b> to it in other brands (an AMMO or AK badge means the manufacturer declares the equivalence).',
   'help.step7': 'Mix it for real, click <b>save recipe</b> and, in card 5, record the <b>color obtained</b>: the app shows the real model error and helps you calibrate.',
-  'help.tip': 'Tip: in the paint dialog, mark the ones you own (right-click, long press or the T key; or filter with the search box and use “mark the visible”) and turn on “only the ones I own” so the suggestion uses only those.',
+  'help.tip': 'Tip: mark the paints you own (right-click, long press or the T key, in the paint dialog, the catalog or the target colors; in the paint dialog you can also filter with the search box and use “mark the visible”) and turn on “only the ones I own” so the suggestion uses only those.',
   'help.try': 'Do the example for me',
   'help.try.confirm': 'The example replaces the current target color and mix (saved recipes are not affected). Continue?',
   'help.try.done': 'Done: the target color is now Tamiya XF-18. See the suggested recipes in card 3 and click “use” on one of them (step 4).',
@@ -134,6 +135,10 @@ export default {
   // ---- 2 · Target color ----
   'target.help':
     'Pick the color you want to reproduce, from any catalog; “Free” lets you choose any color. Type to filter by code or name. With the keyboard, use Tab to move around and Enter to choose.',
+  'own.tag': 'owned',
+  'own.help': 'Paints you own: right-click, long press (on a phone) or the T key on a paint marks “I own this paint”, and the border turns green. Repeat to unmark. The mark applies across the app: in the add-paint window, the full catalog and the target colors (FS 595 and RAL are standard charts and cannot be marked).',
+  'own.yes': '✓ I own this paint',
+  'own.no': 'mark “I own this paint”',
   'target.search': 'search code or name…',
   'target.showFinish': 'show finish',
   'tab.free': 'Free',
@@ -207,7 +212,7 @@ export default {
   'rec.export.title': 'Downloads a JSON file with your recipes and the paints marked as owned',
   'rec.import.title': 'Reads a backup file and adds its content to what you already have, without replacing or duplicating. It also accepts old files with recipes only',
   'bk.exported': 'Backup downloaded — recipes: {receitas}; owned paints: {tintas}.',
-  'bk.done': 'Imported — new recipes: {receitas}; new owned paints: {tintas}; paint lines: {linhas}.',
+  'bk.done': 'Imported — new recipes: {receitas}; new owned paints: {tintas}; brands: {linhas}.',
   'bk.nothing': 'Nothing new in this file: everything was already here.',
   'bk.ignored': '({n} items ignored: unrecognized format or paints.)',
 
@@ -219,7 +224,7 @@ export default {
   'picker.unmarkConfirm': 'Unmark {n} paints as owned?',
   'picker.ownCount': '{n} of {total} marked as owned',
   'picker.help':
-    'Click (or Enter) to add. Right-click, long press or the T key marks “I own this paint” (green border). To mark many at once, filter with the search box and use “mark the visible”.',
+    'Click (or Enter) to add. Right-click, long press or the T key marks “I own this paint” (green border; it applies across the app, also in the catalog and the target colors). To mark many at once, filter with the search box and use “mark the visible”.',
 
   // ---- about ----
   'about.title': 'About',

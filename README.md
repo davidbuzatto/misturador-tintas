@@ -34,7 +34,7 @@ No topo da página há o guia **"Como usar, passo a passo"**, com um exemplo com
 5. Salve a receita e, depois de misturar de verdade, registre a "cor obtida".
 
 Na primeira visita o app abre limpo (sem mistura nem receitas, com a Tamiya X-2 White como cor-alvo) e o guia começa fechado. Os dados ficam só no seu navegador (nada é enviado a servidor algum); o botão **"Restaurar configurações"**, no topo, apaga receitas, "tenho" e preferências e volta ao estado inicial. Atalhos: nos seletores de cor, **Enter** escolhe;
-na janela de tintas, a tecla **T** marca "tenho esta tinta" (também botão direito ou toque longo), **marcar as visíveis** marca de uma vez as tintas filtradas pela busca e **Esc** fecha.
+na janela de tintas, no catálogo completo e nas cores-alvo, a tecla **T** marca "tenho esta tinta" (também botão direito ou toque longo; a borda fica verde e a marca vale em todo o app), **marcar as visíveis** marca de uma vez as tintas filtradas pela busca e **Esc** fecha.
 
 ## Instalar no celular ou no computador
 
@@ -99,7 +99,7 @@ em [`legado/README.md`](legado/README.md) (método da Acrilex e material histór
 
 Cada receita usa **uma linha só**: tintas de químicas diferentes (acrílica, lacquer, esmalte) não se misturam na bancada.
 Metálicas, perolizadas, translúcidas e fluorescentes ficam ocultas como ingredientes, porque o modelo vale para pigmentos
-opacos e foscos. "Tenho" é guardado por linha. A sugestão automática usa tintas âncora (branco, preto, primárias),
+opacos e foscos. "Tenho" é guardado por tinta do catálogo (vale em todos os conjuntos que têm a tinta). A sugestão automática usa tintas âncora (branco, preto, primárias),
 escolhidas por proximidade de cor em cada linha (na Acrilex são fixas); em linhas com mais de 120 tintas, a busca de pares
 usa as 60 mais próximas do alvo, para responder em cerca de 1 s. A Phoenix vende toda cor em dois tipos, **Duco** (lacquer) e **poliéster**, então aparece como duas linhas de ingredientes com as mesmas cores. Na Talento, a Acrylic Color, a Artes e a Game (a mesma acrílica base água) formam uma linha só; metálicas, Clear, Speed e neon ficam só no catálogo de consulta.
 
@@ -136,7 +136,7 @@ js/
     sets.js           linhas de tintas que podem ser ingredientes (filtros e âncoras)
     equivalences.js   equivalências declaradas pelos fabricantes
   data/acabamento.js  acabamento normalizado (fosca, acetinada, brilhante, metálica, transparente, efeito) e filtros
-  state/              store.js (estado e localStorage), backup.js (exportar/importar), tenho.js (marcação em lote)
+  state/              store.js (estado e localStorage), backup.js (exportar/importar), tenho.js ("tenho" por catálogo e marcação em lote)
   ui/                 um módulo por seção da tela (help.js: guia passo a passo e exemplo)
 tests/                testes (node --test)
 tools/servidor.mjs    servidor estático para desenvolvimento

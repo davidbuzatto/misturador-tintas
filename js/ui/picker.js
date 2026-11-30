@@ -1,15 +1,13 @@
 /**
  * @module ui/picker
  * Janela modal para escolher uma tinta da linha de ingredientes (marca e linha escolhidas na seção 1).
- * Clique adiciona à mistura; botão direito (ou toque longo) marca "tenho" (por linha).
+ * Clique adiciona à mistura; botão direito, toque longo ou a tecla T marcam "tenho" (vale para a tinta em todo o app).
  */
 
 import { t } from '../i18n/index.js';
 import { contarMarcadas, marcarEmLote } from '../state/tenho.js';
-import { $, ativavel, esc, setNome } from './dom.js';
+import { $, ativavel, esc, ligarAjuda, ligarTenho, setNome } from './dom.js';
 
-/** Duração do toque longo para marcar "tenho", em ms. */
-const LONG_PRESS_MS = 600;
 /** Acima desta quantidade de tintas visíveis, desmarcar em lote pede confirmação. */
 const LIMITE_CONFIRMAR = 10;
 
@@ -55,13 +53,7 @@ export function createPicker(ctx) {
         },
         () => toggleOwn(p.code)
       );
-      c.oncontextmenu = (e) => {
-        e.preventDefault();
-        toggleOwn(p.code);
-      };
-      let timer;
-      c.ontouchstart = () => { timer = setTimeout(() => toggleOwn(p.code), LONG_PRESS_MS); };
-      c.ontouchend = c.ontouchmove = () => clearTimeout(timer);
+      ligarTenho(c, () => toggleOwn(p.code));
       g.appendChild(c);
     });
     renderLote();
@@ -108,6 +100,7 @@ export function createPicker(ctx) {
   /** Liga os eventos da janela. */
   function bind() {
     $('mClose').onclick = close;
+    ligarAjuda('pHelpBtn', 'pHelp');
     modal.onclick = (e) => { if (e.target === modal) close(); };
     $('pSearch').oninput = render;
     $('pOwn').onchange = render;
