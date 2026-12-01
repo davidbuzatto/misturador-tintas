@@ -43,6 +43,7 @@ const ARQUIVOS = [
   'js/ui/picker.js',
   'js/ui/recipes.js',
   'js/ui/result.js',
+  'js/ui/seletorCor.js',
   'js/ui/settings.js',
   'js/ui/suggestions.js',
   'js/ui/targets.js',

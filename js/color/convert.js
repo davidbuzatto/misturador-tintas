@@ -128,3 +128,40 @@ export function hex2lab(h) {
 export function labOfLin(l) {
   return lin2lab(l.map((v) => (v < 0 ? 0 : v > 1 ? 1 : v)));
 }
+
+/**
+ * Hex "#rrggbb" → HSV, com matiz em graus [0, 360) e saturação e valor em [0, 1]. Usado pelo seletor de cor livre.
+ * @param {string} h cor em hex.
+ * @returns {[number, number, number]} [h, s, v].
+ */
+export function hex2hsv(h) {
+  const [r, g, b] = [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16) / 255);
+  const max = Math.max(r, g, b);
+  const d = max - Math.min(r, g, b);
+  let hue = 0;
+  if (d > 0) {
+    if (max === r) hue = ((g - b) / d) % 6;
+    else if (max === g) hue = (b - r) / d + 2;
+    else hue = (r - g) / d + 4;
+    hue *= 60;
+    if (hue < 0) hue += 360;
+  }
+  return [hue, max === 0 ? 0 : d / max, max];
+}
+
+/**
+ * HSV → hex "#rrggbb" (inverso de {@link hex2hsv}).
+ * @param {number} hue matiz em graus (qualquer valor; é reduzido a [0, 360)).
+ * @param {number} s saturação [0, 1].
+ * @param {number} v valor (brilho) [0, 1].
+ * @returns {string}
+ */
+export function hsv2hex(hue, s, v) {
+  const hh = (((hue % 360) + 360) % 360) / 60;
+  const c = v * s;
+  const x = c * (1 - Math.abs((hh % 2) - 1));
+  const [r, g, b] =
+    hh < 1 ? [c, x, 0] : hh < 2 ? [x, c, 0] : hh < 3 ? [0, c, x] : hh < 4 ? [0, x, c] : hh < 5 ? [x, 0, c] : [c, 0, x];
+  const m = v - c;
+  return '#' + [r, g, b].map((u) => Math.round((u + m) * 255).toString(16).padStart(2, '0')).join('');
+}

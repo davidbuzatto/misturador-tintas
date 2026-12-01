@@ -15,7 +15,7 @@ The interface is available in Brazilian Portuguese and English (switch it at the
   (perceived color difference) to the target, and four mixing models side by side (pigment vs. RGB).
 - **Suggests recipes:** the automatic search finds mixes of 1 to 4 paints that approach the target, optionally using only
   the paints you own.
-- **Target color from any catalog:** more than 5,000 colors in 16 catalogs, or a free color (the "show finish" option labels swatches as matte, gloss, metallic, etc.).
+- **Target color from any catalog:** more than 5,000 colors in 16 catalogs, or a free color, picked in a built-in picker (saturation/brightness square, hue bar, hex code and, in desktop Chrome and Edge, an eyedropper to pick a color from the screen) (the "Show finish" option labels swatches as matte, gloss, metallic, etc.).
 - **Equivalents in other brands:** for the target (or for the computed mix), the closest paints in each brand (by ΔE00)
   and, when the manufacturer declares the equivalence, an **AMMO** or **AK** badge.
 - **Full catalogs:** a button at the top of the page opens every paint of each brand, including the metallic,

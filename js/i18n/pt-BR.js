@@ -143,9 +143,13 @@ export default {
   'target.search': 'Buscar código ou nome…',
   'target.showFinish': 'Mostrar acabamento',
   'tab.free': 'Livre',
-  'target.free.color': 'Cor livre',
   'target.free.hex': 'Cor livre em hexadecimal',
   'target.free.label': 'Cor livre',
+  'target.free.sv': 'Saturação e brilho',
+  'target.free.svText': 'saturação {s}%, brilho {v}%',
+  'target.free.hue': 'Matiz',
+  'target.free.drop': 'Conta-gotas',
+  'target.free.drop.title': 'Pegar uma cor de qualquer ponto da tela (por exemplo, de uma foto aberta noutra janela)',
 
   // ---- 3 · Resultado ----
   'result.target': 'Alvo',

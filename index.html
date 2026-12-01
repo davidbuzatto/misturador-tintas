@@ -88,7 +88,11 @@ if ('serviceWorker' in navigator && window.isSecureContext) addEventListener('lo
     <p class="muted help" data-i18n="target.help"></p>
     <div class="tabs" id="tgtTabs"></div>
     <div class="tabs sub" id="tgtLines" style="display:none"></div>
-    <div class="row" style="margin-bottom:8px"><input type="text" id="tgtSearch" data-i18n-placeholder="target.search" data-i18n-aria-label="target.search" style="flex:1;min-width:140px"><label class="muted" id="tgtFinishBox"><input type="checkbox" id="tgtFinish"> <span data-i18n="target.showFinish">Mostrar acabamento</span></label><span id="freeBox" style="display:none"><input type="color" id="freeColor" value="#808080" data-i18n-aria-label="target.free.color"> <input type="text" id="freeHex" value="#808080" style="width:90px" data-i18n-aria-label="target.free.hex"></span></div>
+    <div class="row" id="tgtRow" style="margin-bottom:8px"><input type="text" id="tgtSearch" data-i18n-placeholder="target.search" data-i18n-aria-label="target.search" style="flex:1;min-width:140px"><label class="muted" id="tgtFinishBox"><input type="checkbox" id="tgtFinish"> <span data-i18n="target.showFinish">Mostrar acabamento</span></label></div>
+    <div id="freeBox" class="livre" style="display:none">
+      <div class="sc" id="freePicker"></div>
+      <div class="row"><span class="sw big" id="freeSw" aria-hidden="true"></span><input type="text" id="freeHex" value="#808080" maxlength="7" style="width:96px" data-i18n-aria-label="target.free.hex"><button class="sm" id="freeDrop" hidden data-i18n="target.free.drop" data-i18n-title="target.free.drop.title">Conta-gotas</button></div>
+    </div>
     <div class="grid" id="tgtGrid"></div>
   </section>
 

@@ -6,6 +6,7 @@
 
 import { TARGET_TABS, catalogLines, catalogName, displayName, ehMarcaDeTintas, targetOf } from '../data/catalogs.js';
 import { alternarTenho } from '../state/tenho.js';
+import { criarSeletorCor } from './seletorCor.js';
 import { acabamentoDe } from '../data/acabamento.js';
 import { lineName, t } from '../i18n/index.js';
 import { $, ativavel, dicaAprox, eAprox, esc, ligarAjuda, ligarTenho } from './dom.js';
@@ -17,6 +18,12 @@ const ALL_LINES = '*';
  * @param {import('../main.js').AppContext} ctx contexto da aplicação.
  */
 export function createTargets(ctx) {
+  const seletor = criarSeletorCor($('freePicker'), {
+    onChange: (hex) => setFree(hex, true),
+    rotuloSV: () => t('target.free.sv'),
+    rotuloMatiz: () => t('target.free.hue'),
+    textoSV: (sat, bri) => t('target.free.svText', { s: sat, v: bri }),
+  });
   const { state, save, catalogs } = ctx;
 
   /**
@@ -79,11 +86,9 @@ export function createTargets(ctx) {
     const livre = state.tab === 'free';
     $('freeBox').style.display = livre ? '' : 'none';
     // na cor livre não há o que buscar nem acabamento para mostrar
-    $('tgtSearch').style.display = livre ? 'none' : '';
-    $('tgtFinishBox').style.display = livre ? 'none' : '';
+    $('tgtRow').style.display = livre ? 'none' : '';
     if (state.tab === 'free') {
-      $('freeColor').value = state.free;
-      $('freeHex').value = state.free;
+      mostrarLivre(state.free);
       g.style.display = 'none';
       return;
     }
@@ -141,21 +146,45 @@ export function createTargets(ctx) {
    * Define a cor-alvo livre (ignora hex inválido).
    * @param {string} h cor "#rrggbb".
    */
-  function setFree(h) {
-    if (!/^#[0-9a-fA-F]{6}$/.test(h)) return;
+  function setFree(h, doSeletor = false) {
+    if (!/^#[0-9a-fA-F]{6}$/.test(h)) return false;
     state.free = h.toLowerCase();
     state.target = { hex: state.free, label: t('target.free.label') };
     save();
-    $('freeColor').value = state.free;
-    $('freeHex').value = state.free;
+    mostrarLivre(state.free, doSeletor);
     ctx.ui.result.render();
+    return true;
+  }
+
+  /** Mostra a cor livre no seletor (a menos que tenha vindo dele), na amostra e no campo hex. */
+  function mostrarLivre(hex, doSeletor = false) {
+    if (!doSeletor) seletor.set(hex);
+    $('freeSw').style.backgroundColor = hex;
+    if (document.activeElement !== $('freeHex')) $('freeHex').value = hex;
+  }
+
+  /** Aceita "#rrggbb", "rrggbb" ou "#rgb" no campo hex. */
+  function lerHex(texto) {
+    let x = texto.trim().replace(/^#?/, '#').toLowerCase();
+    if (/^#[0-9a-f]{3}$/.test(x)) x = '#' + [...x.slice(1)].map((c) => c + c).join('');
+    return x;
   }
 
   /** Liga os eventos da seção e faz a primeira renderização. */
   function bind() {
     ligarAjuda('tgtHelpBtn', 'tgtHelp');
-    $('freeColor').oninput = function () { setFree(this.value); };
-    $('freeHex').onchange = function () { setFree(this.value.trim()); };
+    // campo hex: aplica ao digitar uma cor completa; ao sair do campo, volta para a cor atual se o texto for inválido
+    $('freeHex').oninput = function () { setFree(lerHex(this.value)); };
+    $('freeHex').onchange = function () {
+      if (!setFree(lerHex(this.value))) this.value = state.free;
+    };
+    // conta-gotas: só nos navegadores que têm a API (Chrome e Edge no computador)
+    if ('EyeDropper' in window) {
+      $('freeDrop').hidden = false;
+      $('freeDrop').onclick = () => {
+        new window.EyeDropper().open().then((r) => setFree(r.sRGBHex.toLowerCase())).catch(() => {});
+      };
+    }
     $('tgtSearch').oninput = renderGrid;
     $('tgtFinish').checked = !!state.showFinish;
     $('tgtFinish').onchange = function () {
@@ -170,6 +199,7 @@ export function createTargets(ctx) {
 
   /** Redesenha tudo (usado ao trocar de idioma). */
   function refresh() {
+    seletor.refresh();
     renderTabs();
     renderLines();
     renderGrid();

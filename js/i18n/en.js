@@ -142,9 +142,13 @@ export default {
   'target.search': 'Search code or name…',
   'target.showFinish': 'Show finish',
   'tab.free': 'Free',
-  'target.free.color': 'Free color',
   'target.free.hex': 'Free color in hexadecimal',
   'target.free.label': 'Free color',
+  'target.free.sv': 'Saturation and brightness',
+  'target.free.svText': 'saturation {s}%, brightness {v}%',
+  'target.free.hue': 'Hue',
+  'target.free.drop': 'Eyedropper',
+  'target.free.drop.title': 'Pick a color from anywhere on the screen (for example, from a photo open in another window)',
 
   // ---- 3 · Result ----
   'result.target': 'Target',
