@@ -76,7 +76,11 @@ export function createTargets(ctx) {
   function renderGrid() {
     const g = $('tgtGrid');
     g.innerHTML = '';
-    $('freeBox').style.display = state.tab === 'free' ? '' : 'none';
+    const livre = state.tab === 'free';
+    $('freeBox').style.display = livre ? '' : 'none';
+    // na cor livre não há o que buscar nem acabamento para mostrar
+    $('tgtSearch').style.display = livre ? 'none' : '';
+    $('tgtFinishBox').style.display = livre ? 'none' : '';
     if (state.tab === 'free') {
       $('freeColor').value = state.free;
       $('freeHex').value = state.free;
