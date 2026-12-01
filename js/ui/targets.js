@@ -161,7 +161,21 @@ export function createTargets(ctx) {
     if (!doSeletor) seletor.set(hex);
     $('freeSw').style.backgroundColor = hex;
     if (document.activeElement !== $('freeHex')) $('freeHex').value = hex;
+    // os campos R, G e B mostram a cor atual, menos o que estiver sendo digitado
+    CANAIS.forEach((id, i) => {
+      if (document.activeElement !== $(id)) $(id).value = parseInt(hex.slice(1 + 2 * i, 3 + 2 * i), 16);
+    });
   }
+
+  /** Cor dos campos R, G e B, ou `null` se algum não for um inteiro de 0 a 255. */
+  function lerRGB() {
+    const v = CANAIS.map((id) => $(id).value.trim());
+    if (!v.every((x) => /^\d{1,3}$/.test(x) && +x <= 255)) return null;
+    return '#' + v.map((x) => (+x).toString(16).padStart(2, '0')).join('');
+  }
+
+  /** Ids dos campos R, G e B da cor livre. */
+  const CANAIS = ['freeR', 'freeG', 'freeB'];
 
   /** Aceita "#rrggbb", "rrggbb" ou "#rgb" no campo hex. */
   function lerHex(texto) {
@@ -178,6 +192,18 @@ export function createTargets(ctx) {
     $('freeHex').onchange = function () {
       if (!setFree(lerHex(this.value))) this.value = state.free;
     };
+    // R, G e B (inteiros de 0 a 255): aplica ao digitar; ao sair do campo, corrige para o valor válido mais próximo
+    CANAIS.forEach((id) => {
+      $(id).oninput = () => {
+        const hex = lerRGB();
+        if (hex) setFree(hex);
+      };
+      $(id).onchange = function () {
+        const n = Math.round(Number(this.value));
+        this.value = Number.isFinite(n) ? Math.min(255, Math.max(0, n)) : '';
+        setFree(lerRGB() || state.free);
+      };
+    });
     // conta-gotas: só nos navegadores que têm a API (Chrome e Edge no computador)
     if ('EyeDropper' in window) {
       $('freeDrop').hidden = false;
