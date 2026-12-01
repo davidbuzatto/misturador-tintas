@@ -93,6 +93,8 @@ export default {
   'set.acrilex-brilhante': 'Brilhante',
   'set.acrilex-fosca-brilhante': 'Fosca + Brilhante',
   'set.acrilex-fosca-brilhante-chalk': 'Fosca + Brilhante + Chalk',
+  'approx.digital': 'cor aproximada: a amostra da marca é um degradê desenhado digitalmente, que em várias cores não bate com a foto do frasco',
+  'approx.render': 'cor aproximada: a amostra da marca é uma imagem renderizada em 3D, com luz e sombra (o branco aparece cinza), então a cor pode estar mais escura ou mais clara que a tinta real',
   'approx.gota': 'cor aproximada: a amostra da marca é uma gota de tinta com brilho e degradê, e a cor lida pode destoar um pouco da tinta real',
   'set.acrilex': 'Fosca',
   'set.tamiya-acrilica': 'Acrílica',

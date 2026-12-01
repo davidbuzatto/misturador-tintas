@@ -92,6 +92,8 @@ export default {
   'set.acrilex-brilhante': 'Gloss',
   'set.acrilex-fosca-brilhante': 'Matte + Gloss',
   'set.acrilex-fosca-brilhante-chalk': 'Matte + Gloss + Chalk',
+  'approx.digital': 'approximate color: the brand’s swatch is a digitally drawn gradient that, for several colors, does not match the bottle photo',
+  'approx.render': 'approximate color: the brand’s swatch is a 3D render with light and shade (white shows as grey), so the color may be darker or lighter than the real paint',
   'approx.gota': 'approximate color: the brand’s swatch is a paint blob with highlights and a gradient, so the measured color may differ a little from the real paint',
   'set.acrilex': 'Matte',
   'set.tamiya-acrilica': 'Acrylic',

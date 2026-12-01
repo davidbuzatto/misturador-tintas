@@ -16,6 +16,7 @@ necessários para usar o aplicativo**: os JSONs já estão no repositório. Serv
 | `extrair-tomcolors.mjs` | loja oficial <https://www.tomcolors.com.br> (20 páginas de categoria) | rede, ffmpeg | `dados/tomcolors-cores.json`, `tomcolors-medidas.json`, `tomcolors-conferir.md` |
 | `extrair-acrilex-linhas.py` | Catálogo Manualidades 2025 da Acrilex (PDF), mais `acrilex-nomes.json` (códigos e nomes das linhas Brilhante, Neon, Metal Colors, Chalk e Acrylic Colors) | Python com pdfplumber, Pillow e `pdftoppm` (poppler) | `dados/acrilex-linhas-cores.json` |
 | `extrair-artesania.py` | loja oficial da Artesanía Latina (primeira imagem de cada tinta), a partir de `artesania-lista.json` | Python com Pillow (baixa as imagens) | `dados/artesania-cores.json` |
+| `extrair-createx.py` | loja oficial da Createx (`products.json` das coleções e as imagens de amostra) | Python com Pillow (baixa as imagens; aceita `--pasta` com os JSON já baixados) | `dados/createx-cores.json` |
 | `extrair-occre.py` | loja oficial da OcCre (`products.json` da coleção e a primeira imagem de cada tinta); a lista de tintas segue a tabela de referências da marca | Python com Pillow (baixa as imagens; aceita `--produtos` com o JSON já baixado) | `dados/occre-cores.json` |
 | `extrair-talento.py` | catálogo de modelismo em PDF da Talento (V23-4), mais `talento-nomes.json` | Python com pdfplumber, Pillow e `pdftoppm` (poppler) | `dados/talento-cores.json` |
 | `extrair-phoenix.mjs` | site da loja <https://phoenix-special-colors.com.br/products> | rede (Node puro) | `dados/phoenix-cores.json` |

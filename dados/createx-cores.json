@@ -1,0 +1,1834 @@
+[
+ {
+  "code": "5201",
+  "name": "Opaque Blue",
+  "line": "Airbrush Opaque",
+  "aprox": "digital",
+  "hex": "#1b4a6e"
+ },
+ {
+  "code": "5202",
+  "name": "Opaque Purple",
+  "line": "Airbrush Opaque",
+  "aprox": "digital",
+  "hex": "#4d2178"
+ },
+ {
+  "code": "5203",
+  "name": "Opaque Lilac",
+  "line": "Airbrush Opaque",
+  "aprox": "digital",
+  "hex": "#7b6b9a"
+ },
+ {
+  "code": "5204",
+  "name": "Opaque Yellow",
+  "line": "Airbrush Opaque",
+  "aprox": "digital",
+  "hex": "#fddb1a"
+ },
+ {
+  "code": "5205",
+  "name": "Opaque Light Green",
+  "line": "Airbrush Opaque",
+  "aprox": "digital",
+  "hex": "#50ac52"
+ },
+ {
+  "code": "5206",
+  "name": "Opaque Aqua",
+  "line": "Airbrush Opaque",
+  "aprox": "digital",
+  "hex": "#41949a"
+ },
+ {
+  "code": "5207",
+  "name": "Opaque Sky Blue",
+  "line": "Airbrush Opaque",
+  "aprox": "digital",
+  "hex": "#33a0c8"
+ },
+ {
+  "code": "5208",
+  "name": "Opaque Coral",
+  "line": "Airbrush Opaque",
+  "aprox": "digital",
+  "hex": "#f04d14"
+ },
+ {
+  "code": "5210",
+  "name": "Opaque Red",
+  "line": "Airbrush Opaque",
+  "aprox": "digital",
+  "hex": "#ff0908"
+ },
+ {
+  "code": "5211",
+  "name": "Opaque Black",
+  "line": "Airbrush Opaque",
+  "aprox": "digital",
+  "hex": "#000000"
+ },
+ {
+  "code": "5212",
+  "name": "Opaque White",
+  "line": "Airbrush Opaque",
+  "aprox": "digital",
+  "hex": "#ffffff"
+ },
+ {
+  "code": "5213",
+  "name": "Opaque Blue Surf",
+  "line": "Airbrush Opaque",
+  "hex": "#5597d3"
+ },
+ {
+  "code": "5102",
+  "name": "Transparent Violet",
+  "line": "Airbrush Transparent",
+  "aprox": "digital",
+  "hex": "#451771",
+  "finish": "Clear"
+ },
+ {
+  "code": "5103",
+  "name": "Transparent Red Violet",
+  "line": "Airbrush Transparent",
+  "aprox": "digital",
+  "hex": "#611872",
+  "finish": "Clear"
+ },
+ {
+  "code": "5105",
+  "name": "Transparent Caribbean Blue",
+  "line": "Airbrush Transparent",
+  "aprox": "digital",
+  "hex": "#497d95",
+  "finish": "Clear"
+ },
+ {
+  "code": "5106",
+  "name": "Transparent Brite Blue",
+  "line": "Airbrush Transparent",
+  "aprox": "digital",
+  "hex": "#0a41a8",
+  "finish": "Clear"
+ },
+ {
+  "code": "5107",
+  "name": "Transparent Ultramarine Blue",
+  "line": "Airbrush Transparent",
+  "aprox": "digital",
+  "hex": "#01327e",
+  "finish": "Clear"
+ },
+ {
+  "code": "5108",
+  "name": "Transparent Deep Blue",
+  "line": "Airbrush Transparent",
+  "aprox": "digital",
+  "hex": "#00026f",
+  "finish": "Clear"
+ },
+ {
+  "code": "5109",
+  "name": "Transparent Brite Green",
+  "line": "Airbrush Transparent",
+  "aprox": "digital",
+  "hex": "#237549",
+  "finish": "Clear"
+ },
+ {
+  "code": "5110",
+  "name": "Transparent Forest Green",
+  "line": "Airbrush Transparent",
+  "aprox": "digital",
+  "hex": "#004619",
+  "finish": "Clear"
+ },
+ {
+  "code": "5111",
+  "name": "Transparent Aqua",
+  "line": "Airbrush Transparent",
+  "aprox": "digital",
+  "hex": "#007891",
+  "finish": "Clear"
+ },
+ {
+  "code": "5112",
+  "name": "Transparent Turquoise",
+  "line": "Airbrush Transparent",
+  "aprox": "digital",
+  "hex": "#0f5068",
+  "finish": "Clear"
+ },
+ {
+  "code": "5113",
+  "name": "Transparent Sunrise Yellow",
+  "line": "Airbrush Transparent",
+  "aprox": "digital",
+  "hex": "#facd33",
+  "finish": "Clear"
+ },
+ {
+  "code": "5114",
+  "name": "Transparent Brite Yellow",
+  "line": "Airbrush Transparent",
+  "aprox": "digital",
+  "hex": "#fef500",
+  "finish": "Clear"
+ },
+ {
+  "code": "5115",
+  "name": "Transparent Leaf Green",
+  "line": "Airbrush Transparent",
+  "aprox": "digital",
+  "hex": "#1a7800",
+  "finish": "Clear"
+ },
+ {
+  "code": "5116",
+  "name": "Transparent Tropical Green",
+  "line": "Airbrush Transparent",
+  "aprox": "digital",
+  "hex": "#2c580b",
+  "finish": "Clear"
+ },
+ {
+  "code": "5117",
+  "name": "Transparent Brite Red",
+  "line": "Airbrush Transparent",
+  "aprox": "digital",
+  "hex": "#fe0000",
+  "finish": "Clear"
+ },
+ {
+  "code": "5118",
+  "name": "Sunset Red",
+  "line": "Airbrush Transparent",
+  "aprox": "digital",
+  "hex": "#ff3900",
+  "finish": "Clear"
+ },
+ {
+  "code": "5119",
+  "name": "Transparent Orange",
+  "line": "Airbrush Transparent",
+  "aprox": "digital",
+  "hex": "#ff5d1b",
+  "finish": "Clear"
+ },
+ {
+  "code": "5121",
+  "name": "Transparent Flamingo Pink",
+  "line": "Airbrush Transparent",
+  "aprox": "digital",
+  "hex": "#fc4e9d",
+  "finish": "Clear"
+ },
+ {
+  "code": "5122",
+  "name": "Transparent Fuchsia",
+  "line": "Airbrush Transparent",
+  "aprox": "digital",
+  "hex": "#ba0669",
+  "finish": "Clear"
+ },
+ {
+  "code": "5123",
+  "name": "Transparent Burgundy",
+  "line": "Airbrush Transparent",
+  "aprox": "digital",
+  "hex": "#781833",
+  "finish": "Clear"
+ },
+ {
+  "code": "5124",
+  "name": "Transparent Deep Red",
+  "line": "Airbrush Transparent",
+  "aprox": "digital",
+  "hex": "#9a0508",
+  "finish": "Clear"
+ },
+ {
+  "code": "5125",
+  "name": "Transparent Peach",
+  "line": "Airbrush Transparent",
+  "aprox": "digital",
+  "hex": "#db9d7e",
+  "finish": "Clear"
+ },
+ {
+  "code": "5126",
+  "name": "Transparent Sand",
+  "line": "Airbrush Transparent",
+  "aprox": "digital",
+  "hex": "#c98765",
+  "finish": "Clear"
+ },
+ {
+  "code": "5127",
+  "name": "Transparent Light Brown",
+  "line": "Airbrush Transparent",
+  "aprox": "digital",
+  "hex": "#a76b35",
+  "finish": "Clear"
+ },
+ {
+  "code": "5128",
+  "name": "Transparent Dark Brown",
+  "line": "Airbrush Transparent",
+  "aprox": "digital",
+  "hex": "#733f17",
+  "finish": "Clear"
+ },
+ {
+  "code": "5129",
+  "name": "Transparent Medium Gray",
+  "line": "Airbrush Transparent",
+  "aprox": "digital",
+  "hex": "#5e5e5e",
+  "finish": "Clear"
+ },
+ {
+  "code": "5131",
+  "name": "Transparent White",
+  "line": "Airbrush Transparent",
+  "aprox": "digital",
+  "hex": "#ffffff",
+  "finish": "Clear"
+ },
+ {
+  "code": "5132",
+  "name": "Transparent Black",
+  "line": "Airbrush Transparent",
+  "aprox": "digital",
+  "hex": "#171717",
+  "finish": "Clear"
+ },
+ {
+  "code": "5133",
+  "name": "Transparent Canary Yellow",
+  "line": "Airbrush Transparent",
+  "aprox": "digital",
+  "hex": "#ffe900",
+  "finish": "Clear"
+ },
+ {
+  "code": "5134",
+  "name": "Transparent Maui Blue",
+  "line": "Airbrush Transparent",
+  "aprox": "digital",
+  "hex": "#004682",
+  "finish": "Clear"
+ },
+ {
+  "code": "5135",
+  "name": "Transparent Purple",
+  "line": "Airbrush Transparent",
+  "aprox": "digital",
+  "hex": "#592d81",
+  "finish": "Clear"
+ },
+ {
+  "code": "5136",
+  "name": "Transparent Red Oxide",
+  "line": "Airbrush Transparent",
+  "aprox": "digital",
+  "hex": "#6e1102",
+  "finish": "Clear"
+ },
+ {
+  "code": "5137",
+  "name": "Transparent Crimson",
+  "line": "Airbrush Transparent",
+  "aprox": "digital",
+  "hex": "#ff1a31",
+  "finish": "Clear"
+ },
+ {
+  "code": "5138",
+  "name": "Transparent Carmine",
+  "line": "Airbrush Transparent",
+  "aprox": "digital",
+  "hex": "#ba112f",
+  "finish": "Clear"
+ },
+ {
+  "code": "5401",
+  "name": "Fluorescent Violet",
+  "line": "Airbrush Fluorescent",
+  "aprox": "digital",
+  "hex": "#4203ac",
+  "finish": "Fluo"
+ },
+ {
+  "code": "5402",
+  "name": "Fluorescent Raspberry",
+  "line": "Airbrush Fluorescent",
+  "aprox": "digital",
+  "hex": "#b21598",
+  "finish": "Fluo"
+ },
+ {
+  "code": "5403",
+  "name": "Fluorescent Blue",
+  "line": "Airbrush Fluorescent",
+  "aprox": "digital",
+  "hex": "#07346d",
+  "finish": "Fluo"
+ },
+ {
+  "code": "5404",
+  "name": "Fluorescent Green",
+  "line": "Airbrush Fluorescent",
+  "aprox": "digital",
+  "hex": "#12ac16",
+  "finish": "Fluo"
+ },
+ {
+  "code": "5405",
+  "name": "Fluorescent Yellow",
+  "line": "Airbrush Fluorescent",
+  "aprox": "digital",
+  "hex": "#fef200",
+  "finish": "Fluo"
+ },
+ {
+  "code": "5406",
+  "name": "Fluorescent Magenta",
+  "line": "Airbrush Fluorescent",
+  "aprox": "digital",
+  "hex": "#c910c5",
+  "finish": "Fluo"
+ },
+ {
+  "code": "5407",
+  "name": "Fluorescent Hot Pink",
+  "line": "Airbrush Fluorescent",
+  "aprox": "digital",
+  "hex": "#f01476",
+  "finish": "Fluo"
+ },
+ {
+  "code": "5408",
+  "name": "Fluorescent Red",
+  "line": "Airbrush Fluorescent",
+  "aprox": "digital",
+  "hex": "#fe0000",
+  "finish": "Fluo"
+ },
+ {
+  "code": "5409",
+  "name": "Fluorescent Orange",
+  "line": "Airbrush Fluorescent",
+  "aprox": "digital",
+  "hex": "#fe4606",
+  "finish": "Fluo"
+ },
+ {
+  "code": "5410",
+  "name": "Fluorescent Sunburst",
+  "line": "Airbrush Fluorescent",
+  "aprox": "digital",
+  "hex": "#ff9600",
+  "finish": "Fluo"
+ },
+ {
+  "code": "5411",
+  "name": "Fluorescent Antifreeze Green",
+  "line": "Airbrush Fluorescent",
+  "aprox": "frasco",
+  "hex": "#8eb400",
+  "finish": "Fluo"
+ },
+ {
+  "code": "5301",
+  "name": "Pearlized Purple",
+  "line": "Airbrush Pearlized",
+  "aprox": "digital",
+  "hex": "#13103b",
+  "finish": "Pearl"
+ },
+ {
+  "code": "5302",
+  "name": "Pearlized Magenta",
+  "line": "Airbrush Pearlized",
+  "aprox": "digital",
+  "hex": "#bc215b",
+  "finish": "Pearl"
+ },
+ {
+  "code": "5303",
+  "name": "Pearlized Turquoise",
+  "line": "Airbrush Pearlized",
+  "aprox": "digital",
+  "hex": "#03496c",
+  "finish": "Pearl"
+ },
+ {
+  "code": "5304",
+  "name": "Pearlized Blue",
+  "line": "Airbrush Pearlized",
+  "aprox": "digital",
+  "hex": "#004d97",
+  "finish": "Pearl"
+ },
+ {
+  "code": "5305",
+  "name": "Pearlized Green",
+  "line": "Airbrush Pearlized",
+  "aprox": "digital",
+  "hex": "#096521",
+  "finish": "Pearl"
+ },
+ {
+  "code": "5306",
+  "name": "Pearlized Copper",
+  "line": "Airbrush Pearlized",
+  "aprox": "digital",
+  "hex": "#bc481a",
+  "finish": "Pearl"
+ },
+ {
+  "code": "5307",
+  "name": "Pearlized Satin Gold",
+  "line": "Airbrush Pearlized",
+  "aprox": "digital",
+  "hex": "#df9b30",
+  "finish": "Pearl"
+ },
+ {
+  "code": "5308",
+  "name": "Pearlized Silver",
+  "line": "Airbrush Pearlized",
+  "aprox": "digital",
+  "hex": "#7b7b7b",
+  "finish": "Pearl"
+ },
+ {
+  "code": "5309",
+  "name": "Pearlized Red",
+  "line": "Airbrush Pearlized",
+  "aprox": "digital",
+  "hex": "#a50010",
+  "finish": "Pearl"
+ },
+ {
+  "code": "5310",
+  "name": "Pearlized White",
+  "line": "Airbrush Pearlized",
+  "aprox": "digital",
+  "hex": "#f5f6f8",
+  "finish": "Pearl"
+ },
+ {
+  "code": "5311",
+  "name": "Pearlized Pineapple",
+  "line": "Airbrush Pearlized",
+  "aprox": "digital",
+  "hex": "#fbcc08",
+  "finish": "Pearl"
+ },
+ {
+  "code": "5312",
+  "name": "Pearlized Tangerine",
+  "line": "Airbrush Pearlized",
+  "aprox": "digital",
+  "hex": "#fc6601",
+  "finish": "Pearl"
+ },
+ {
+  "code": "5313",
+  "name": "Pearlized Lime",
+  "line": "Airbrush Pearlized",
+  "aprox": "digital",
+  "hex": "#489f36",
+  "finish": "Pearl"
+ },
+ {
+  "code": "5314",
+  "name": "Pearlized Plum",
+  "line": "Airbrush Pearlized",
+  "aprox": "digital",
+  "hex": "#320a51",
+  "finish": "Pearl"
+ },
+ {
+  "code": "5315",
+  "name": "Pearlized Black",
+  "line": "Airbrush Pearlized",
+  "aprox": "digital",
+  "hex": "#090909",
+  "finish": "Pearl"
+ },
+ {
+  "code": "5316",
+  "name": "Pearlized Platinum",
+  "line": "Airbrush Pearlized",
+  "aprox": "digital",
+  "hex": "#9a9f98",
+  "finish": "Pearl"
+ },
+ {
+  "code": "5317",
+  "name": "Pearlized Lime Ice",
+  "line": "Airbrush Pearlized",
+  "aprox": "digital",
+  "hex": "#47bb72",
+  "finish": "Pearl"
+ },
+ {
+  "code": "5501",
+  "name": "Iridescent Red",
+  "line": "Airbrush Pearlized",
+  "aprox": "digital",
+  "hex": "#a60032",
+  "finish": "Pearl"
+ },
+ {
+  "code": "5502",
+  "name": "Iridescent Scarlet",
+  "line": "Airbrush Pearlized",
+  "aprox": "digital",
+  "hex": "#fe370c",
+  "finish": "Pearl"
+ },
+ {
+  "code": "5503",
+  "name": "Iridescent Yellow",
+  "line": "Airbrush Pearlized",
+  "aprox": "digital",
+  "hex": "#f6c00a",
+  "finish": "Pearl"
+ },
+ {
+  "code": "5504",
+  "name": "Iridescent Turquoise",
+  "line": "Airbrush Pearlized",
+  "aprox": "digital",
+  "hex": "#007a7f",
+  "finish": "Pearl"
+ },
+ {
+  "code": "5505",
+  "name": "Iridescent Electric Blue",
+  "line": "Airbrush Pearlized",
+  "aprox": "digital",
+  "hex": "#003d69",
+  "finish": "Pearl"
+ },
+ {
+  "code": "5506",
+  "name": "Iridescent Violet",
+  "line": "Airbrush Pearlized",
+  "aprox": "digital",
+  "hex": "#4e1d92",
+  "finish": "Pearl"
+ },
+ {
+  "code": "5507",
+  "name": "Iridescent Green",
+  "line": "Airbrush Pearlized",
+  "aprox": "digital",
+  "hex": "#067001",
+  "finish": "Pearl"
+ },
+ {
+  "code": "5508",
+  "name": "Iridescent Fuchsia",
+  "line": "Airbrush Pearlized",
+  "aprox": "digital",
+  "hex": "#720578",
+  "finish": "Pearl"
+ },
+ {
+  "code": "W030",
+  "name": "Opaque White",
+  "line": "Wicked Opaque",
+  "aprox": "render",
+  "hex": "#b9b9b9"
+ },
+ {
+  "code": "W031",
+  "name": "Opaque Black",
+  "line": "Wicked Opaque",
+  "aprox": "render",
+  "hex": "#0e0e0e"
+ },
+ {
+  "code": "W080",
+  "name": "Opaque Hansa Yellow",
+  "line": "Wicked Opaque",
+  "aprox": "render",
+  "hex": "#c3a600"
+ },
+ {
+  "code": "W081",
+  "name": "Opaque Bismuth Vanadate Yellow",
+  "line": "Wicked Opaque",
+  "aprox": "render",
+  "hex": "#cab500"
+ },
+ {
+  "code": "W082",
+  "name": "Opaque Pyrrole Orange",
+  "line": "Wicked Opaque",
+  "aprox": "render",
+  "hex": "#da6b00"
+ },
+ {
+  "code": "W083",
+  "name": "Opaque Pyrrole Red",
+  "line": "Wicked Opaque",
+  "aprox": "render",
+  "hex": "#db0801"
+ },
+ {
+  "code": "W084",
+  "name": "Opaque Phthalo Green",
+  "line": "Wicked Opaque",
+  "aprox": "render",
+  "hex": "#002331"
+ },
+ {
+  "code": "W085",
+  "name": "Opaque Limelight Green",
+  "line": "Wicked Opaque",
+  "aprox": "render",
+  "hex": "#a3b900"
+ },
+ {
+  "code": "W086",
+  "name": "Opaque Phthalo Blue",
+  "line": "Wicked Opaque",
+  "aprox": "render",
+  "hex": "#000c4c"
+ },
+ {
+  "code": "W087",
+  "name": "Opaque Daylight Blue",
+  "line": "Wicked Opaque",
+  "aprox": "render",
+  "hex": "#0079b0"
+ },
+ {
+  "code": "W088",
+  "name": "Opaque Dioxazine Purple",
+  "line": "Wicked Opaque",
+  "aprox": "render",
+  "hex": "#160c15"
+ },
+ {
+  "code": "W089",
+  "name": "Opaque Cream",
+  "line": "Wicked Opaque",
+  "aprox": "render",
+  "hex": "#c5c1bb"
+ },
+ {
+  "code": "W090",
+  "name": "Opaque Red Oxide",
+  "line": "Wicked Opaque",
+  "aprox": "render",
+  "hex": "#aa4f3c"
+ },
+ {
+  "code": "W091",
+  "name": "Opaque Yellow Oxide",
+  "line": "Wicked Opaque",
+  "aprox": "render",
+  "hex": "#d2970b"
+ },
+ {
+  "code": "W092",
+  "name": "Opaque Brown Oxide",
+  "line": "Wicked Opaque",
+  "aprox": "render",
+  "hex": "#6e3021"
+ },
+ {
+  "code": "W093",
+  "name": "Opaque Black Oxide",
+  "line": "Wicked Opaque",
+  "aprox": "render",
+  "hex": "#3b2c25"
+ },
+ {
+  "code": "W094",
+  "name": "Opaque Burnt Sienna",
+  "line": "Wicked Opaque",
+  "aprox": "render",
+  "hex": "#b34a35"
+ },
+ {
+  "code": "W095",
+  "name": "Opaque Raw Sienna",
+  "line": "Wicked Opaque",
+  "aprox": "render",
+  "hex": "#edb701"
+ },
+ {
+  "code": "W096",
+  "name": "Opaque Burnt Umber",
+  "line": "Wicked Opaque",
+  "aprox": "render",
+  "hex": "#94664c"
+ },
+ {
+  "code": "W097",
+  "name": "Opaque Raw Umber",
+  "line": "Wicked Opaque",
+  "aprox": "render",
+  "hex": "#544943"
+ },
+ {
+  "code": "W098",
+  "name": "Opaque Flat Black",
+  "line": "Wicked Opaque",
+  "aprox": "render",
+  "hex": "#2b2b2b"
+ },
+ {
+  "code": "W099",
+  "name": "Opaque Teal",
+  "line": "Wicked Opaque",
+  "aprox": "render",
+  "hex": "#60c1df"
+ },
+ {
+  "code": "W109",
+  "name": "Opaque Titan Buff",
+  "line": "Wicked Opaque",
+  "aprox": "render",
+  "hex": "#e9e2d2"
+ },
+ {
+  "code": "W116",
+  "name": "Opaque Ultramarine Blue",
+  "line": "Wicked Opaque",
+  "aprox": "render",
+  "hex": "#4d2f2f"
+ },
+ {
+  "code": "W117",
+  "name": "Opaque Magenta",
+  "line": "Wicked Opaque",
+  "aprox": "render",
+  "hex": "#564442"
+ },
+ {
+  "code": "W001",
+  "name": "White",
+  "line": "Wicked Colors",
+  "aprox": "render",
+  "hex": "#e7e7e7"
+ },
+ {
+  "code": "W002",
+  "name": "Black",
+  "line": "Wicked Colors",
+  "aprox": "render",
+  "hex": "#0e0e0e"
+ },
+ {
+  "code": "W003",
+  "name": "Yellow",
+  "line": "Wicked Colors",
+  "aprox": "render",
+  "hex": "#ffe001"
+ },
+ {
+  "code": "W004",
+  "name": "Orange",
+  "line": "Wicked Colors",
+  "aprox": "render",
+  "hex": "#dc6e18"
+ },
+ {
+  "code": "W005",
+  "name": "Red",
+  "line": "Wicked Colors",
+  "aprox": "render",
+  "hex": "#d00000"
+ },
+ {
+  "code": "W006",
+  "name": "Violet",
+  "line": "Wicked Colors",
+  "aprox": "render",
+  "hex": "#200f82"
+ },
+ {
+  "code": "W007",
+  "name": "Blue",
+  "line": "Wicked Colors",
+  "aprox": "render",
+  "hex": "#013eba"
+ },
+ {
+  "code": "W008",
+  "name": "Deep Blue",
+  "line": "Wicked Colors",
+  "aprox": "render",
+  "hex": "#050523"
+ },
+ {
+  "code": "W009",
+  "name": "Phthalo Green",
+  "line": "Wicked Colors",
+  "aprox": "render",
+  "hex": "#013a4d"
+ },
+ {
+  "code": "W010",
+  "name": "Brown",
+  "line": "Wicked Colors",
+  "aprox": "render",
+  "hex": "#913e0f"
+ },
+ {
+  "code": "W011",
+  "name": "Golden Yellow",
+  "line": "Wicked Colors",
+  "aprox": "render",
+  "hex": "#d1a124"
+ },
+ {
+  "code": "W012",
+  "name": "Red Oxide",
+  "line": "Wicked Colors",
+  "aprox": "render",
+  "hex": "#a21f01"
+ },
+ {
+  "code": "W013",
+  "name": "Laguna Blue",
+  "line": "Wicked Colors",
+  "aprox": "render",
+  "hex": "#01b1db"
+ },
+ {
+  "code": "W014",
+  "name": "Grey",
+  "line": "Wicked Colors",
+  "aprox": "render",
+  "hex": "#697478"
+ },
+ {
+  "code": "W015",
+  "name": "Crimson",
+  "line": "Wicked Colors",
+  "aprox": "render",
+  "hex": "#ee1109"
+ },
+ {
+  "code": "W016",
+  "name": "Apple Green",
+  "line": "Wicked Colors",
+  "aprox": "render",
+  "hex": "#4bb300"
+ },
+ {
+  "code": "W017",
+  "name": "High Gloss White",
+  "line": "Wicked Colors",
+  "aprox": "render",
+  "hex": "#e6e6e6"
+ },
+ {
+  "code": "W018",
+  "name": "High Gloss Black",
+  "line": "Wicked Colors",
+  "aprox": "render",
+  "hex": "#0e0e0e"
+ },
+ {
+  "code": "W050",
+  "name": "Detail White",
+  "line": "Wicked Detail",
+  "aprox": "render",
+  "hex": "#e7e7e7",
+  "finish": "Clear"
+ },
+ {
+  "code": "W051",
+  "name": "Detail Black",
+  "line": "Wicked Detail",
+  "aprox": "render",
+  "hex": "#0b0b0d",
+  "finish": "Clear"
+ },
+ {
+  "code": "W052",
+  "name": "Detail Yellow",
+  "line": "Wicked Detail",
+  "aprox": "render",
+  "hex": "#d2bf34",
+  "finish": "Clear"
+ },
+ {
+  "code": "W053",
+  "name": "Detail Scarlet",
+  "line": "Wicked Detail",
+  "aprox": "render",
+  "hex": "#ab0101",
+  "finish": "Clear"
+ },
+ {
+  "code": "W054",
+  "name": "Detail Orange",
+  "line": "Wicked Detail",
+  "aprox": "render",
+  "hex": "#d44a01",
+  "finish": "Clear"
+ },
+ {
+  "code": "W055",
+  "name": "Detail Violet",
+  "line": "Wicked Detail",
+  "aprox": "render",
+  "hex": "#1a0a29",
+  "finish": "Clear"
+ },
+ {
+  "code": "W057",
+  "name": "Detail Blue Violet",
+  "line": "Wicked Detail",
+  "aprox": "render",
+  "hex": "#010437",
+  "finish": "Clear"
+ },
+ {
+  "code": "W058",
+  "name": "Detail Blue Green",
+  "line": "Wicked Detail",
+  "aprox": "render",
+  "hex": "#011132",
+  "finish": "Clear"
+ },
+ {
+  "code": "W059",
+  "name": "Detail Moss Green",
+  "line": "Wicked Detail",
+  "aprox": "render",
+  "hex": "#151c0a",
+  "finish": "Clear"
+ },
+ {
+  "code": "W060",
+  "name": "Detail Viridian",
+  "line": "Wicked Detail",
+  "aprox": "render",
+  "hex": "#706e71",
+  "finish": "Clear"
+ },
+ {
+  "code": "W061",
+  "name": "Detail Cobalt Blue",
+  "line": "Wicked Detail",
+  "aprox": "render",
+  "hex": "#001264",
+  "finish": "Clear"
+ },
+ {
+  "code": "W062",
+  "name": "Detail Cerulean Blue",
+  "line": "Wicked Detail",
+  "aprox": "render",
+  "hex": "#010f44",
+  "finish": "Clear"
+ },
+ {
+  "code": "W063",
+  "name": "Detail Carmine",
+  "line": "Wicked Detail",
+  "aprox": "render",
+  "hex": "#bf0007",
+  "finish": "Clear"
+ },
+ {
+  "code": "W064",
+  "name": "Detail Magenta",
+  "line": "Wicked Detail",
+  "aprox": "render",
+  "hex": "#990015",
+  "finish": "Clear"
+ },
+ {
+  "code": "W065",
+  "name": "Detail Yellow Ochre",
+  "line": "Wicked Detail",
+  "aprox": "render",
+  "hex": "#bf5e01",
+  "finish": "Clear"
+ },
+ {
+  "code": "W066",
+  "name": "Detail Burnt Orange",
+  "line": "Wicked Detail",
+  "aprox": "render",
+  "hex": "#710100",
+  "finish": "Clear"
+ },
+ {
+  "code": "W067",
+  "name": "Detail Raw Sienna",
+  "line": "Wicked Detail",
+  "aprox": "render",
+  "hex": "#faad01",
+  "finish": "Clear"
+ },
+ {
+  "code": "W068",
+  "name": "Detail Raw Umber",
+  "line": "Wicked Detail",
+  "aprox": "render",
+  "hex": "#0d0d05",
+  "finish": "Clear"
+ },
+ {
+  "code": "W069",
+  "name": "Detail Burnt Umber",
+  "line": "Wicked Detail",
+  "aprox": "render",
+  "hex": "#3d1909",
+  "finish": "Clear"
+ },
+ {
+  "code": "W070",
+  "name": "Detail Sepia",
+  "line": "Wicked Detail",
+  "aprox": "render",
+  "hex": "#3b1b09",
+  "finish": "Clear"
+ },
+ {
+  "code": "W071",
+  "name": "Detail Paynes Grey",
+  "line": "Wicked Detail",
+  "aprox": "render",
+  "hex": "#0b0c0e",
+  "finish": "Clear"
+ },
+ {
+  "code": "W072",
+  "name": "Detail Smoke Black",
+  "line": "Wicked Detail",
+  "aprox": "render",
+  "hex": "#160c0d",
+  "finish": "Clear"
+ },
+ {
+  "code": "W073",
+  "name": "Detail Flesh Tone",
+  "line": "Wicked Detail",
+  "aprox": "render",
+  "hex": "#dc7a49",
+  "finish": "Clear"
+ },
+ {
+  "code": "W074",
+  "name": "Detail Burnt Sienna",
+  "line": "Wicked Detail",
+  "aprox": "render",
+  "hex": "#761b01",
+  "finish": "Clear"
+ },
+ {
+  "code": "W075",
+  "name": "Detail Black Magenta",
+  "line": "Wicked Detail",
+  "aprox": "render",
+  "hex": "#0f0e0f",
+  "finish": "Clear"
+ },
+ {
+  "code": "W076",
+  "name": "Detail Cory Saint Clair’s Universal Fleshtone",
+  "line": "Wicked Detail",
+  "aprox": "render",
+  "hex": "#b7917e",
+  "finish": "Clear"
+ },
+ {
+  "code": "W019",
+  "name": "Fluorescent Aqua",
+  "line": "Wicked Fluorescent",
+  "aprox": "render",
+  "hex": "#00a09a",
+  "finish": "Fluo"
+ },
+ {
+  "code": "W020",
+  "name": "Fluorescent Purple",
+  "line": "Wicked Fluorescent",
+  "aprox": "render",
+  "hex": "#9400a9",
+  "finish": "Fluo"
+ },
+ {
+  "code": "W021",
+  "name": "Fluorescent Raspberry",
+  "line": "Wicked Fluorescent",
+  "aprox": "render",
+  "hex": "#980086",
+  "finish": "Fluo"
+ },
+ {
+  "code": "W022",
+  "name": "Fluorescent Red",
+  "line": "Wicked Fluorescent",
+  "aprox": "render",
+  "hex": "#f24318",
+  "finish": "Fluo"
+ },
+ {
+  "code": "W023",
+  "name": "Fluorescent Green",
+  "line": "Wicked Fluorescent",
+  "aprox": "render",
+  "hex": "#009400",
+  "finish": "Fluo"
+ },
+ {
+  "code": "W024",
+  "name": "Fluorescent Yellow",
+  "line": "Wicked Fluorescent",
+  "aprox": "render",
+  "hex": "#d2b708",
+  "finish": "Fluo"
+ },
+ {
+  "code": "W025",
+  "name": "Fluorescent Sunburst",
+  "line": "Wicked Fluorescent",
+  "aprox": "render",
+  "hex": "#cc5d01",
+  "finish": "Fluo"
+ },
+ {
+  "code": "W026",
+  "name": "Fluorescent Pink",
+  "line": "Wicked Fluorescent",
+  "aprox": "render",
+  "hex": "#e3004a",
+  "finish": "Fluo"
+ },
+ {
+  "code": "W027",
+  "name": "Fluorescent Orange",
+  "line": "Wicked Fluorescent",
+  "aprox": "render",
+  "hex": "#dd3b0c",
+  "finish": "Fluo"
+ },
+ {
+  "code": "W028",
+  "name": "Fluorescent Blue",
+  "line": "Wicked Fluorescent",
+  "aprox": "render",
+  "hex": "#003bab",
+  "finish": "Fluo"
+ },
+ {
+  "code": "W029",
+  "name": "Fluorescent Magenta",
+  "line": "Wicked Fluorescent",
+  "aprox": "render",
+  "hex": "#ff0059",
+  "finish": "Fluo"
+ },
+ {
+  "code": "W118",
+  "name": "Fluorescent White",
+  "line": "Wicked Fluorescent",
+  "aprox": "render",
+  "hex": "#2d1c20",
+  "finish": "Fluo"
+ },
+ {
+  "code": "W119",
+  "name": "Fluorescent Antifreeze Green",
+  "line": "Wicked Fluorescent",
+  "aprox": "render",
+  "hex": "#3e3834",
+  "finish": "Fluo"
+ },
+ {
+  "code": "W300",
+  "name": "Pearl Black",
+  "line": "Wicked Pearl & Metallic",
+  "aprox": "render",
+  "hex": "#252526",
+  "finish": "Pearl"
+ },
+ {
+  "code": "W301",
+  "name": "Pearl White",
+  "line": "Wicked Pearl & Metallic",
+  "aprox": "render",
+  "hex": "#dddad3",
+  "finish": "Pearl"
+ },
+ {
+  "code": "W302",
+  "name": "Pearl Yellow",
+  "line": "Wicked Pearl & Metallic",
+  "aprox": "render",
+  "hex": "#efc902",
+  "finish": "Pearl"
+ },
+ {
+  "code": "W303",
+  "name": "Pearl Red",
+  "line": "Wicked Pearl & Metallic",
+  "aprox": "render",
+  "hex": "#d80102",
+  "finish": "Pearl"
+ },
+ {
+  "code": "W304",
+  "name": "Pearl Blue",
+  "line": "Wicked Pearl & Metallic",
+  "aprox": "render",
+  "hex": "#0559cf",
+  "finish": "Pearl"
+ },
+ {
+  "code": "W305",
+  "name": "Pearl Lime Green",
+  "line": "Wicked Pearl & Metallic",
+  "aprox": "render",
+  "hex": "#b3cf01",
+  "finish": "Pearl"
+ },
+ {
+  "code": "W306",
+  "name": "Pearl Orange",
+  "line": "Wicked Pearl & Metallic",
+  "aprox": "render",
+  "hex": "#fd9505",
+  "finish": "Pearl"
+ },
+ {
+  "code": "W307",
+  "name": "Pearl Plum",
+  "line": "Wicked Pearl & Metallic",
+  "aprox": "render",
+  "hex": "#623ab6",
+  "finish": "Pearl"
+ },
+ {
+  "code": "W308",
+  "name": "Pearl Green",
+  "line": "Wicked Pearl & Metallic",
+  "aprox": "render",
+  "hex": "#038485",
+  "finish": "Pearl"
+ },
+ {
+  "code": "W309",
+  "name": "Pearl Teal",
+  "line": "Wicked Pearl & Metallic",
+  "aprox": "render",
+  "hex": "#06b6c8",
+  "finish": "Pearl"
+ },
+ {
+  "code": "W310",
+  "name": "Pearl Magenta",
+  "line": "Wicked Pearl & Metallic",
+  "aprox": "render",
+  "hex": "#f51395",
+  "finish": "Pearl"
+ },
+ {
+  "code": "W311",
+  "name": "Pearl Purple",
+  "line": "Wicked Pearl & Metallic",
+  "aprox": "render",
+  "hex": "#281376",
+  "finish": "Pearl"
+ },
+ {
+  "code": "W312",
+  "name": "Pearl Silver",
+  "line": "Wicked Pearl & Metallic",
+  "aprox": "render",
+  "hex": "#a8adab",
+  "finish": "Pearl"
+ },
+ {
+  "code": "W313",
+  "name": "Pearl Gold",
+  "line": "Wicked Pearl & Metallic",
+  "aprox": "render",
+  "hex": "#f6c015",
+  "finish": "Pearl"
+ },
+ {
+  "code": "W350",
+  "name": "Metallic Gold",
+  "line": "Wicked Pearl & Metallic",
+  "aprox": "render",
+  "hex": "#e9b016",
+  "finish": "Metallic"
+ },
+ {
+  "code": "W351",
+  "name": "Metallic Silver",
+  "line": "Wicked Pearl & Metallic",
+  "aprox": "render",
+  "hex": "#afadb2",
+  "finish": "Metallic"
+ },
+ {
+  "code": "W352",
+  "name": "Metallic Platinum",
+  "line": "Wicked Pearl & Metallic",
+  "aprox": "render",
+  "hex": "#aeaa9e",
+  "finish": "Metallic"
+ },
+ {
+  "code": "W353",
+  "name": "Metallic Fastback Green",
+  "line": "Wicked Pearl & Metallic",
+  "aprox": "render",
+  "hex": "#537970",
+  "finish": "Metallic"
+ },
+ {
+  "code": "W354",
+  "name": "Aluminum Medium",
+  "line": "Wicked Pearl & Metallic",
+  "aprox": "render",
+  "hex": "#d1d6d8",
+  "finish": "Metallic"
+ },
+ {
+  "code": "W355",
+  "name": "Aluminum Fine",
+  "line": "Wicked Pearl & Metallic",
+  "aprox": "render",
+  "hex": "#d6d8d8",
+  "finish": "Metallic"
+ },
+ {
+  "code": "W356",
+  "name": "Aluminum Coarse",
+  "line": "Wicked Pearl & Metallic",
+  "aprox": "render",
+  "hex": "#ccd4d7",
+  "finish": "Metallic"
+ },
+ {
+  "code": "W357",
+  "name": "Quicksilver",
+  "line": "Wicked Pearl & Metallic",
+  "aprox": "render",
+  "hex": "#c4c9c5",
+  "finish": "Metallic"
+ },
+ {
+  "code": "W358",
+  "name": "Gold Chrome",
+  "line": "Wicked Pearl & Metallic",
+  "aprox": "render",
+  "hex": "#bb995c",
+  "finish": "Metallic"
+ },
+ {
+  "code": "W359",
+  "name": "Metallic Charcoal",
+  "line": "Wicked Pearl & Metallic",
+  "aprox": "render",
+  "hex": "#626260",
+  "finish": "Metallic"
+ },
+ {
+  "code": "W360",
+  "name": "Metallic White Fine",
+  "line": "Wicked Pearl & Metallic",
+  "aprox": "render",
+  "hex": "#c8c0b5",
+  "finish": "Metallic"
+ },
+ {
+  "code": "W361",
+  "name": "Metallic White Coarse",
+  "line": "Wicked Pearl & Metallic",
+  "aprox": "render",
+  "hex": "#c4c1b6",
+  "finish": "Metallic"
+ },
+ {
+  "code": "W362",
+  "name": "Metallic Bronze",
+  "line": "Wicked Pearl & Metallic",
+  "aprox": "render",
+  "hex": "#dc9762",
+  "finish": "Metallic"
+ },
+ {
+  "code": "W363",
+  "name": "Metallic Copper",
+  "line": "Wicked Pearl & Metallic",
+  "aprox": "render",
+  "hex": "#f17f2d",
+  "finish": "Metallic"
+ },
+ {
+  "code": "W364",
+  "name": "Metallic Blue Silver",
+  "line": "Wicked Pearl & Metallic",
+  "aprox": "render",
+  "hex": "#96b3c0",
+  "finish": "Metallic"
+ },
+ {
+  "code": "W365",
+  "name": "Metallic Burnt Orange",
+  "line": "Wicked Pearl & Metallic",
+  "aprox": "render",
+  "hex": "#df6506",
+  "finish": "Metallic"
+ },
+ {
+  "code": "W366",
+  "name": "Metallic Midnight Blue",
+  "line": "Wicked Pearl & Metallic",
+  "aprox": "render",
+  "hex": "#1d3249",
+  "finish": "Metallic"
+ },
+ {
+  "code": "W367",
+  "name": "Metallic Elegance",
+  "line": "Wicked Pearl & Metallic",
+  "aprox": "render",
+  "hex": "#957e66",
+  "finish": "Metallic"
+ },
+ {
+  "code": "W368",
+  "name": "Metallic Charcoal Viola",
+  "line": "Wicked Pearl & Metallic",
+  "aprox": "render",
+  "hex": "#484849",
+  "finish": "Metallic"
+ },
+ {
+  "code": "W369",
+  "name": "Metallic Pewter",
+  "line": "Wicked Pearl & Metallic",
+  "aprox": "render",
+  "hex": "#afa479",
+  "finish": "Metallic"
+ },
+ {
+  "code": "W370",
+  "name": "Metallic Light Brown",
+  "line": "Wicked Pearl & Metallic",
+  "aprox": "render",
+  "hex": "#5f290a",
+  "finish": "Metallic"
+ },
+ {
+  "code": "W371",
+  "name": "Metallic Dark Brown",
+  "line": "Wicked Pearl & Metallic",
+  "aprox": "render",
+  "hex": "#402d1b",
+  "finish": "Metallic"
+ },
+ {
+  "code": "W372",
+  "name": "Metallic Rose",
+  "line": "Wicked Pearl & Metallic",
+  "aprox": "render",
+  "hex": "#6b4c55",
+  "finish": "Metallic"
+ },
+ {
+  "code": "W373",
+  "name": "Metallic Actress Gold",
+  "line": "Wicked Pearl & Metallic",
+  "aprox": "render",
+  "hex": "#6b5059",
+  "finish": "Metallic"
+ },
+ {
+  "code": "W381",
+  "name": "Pearl Brite Blue",
+  "line": "Wicked Pearl & Metallic",
+  "aprox": "render",
+  "hex": "#6d555c",
+  "finish": "Pearl"
+ },
+ {
+  "code": "W382",
+  "name": "Pearl Electric Blue",
+  "line": "Wicked Pearl & Metallic",
+  "aprox": "render",
+  "hex": "#68505d",
+  "finish": "Pearl"
+ },
+ {
+  "code": "W383",
+  "name": "Pearl Electric Purple",
+  "line": "Wicked Pearl & Metallic",
+  "aprox": "render",
+  "hex": "#6d555d",
+  "finish": "Pearl"
+ },
+ {
+  "code": "W384",
+  "name": "Wicked Silver Shine",
+  "line": "Wicked Pearl & Metallic",
+  "aprox": "render",
+  "hex": "#706d70",
+  "finish": "Metallic"
+ },
+ {
+  "code": "W385",
+  "name": "Wicked Gold Shine",
+  "line": "Wicked Pearl & Metallic",
+  "aprox": "render",
+  "hex": "#5a3a45",
+  "finish": "Metallic"
+ },
+ {
+  "code": "W400",
+  "name": "Hi-Lite Gold",
+  "line": "Wicked Pearl Flake",
+  "aprox": "render",
+  "hex": "#7c6e4d",
+  "finish": "Pearl"
+ },
+ {
+  "code": "W401",
+  "name": "Hi-Lite Orange",
+  "line": "Wicked Pearl Flake",
+  "aprox": "render",
+  "hex": "#b3937b",
+  "finish": "Pearl"
+ },
+ {
+  "code": "W402",
+  "name": "Hi-Lite Red",
+  "line": "Wicked Pearl Flake",
+  "aprox": "render",
+  "hex": "#5a404d",
+  "finish": "Pearl"
+ },
+ {
+  "code": "W403",
+  "name": "Hi-Lite Green",
+  "line": "Wicked Pearl Flake",
+  "aprox": "render",
+  "hex": "#1f2728",
+  "finish": "Pearl"
+ },
+ {
+  "code": "W404",
+  "name": "Hi-Lite Blue",
+  "line": "Wicked Pearl Flake",
+  "aprox": "render",
+  "hex": "#1e476c",
+  "finish": "Pearl"
+ },
+ {
+  "code": "W405",
+  "name": "Hi-Lite Purple",
+  "line": "Wicked Pearl Flake",
+  "aprox": "render",
+  "hex": "#64548d",
+  "finish": "Pearl"
+ },
+ {
+  "code": "W420",
+  "name": "Hot Rod Sparkle White",
+  "line": "Wicked Pearl Flake",
+  "aprox": "render",
+  "hex": "#14191d",
+  "finish": "Pearl"
+ },
+ {
+  "code": "W421",
+  "name": "Hot Rod Sparkle Spectrum",
+  "line": "Wicked Pearl Flake",
+  "aprox": "render",
+  "hex": "#272c31",
+  "finish": "Pearl"
+ },
+ {
+  "code": "W422",
+  "name": "Hot Rod Sparkle Gold",
+  "line": "Wicked Pearl Flake",
+  "aprox": "render",
+  "hex": "#2f312d",
+  "finish": "Pearl"
+ },
+ {
+  "code": "W423",
+  "name": "Hot Rod Sparkle Blue",
+  "line": "Wicked Pearl Flake",
+  "aprox": "render",
+  "hex": "#203353",
+  "finish": "Pearl"
+ },
+ {
+  "code": "W424",
+  "name": "Hot Rod Sparkle Green",
+  "line": "Wicked Pearl Flake",
+  "aprox": "render",
+  "hex": "#151a1d",
+  "finish": "Pearl"
+ },
+ {
+  "code": "W425",
+  "name": "Hot Rod Sparkle Red",
+  "line": "Wicked Pearl Flake",
+  "aprox": "render",
+  "hex": "#3d3338",
+  "finish": "Pearl"
+ },
+ {
+  "code": "W426",
+  "name": "Hot Rod Sparkle Purple",
+  "line": "Wicked Pearl Flake",
+  "aprox": "render",
+  "hex": "#2a2938",
+  "finish": "Pearl"
+ },
+ {
+  "code": "W440",
+  "name": "Cosmic Sparkle Silver",
+  "line": "Wicked Pearl Flake",
+  "aprox": "render",
+  "hex": "#7d909b",
+  "finish": "Pearl"
+ },
+ {
+  "code": "W441",
+  "name": "Cosmic Sparkle Gold",
+  "line": "Wicked Pearl Flake",
+  "aprox": "render",
+  "hex": "#6c694c",
+  "finish": "Pearl"
+ },
+ {
+  "code": "W442",
+  "name": "Cosmic Sparkle Red",
+  "line": "Wicked Pearl Flake",
+  "aprox": "render",
+  "hex": "#776269",
+  "finish": "Pearl"
+ },
+ {
+  "code": "W443",
+  "name": "Cosmic Sparkle Copper",
+  "line": "Wicked Pearl Flake",
+  "aprox": "render",
+  "hex": "#793112",
+  "finish": "Pearl"
+ },
+ {
+  "code": "W444",
+  "name": "Cosmic Sparkle Blue",
+  "line": "Wicked Pearl Flake",
+  "aprox": "render",
+  "hex": "#162948",
+  "finish": "Pearl"
+ },
+ {
+  "code": "W445",
+  "name": "Cosmic Sparkle Green",
+  "line": "Wicked Pearl Flake",
+  "aprox": "render",
+  "hex": "#41715b",
+  "finish": "Pearl"
+ },
+ {
+  "code": "W450",
+  "name": "Flair Tint Violet",
+  "line": "Wicked Pearl Flake",
+  "aprox": "render",
+  "hex": "#5c4c75",
+  "finish": "Pearl"
+ },
+ {
+  "code": "W451",
+  "name": "Flair Teal/Purple",
+  "line": "Wicked Pearl Flake",
+  "aprox": "render",
+  "hex": "#4c4d6a",
+  "finish": "Pearl"
+ },
+ {
+  "code": "W452",
+  "name": "Flair Blue/Copper",
+  "line": "Wicked Pearl Flake",
+  "aprox": "render",
+  "hex": "#0c3a80",
+  "finish": "Pearl"
+ },
+ {
+  "code": "W453",
+  "name": "Flair Silver Spectrum",
+  "line": "Wicked Pearl Flake",
+  "aprox": "render",
+  "hex": "#c9d0b7",
+  "finish": "Pearl"
+ },
+ {
+  "code": "W454",
+  "name": "Flair Blue/Violet",
+  "line": "Wicked Pearl Flake",
+  "aprox": "render",
+  "hex": "#161f31",
+  "finish": "Pearl"
+ },
+ {
+  "code": "W455",
+  "name": "Flair Blue/Magenta",
+  "line": "Wicked Pearl Flake",
+  "aprox": "render",
+  "hex": "#4e5467",
+  "finish": "Pearl"
+ },
+ {
+  "code": "W456",
+  "name": "Flair Fuchsia/Gold",
+  "line": "Wicked Pearl Flake",
+  "aprox": "render",
+  "hex": "#723d2c",
+  "finish": "Pearl"
+ },
+ {
+  "code": "W457",
+  "name": "Flair Blue Turquoise",
+  "line": "Wicked Pearl Flake",
+  "aprox": "render",
+  "hex": "#2c4f64",
+  "finish": "Pearl"
+ },
+ {
+  "code": "W458",
+  "name": "Flair Green/Blue",
+  "line": "Wicked Pearl Flake",
+  "aprox": "render",
+  "hex": "#3e7069",
+  "finish": "Pearl"
+ },
+ {
+  "code": "W459",
+  "name": "Flair Lemon/Lime",
+  "line": "Wicked Pearl Flake",
+  "aprox": "render",
+  "hex": "#9c7836",
+  "finish": "Pearl"
+ }
+]

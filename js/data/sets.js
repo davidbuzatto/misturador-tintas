@@ -61,6 +61,8 @@ export const INGREDIENT_SETS = [
   { id: 'phoenix-duco', marca: 'Phoenix', rotulo: 'Duco', quimica: 'lacquer', tab: 'phoenix' },
   { id: 'phoenix-poliester', marca: 'Phoenix', rotulo: 'Poliéster', quimica: 'poliester', tab: 'phoenix' },
   { id: 'artesania', marca: 'Artesanía Latina', rotulo: 'Acrylic', quimica: 'acrilica', tab: 'artesania' },
+  // Createx: sem conjunto de mistura. As amostras da marca são aproximadas (degradê digital que não bate com os frascos;
+  // gota renderizada nas Wicked), então a marca fica só no catálogo e nas cores-alvo.
   { id: 'occre', marca: 'OcCre', rotulo: 'Acrylic', quimica: 'acrilica', tab: 'occre' },
   // Talento: a Acrylic Color (cores de modelismo, sem branco nem primárias foscos), a Artes (branco, preto e primárias) e a
   // Game (cores saturadas, acetinadas) são a mesma tinta acrílica base água, então formam uma linha só. Metálicas, Clear,
