@@ -86,7 +86,7 @@ export function createTargets(ctx) {
     g.style.display = '';
     const q = $('tgtSearch').value.trim().toLowerCase();
     const line = currentLine();
-    // marcas de tintas aceitam "tenho" (botão direito, toque longo ou T); cartelas de norma (FS 595, RAL) não
+    // marcas de tintas aceitam "tenho" (botão direito ou toque longo); cartelas de norma (FS 595, RAL) não
     const aba = state.tab;
     const tenho = ehMarcaDeTintas(aba) ? ctx.ownedIn(aba) : null;
     catalogs[state.tab].forEach((p) => {
@@ -118,7 +118,7 @@ export function createTargets(ctx) {
         ctx.ui.result.render();
         renderGrid(); // atualiza o destaque da cor escolhida
         $('resSec').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-      }, tenho ? () => alternar(aba, p.code) : undefined);
+      });
       if (tenho) ligarTenho(c, () => alternar(aba, p.code));
       g.appendChild(c);
     });

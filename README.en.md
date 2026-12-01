@@ -18,7 +18,7 @@ The interface is available in Brazilian Portuguese and English (switch it at the
 - **Target color from any catalog:** more than 5,000 colors in 16 catalogs, or a free color (the "show finish" option labels swatches as matte, gloss, metallic, etc.).
 - **Equivalents in other brands:** for the target (or for the computed mix), the closest paints in each brand (by ΔE00)
   and, when the manufacturer declares the equivalence, an **AMMO** or **AK** badge.
-- **Full catalog (browse only):** a button at the top of the page opens every paint of each brand, including the metallic,
+- **Full catalogs:** a button at the top of the page opens every paint of each brand, including the metallic,
   clear and effect paints that are left out of mixes. Filters by brand, line, finish and search; clicking a paint shows
   its details and the closest ones in other brands (for a metallic, only metallics are compared). It changes nothing in the app.
 - **Saved recipes:** keep recipes, record the color you actually got to measure the model error. The **backup** (JSON) keeps recipes and the paints you own, and importing adds to what you already have, without duplicating.
@@ -36,7 +36,7 @@ At the top of the page there is a **"How to use it, step by step"** guide, with 
 5. Save the recipe and, after really mixing, record the "color obtained".
 
 On the first visit the app opens clean (no mix or recipes, with Tamiya X-2 White as the target color) and the guide starts closed. Data stays in your browser (nothing is sent to any server); the **"Reset settings"** button at the top deletes recipes, "owned" paints and preferences and returns to the initial state. Shortcuts: in the color pickers, **Enter** chooses; in the
-paint dialog, the full catalog and the target colors, the **T** key marks "I own this paint" (also right-click or long press; the border turns green and the mark applies across the app), **Mark the visible** marks every paint filtered by the search box at once, and **Esc** closes.
+paint dialog, the full catalogs and the target colors, right-click (or long press, on a phone) marks "I own this paint" (the border turns green and the mark applies across the app), **Mark the visible** marks every paint filtered by the search box at once, and **Esc** closes.
 
 ## Installing on a phone or computer
 

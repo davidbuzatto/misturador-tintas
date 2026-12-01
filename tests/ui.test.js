@@ -6,7 +6,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 
-import { ativavel, deText, esc } from '../js/ui/dom.js';
+import { ativavel, deText, esc, ligarTenho } from '../js/ui/dom.js';
 import { setLang } from '../js/i18n/index.js';
 
 /** Elemento mínimo que guarda os ouvintes de evento e os atributos. */
@@ -20,7 +20,13 @@ function elementoFalso() {
     setAttribute: (k, v) => { atributos[k] = v; },
     addEventListener: (tipo, fn) => { (ouvintes[tipo] ||= []).push(fn); },
     dispara(tipo, evento = {}) {
-      (ouvintes[tipo] || []).forEach((fn) => fn({ preventDefault() {}, ...evento }));
+      let parado = false;
+      const ev = { preventDefault() {}, ...evento, stopImmediatePropagation() { parado = true; } };
+      for (const fn of ouvintes[tipo] || []) {
+        if (parado) break;
+        fn(ev);
+      }
+      return parado;
     },
   };
 }
@@ -36,30 +42,55 @@ test('ativavel: o elemento vira botão e responde ao clique do mouse', () => {
   assert.equal(cliques, 1);
 });
 
-test('ativavel: Enter e Espaço ativam; outras teclas não; T aciona a ação alternativa', () => {
+test('ativavel: Enter e Espaço ativam; outras teclas (inclusive T) não fazem nada', () => {
   const el = elementoFalso();
   let principal = 0;
-  let alternativa = 0;
-  ativavel(el, () => principal++, () => alternativa++);
+  ativavel(el, () => principal++);
   el.dispara('keydown', { key: 'Enter' });
   el.dispara('keydown', { key: ' ' });
   assert.equal(principal, 2);
-  el.dispara('keydown', { key: 'a' });
-  el.dispara('keydown', { key: 'Tab' });
-  assert.equal(principal, 2);
-  assert.equal(alternativa, 0);
-  el.dispara('keydown', { key: 't' });
-  el.dispara('keydown', { key: 'T' });
-  assert.equal(alternativa, 2);
+  for (const key of ['a', 'Tab', 't', 'T']) el.dispara('keydown', { key });
   assert.equal(principal, 2);
 });
 
-test('ativavel: sem ação alternativa a tecla T não faz nada', () => {
+test('ligarTenho: botão direito do mouse alterna a cada clique', () => {
   const el = elementoFalso();
   let n = 0;
-  ativavel(el, () => n++);
-  el.dispara('keydown', { key: 't' });
-  assert.equal(n, 0);
+  ligarTenho(el, () => n++);
+  el.dispara('contextmenu');
+  el.dispara('contextmenu');
+  assert.equal(n, 2);
+});
+
+test('ligarTenho: toque longo alterna uma vez só, mesmo com o contextmenu do Android', (t) => {
+  t.mock.timers.enable({ apis: ['setTimeout', 'Date'] });
+  const el = elementoFalso();
+  let n = 0;
+  ligarTenho(el, () => n++);
+  // Android: o contextmenu chega antes do temporizador
+  el.dispara('touchstart');
+  el.dispara('contextmenu');
+  t.mock.timers.tick(700);
+  el.dispara('touchend', { cancelable: true });
+  assert.equal(n, 1, 'marcou e desmarcou no mesmo toque');
+  // o temporizador vence primeiro e o contextmenu chega depois (ou logo depois de soltar)
+  el.dispara('touchstart');
+  t.mock.timers.tick(700);
+  el.dispara('contextmenu');
+  el.dispara('touchend', { cancelable: true });
+  el.dispara('contextmenu');
+  assert.equal(n, 2, 'o segundo toque longo deveria alternar uma vez');
+  // o clique que vem ao soltar o dedo é descartado
+  let cliques = 0;
+  el.addEventListener('click', () => cliques++);
+  assert.equal(el.dispara('click'), true, 'o clique depois do toque longo deveria ser barrado');
+  assert.equal(cliques, 0);
+  // toque curto: não alterna
+  t.mock.timers.tick(2000);
+  el.dispara('touchstart');
+  t.mock.timers.tick(200);
+  el.dispara('touchend', { cancelable: true });
+  assert.equal(n, 2, 'toque curto não deveria marcar');
 });
 
 test('esc escapa HTML e deText descreve o ΔE nos dois idiomas', () => {

@@ -147,7 +147,7 @@ export function createCatalogo(ctx) {
       `<span class="sw${k === 'metallic' ? ' met' : ''}${eAprox(p) ? ' deg' : ''}" style="background-color:${p.hex}"></span>` +
       `<span>${esc(displayName(p))}<b>${esc(sub)}</b>${k ? `<i class="tag">${esc(rotuloTipo(k))}</i>` : ''}${eAprox(p) ? `<i class="tag">${esc(t('approx.tag'))}</i>` : ''}</span>`;
     const a = aba;
-    ativavel(c, () => mostrar(a, p), marca ? () => alternar(a, p) : undefined);
+    ativavel(c, () => mostrar(a, p));
     if (marca) ligarTenho(c, () => alternar(a, p));
     return c;
   }

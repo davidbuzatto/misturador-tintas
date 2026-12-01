@@ -36,6 +36,7 @@ import { createTargets } from './ui/targets.js';
  * @property {() => Object<string, boolean>} owned  tintas "tenho" do catálogo da linha de ingredientes atual.
  * @property {(aba: string) => Object<string, boolean>} ownedIn  tintas "tenho" de um catálogo.
  * @property {() => void} update  redesenha lista de ingredientes e resultado.
+ * @property {() => void} mostrarTenho  redesenha o que mostra as marcas "tenho" (cores-alvo e janelas abertas).
  * @property {() => void} refreshLanguage  aplica o idioma atual a todos os textos (estáticos e dinâmicos).
  * @property {Object} ui  API dos módulos de interface, preenchida na inicialização.
  */
@@ -83,6 +84,12 @@ async function init() {
   ctx.ui.help = createHelp(ctx);
   ctx.ui.settings = createSettings(ctx);
   ctx.ui.catalogo = createCatalogo(ctx);
+  /** Redesenha o que mostra as marcas "tenho" (as janelas só se estiverem abertas). */
+  ctx.mostrarTenho = () => {
+    ctx.ui.targets.renderGrid();
+    ctx.ui.picker.refresh();
+    if (ctx.ui.catalogo) ctx.ui.catalogo.refresh();
+  };
   ctx.update = () => {
     ctx.ui.ingredients.render();
     ctx.ui.result.render();

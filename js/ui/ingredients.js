@@ -35,9 +35,9 @@ export function createIngredients(ctx) {
         `<div class="sw" style="background:${p.hex}"></div>` +
         `<div class="nm">${esc(p.name)}<small>${p.code}</small></div>` +
         `<input type="range" min="0" max="100" step="1" value="${ing.v}" aria-label="${esc(t('ing.qty.aria', { nome: p.name }))}">` +
-        `<div><input type="number" min="0" max="100" step="1" value="${ing.v}" title="${esc(t('ing.qty.title'))}" aria-label="${esc(t('ing.qty.aria', { nome: p.name }))}">` +
+        `<div class="campo"><input type="number" min="0" max="100" step="1" value="${ing.v}" title="${esc(t('ing.qty.title'))}" aria-label="${esc(t('ing.qty.aria', { nome: p.name }))}">` +
         `<div class="ml">${eff.toFixed(1)}% · ${((eff / 100) * state.total).toFixed(2)} ml</div></div>` +
-        `<div><input type="number" min="0.1" max="5" step="0.1" value="${ing.s || 1}" title="${esc(t('ing.strength.title'))}" aria-label="${esc(t('ing.strength.aria', { nome: p.name }))}" style="width:58px"><div class="ml">${esc(t('ing.strength'))}</div></div>` +
+        `<div class="campo"><input type="number" min="0.1" max="5" step="0.1" value="${ing.s || 1}" title="${esc(t('ing.strength.title'))}" aria-label="${esc(t('ing.strength.aria', { nome: p.name }))}" style="width:58px"><div class="ml">${esc(t('ing.strength'))}</div></div>` +
         `<button class="sm" title="${esc(t('ing.remove'))}" aria-label="${esc(t('ing.remove'))} ${esc(p.name)}">✕</button>`;
       const range = d.querySelector('input[type=range]');
       const nums = d.querySelectorAll('input[type=number]');

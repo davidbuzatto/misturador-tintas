@@ -116,6 +116,8 @@ export function createRecipes(ctx) {
       const r = mesclarBackup(state, dados, existe);
       save();
       render();
+      // as marcas "tenho" importadas aparecem já: borda verde nas cores-alvo e nas janelas de tintas e de catálogos
+      ctx.mostrarTenho();
       $('bkMsg').textContent =
         r.receitasNovas || r.tintasNovas
           ? t('bk.done', { receitas: r.receitasNovas, tintas: r.tintasNovas, linhas: r.linhas })

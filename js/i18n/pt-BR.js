@@ -17,10 +17,10 @@ export default {
   'reset.button': 'Restaurar configurações',
   'reset.title': 'Apaga as receitas salvas, as tintas marcadas como “tenho” e as preferências guardadas neste navegador, e volta ao estado inicial',
   'reset.confirm': 'Isso apaga as receitas salvas, as tintas marcadas como “tenho” e as preferências guardadas neste navegador, e o app volta ao estado inicial. Para guardar suas receitas e tintas antes, use “Exportar backup”. Continuar?',
-  'cat.button': 'Catálogo completo',
-  'cat.button.title': 'Consulta todas as tintas de cada marca, inclusive metálicas e transparentes (só para ver a cor; nada é alterado)',
-  'cat.title': 'Catálogo completo de tintas',
-  'cat.help': 'Só para consulta. As cores são aproximações de tela: metálicas, transparentes e efeitos aparecem com a cor de base, sem o brilho real. O acabamento marcado como “estimado” foi deduzido do nome ou do código, e não informado pelo catálogo.',
+  'cat.button': 'Catálogos completos',
+  'cat.button.title': 'Consulta todas as tintas de cada marca, inclusive metálicas e transparentes (para ver as cores e marcar as que você tem)',
+  'cat.title': 'Catálogos completos de tintas',
+  'cat.help': 'Para consultar as cores e marcar as tintas que você tem (nada aqui muda a mistura). As cores são aproximações de tela: metálicas, transparentes e efeitos aparecem com a cor de base, sem o brilho real. O acabamento marcado como “estimado” foi deduzido do nome ou do código, e não informado pelo catálogo.',
   'cat.tabs': 'Marca',
   'cat.lines': 'Linha',
   'cat.finish': 'Acabamento',
@@ -55,7 +55,7 @@ export default {
   'help.step5': 'Se quiser, ajuste: arraste os controles de quantidade, mude a <b>Força</b> de uma tinta ou defina o <b>Total</b> em ml para saber quanto usar de cada tinta.',
   'help.step6': 'Não tem as tintas certas? No card 4, veja as <b>tintas prontas mais parecidas</b> em outras marcas (o selo AMMO ou AK indica equivalência declarada pelo fabricante).',
   'help.step7': 'Misture de verdade, clique em <b>Salvar receita</b> e, no card 5, registre a <b>cor obtida</b>: o app mostra o erro real do modelo e ajuda a calibrar.',
-  'help.tip': 'Dica: marque as tintas que você tem (botão direito, toque longo ou tecla T, na janela de tintas, no catálogo ou nas cores-alvo; na janela de tintas também dá para filtrar pela busca e usar “Marcar as visíveis”) e ative “Só as que tenho” para a sugestão usar apenas elas.',
+  'help.tip': 'Dica: marque as tintas que você tem (botão direito ou toque longo, na janela de tintas, no catálogo ou nas cores-alvo; na janela de tintas também dá para filtrar pela busca e usar “Marcar as visíveis”) e ative “Só as que tenho” para a sugestão usar apenas elas.',
   'help.try': 'Fazer o exemplo para mim',
   'help.try.confirm': 'O exemplo substitui a cor-alvo e a mistura atuais (as receitas salvas não são afetadas). Continuar?',
   'help.try.done': 'Pronto: a cor-alvo agora é a Tamiya XF-18. Veja as receitas sugeridas no card 3 e clique em “Usar” numa delas (passo 4).',
@@ -137,7 +137,7 @@ export default {
   'target.help':
     'Escolha a cor que você quer reproduzir, em qualquer catálogo; “Livre” permite escolher qualquer cor. Digite para filtrar por código ou nome. Pelo teclado, use Tab para navegar e Enter para escolher.',
   'own.tag': 'tenho',
-  'own.help': 'Tintas que você tem: botão direito, toque longo (no celular) ou a tecla T sobre uma tinta marcam “tenho esta tinta”, e a borda fica verde. Repita para desmarcar. A marca vale em todo o app: na janela de adicionar tinta, no catálogo completo e nas cores-alvo (FS 595 e RAL são cartelas de norma e não têm marca).',
+  'own.help': 'Tintas que você tem: botão direito (no computador) ou toque longo (no celular) sobre uma tinta marcam “tenho esta tinta”, e a borda fica verde. Repita para desmarcar. A marca vale em todo o app: na janela de adicionar tinta, nos catálogos completos e nas cores-alvo (FS 595 e RAL são cartelas de norma e não têm marca).',
   'own.yes': '✓ tenho esta tinta',
   'own.no': 'Marcar “tenho esta tinta”',
   'target.search': 'Buscar código ou nome…',
@@ -225,7 +225,7 @@ export default {
   'picker.unmarkConfirm': 'Desmarcar {n} tintas como “tenho”?',
   'picker.ownCount': '{n} de {total} marcadas como “tenho”',
   'picker.help':
-    'Clique (ou Enter) para adicionar. Botão direito, toque longo ou a tecla T marcam “tenho esta tinta” (borda verde; a marca vale em todo o app, também no catálogo e nas cores-alvo). Para marcar várias de uma vez, filtre com a busca e use “Marcar as visíveis”.',
+    'Clique (ou Enter) para adicionar. Botão direito ou toque longo marcam “tenho esta tinta” (borda verde; a marca vale em todo o app, também no catálogo e nas cores-alvo). Para marcar várias de uma vez, filtre com a busca e use “Marcar as visíveis”.',
 
   // ---- sobre ----
   'about.title': 'Sobre',

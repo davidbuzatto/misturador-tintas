@@ -16,7 +16,7 @@ faz a previsão chegar perto do que acontece na bancada. JavaScript puro, módul
 - **Cor-alvo de qualquer catálogo:** mais de 5.000 cores em 16 catálogos, ou uma cor livre (a opção "mostrar acabamento" exibe fosca, brilhante, metálica etc. nas amostras).
 - **Equivalentes em outras marcas:** para o alvo (ou para a mistura calculada), as tintas mais parecidas em cada marca
   (por ΔE00) e, quando o fabricante declara a equivalência, um selo **AMMO** ou **AK**.
-- **Catálogo completo (só consulta):** botão no topo da página que abre todas as tintas de cada marca, inclusive as metálicas,
+- **Catálogos completos:** botão no topo da página que abre todas as tintas de cada marca, inclusive as metálicas,
   transparentes e de efeito que não entram nas misturas. Filtros por marca, linha, acabamento e busca; ao clicar numa tinta,
   detalhes e as parecidas em outras marcas (para uma metálica, comparam-se só metálicas). Não altera nada no app.
 - **Receitas salvas:** guarde receitas, registre a cor realmente obtida para medir o erro do modelo. O **backup** (JSON) guarda receitas e as tintas que você tem, e a importação soma ao que já existe, sem duplicar.
@@ -34,7 +34,7 @@ No topo da página há o guia **"Como usar, passo a passo"**, com um exemplo com
 5. Salve a receita e, depois de misturar de verdade, registre a "cor obtida".
 
 Na primeira visita o app abre limpo (sem mistura nem receitas, com a Tamiya X-2 White como cor-alvo) e o guia começa fechado. Os dados ficam só no seu navegador (nada é enviado a servidor algum); o botão **"Restaurar configurações"**, no topo, apaga receitas, "tenho" e preferências e volta ao estado inicial. Atalhos: nos seletores de cor, **Enter** escolhe;
-na janela de tintas, no catálogo completo e nas cores-alvo, a tecla **T** marca "tenho esta tinta" (também botão direito ou toque longo; a borda fica verde e a marca vale em todo o app), **Marcar as visíveis** marca de uma vez as tintas filtradas pela busca e **Esc** fecha.
+na janela de tintas, nos catálogos completos e nas cores-alvo, o botão direito (ou toque longo, no celular) marca "tenho esta tinta" (a borda fica verde e a marca vale em todo o app), **Marcar as visíveis** marca de uma vez as tintas filtradas pela busca e **Esc** fecha.
 
 ## Instalar no celular ou no computador
 

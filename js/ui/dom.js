@@ -102,41 +102,61 @@ export function ligarAjuda(botaoId, painelId) {
 const TOQUE_LONGO_MS = 600;
 
 /**
- * Liga os gestos que marcam/desmarcam "tenho" numa célula de tinta: botão direito e toque longo
- * (a tecla T vem de {@link ativavel}, pelo `onAlt`). O toque longo não dispara também o clique.
+ * Liga os gestos que marcam/desmarcam "tenho" numa célula de tinta: botão direito (mouse) e toque longo (celular).
+ *
+ * No celular, o toque longo dispara o nosso temporizador **e**, no Android, também o evento `contextmenu` (o mesmo do
+ * botão direito). Tratados separadamente, os dois alternavam a marca duas vezes: marcava e desmarcava. Aqui cada toque
+ * alterna no máximo uma vez, pelo que chegar primeiro. Depois de um toque longo, o clique que viria ao soltar o dedo é
+ * descartado (senão ele escolheria a tinta).
  * @param {HTMLElement} el célula.
  * @param {() => void} alternar ação que alterna a marca.
  */
 export function ligarTenho(el, alternar) {
+  let timer = null;
+  let tocando = false;
+  let disparou = false; // este toque já alternou a marca
+  let soltouEm = 0;
+  const recente = () => Date.now() - soltouEm < 1000;
+  const marcarUmaVez = () => {
+    clearTimeout(timer);
+    if (disparou) return;
+    disparou = true;
+    alternar();
+  };
   el.addEventListener('contextmenu', (e) => {
     e.preventDefault();
-    alternar();
+    if (tocando || (disparou && recente())) marcarUmaVez(); // veio de um toque longo
+    else alternar(); // botão direito do mouse
   });
-  let timer = null;
-  let disparou = false;
   el.addEventListener('touchstart', () => {
+    tocando = true;
     disparou = false;
-    timer = setTimeout(() => {
-      disparou = true;
-      alternar();
-    }, TOQUE_LONGO_MS);
+    timer = setTimeout(marcarUmaVez, TOQUE_LONGO_MS);
   }, { passive: true });
-  const cancelar = () => clearTimeout(timer);
-  el.addEventListener('touchend', (e) => {
-    cancelar();
-    if (disparou) e.preventDefault(); // não deixa o toque longo virar clique
-  });
-  el.addEventListener('touchmove', cancelar, { passive: true });
+  const soltar = (e) => {
+    clearTimeout(timer);
+    tocando = false;
+    soltouEm = Date.now();
+    if (disparou && e.cancelable) e.preventDefault(); // não deixa o toque longo virar clique
+  };
+  el.addEventListener('touchend', soltar);
+  el.addEventListener('touchcancel', soltar);
+  el.addEventListener('touchmove', () => clearTimeout(timer), { passive: true });
+  // garantia extra: um clique logo depois de um toque longo não é a escolha da tinta
+  el.addEventListener('click', (e) => {
+    if (disparou && recente()) {
+      e.stopImmediatePropagation();
+      e.preventDefault();
+    }
+  }, true);
 }
 
 /**
  * Torna um elemento (div/span) um botão: clique do mouse, ou teclado (foco por Tab; Enter e Espaço ativam).
- * `onAlt` (opcional) é a ação alternativa, ligada à tecla T (usada para marcar "tenho").
  * @param {HTMLElement} el elemento.
- * @param {() => void} onClick ação principal.
- * @param {() => void} [onAlt] ação alternativa (tecla T).
+ * @param {() => void} onClick ação.
  */
-export function ativavel(el, onClick, onAlt) {
+export function ativavel(el, onClick) {
   el.tabIndex = 0;
   el.setAttribute('role', 'button');
   el.addEventListener('click', onClick);
@@ -144,9 +164,6 @@ export function ativavel(el, onClick, onAlt) {
     if (e.key === 'Enter' || e.key === ' ') {
       e.preventDefault();
       onClick();
-    } else if (onAlt && (e.key === 't' || e.key === 'T')) {
-      e.preventDefault();
-      onAlt();
     }
   });
 }

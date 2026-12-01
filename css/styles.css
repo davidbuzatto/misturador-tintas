@@ -23,7 +23,8 @@ input[type=range]{accent-color:var(--acc);width:100%}
 .ing:first-child{border-top:0}
 .ing .nm{font-size:13px;line-height:1.2}.ing .nm small{color:var(--dim);display:block}
 .ing input[type=number]{width:62px}
-.ml{color:var(--dim);font-size:11.5px;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.campo{display:flex;flex-direction:column;align-items:center}
+.ml{color:var(--dim);font-size:11.5px;text-align:center;font-variant-numeric:tabular-nums;white-space:nowrap}
 .big{display:grid;grid-template-columns:1fr 1fr;height:150px;border-radius:12px;overflow:hidden;border:1px solid rgba(0,0,0,.2)}
 .big div{display:flex;align-items:flex-end;padding:8px;font-size:12px;font-weight:600}
 .cap{display:grid;grid-template-columns:1fr 1fr;font-size:12px;color:var(--dim);margin-top:5px}
@@ -58,6 +59,8 @@ tr.sel td{background:var(--acc2)}
 .eqde.ok{color:var(--ok)}.eqde.mid{color:var(--ink)}.eqde.bad{color:var(--dim);font-weight:500}
 .badge{font-size:10px;font-weight:700;letter-spacing:.04em;color:var(--acc);border:1px solid var(--acc);border-radius:5px;padding:0 4px}
 .cell.own{box-shadow:inset 0 0 0 2px var(--ok)}
+/* toque longo marca "tenho": sem menu de cópia nem seleção de texto no celular */
+.cell{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
 .owntg{margin-top:6px}.owntg.on{border-color:var(--ok);color:var(--ok);font-weight:700}
 .muted{color:var(--dim);font-size:12.5px}
 .modal{position:fixed;inset:0;background:rgba(0,0,0,.5);display:none;align-items:center;justify-content:center;z-index:10;padding:16px}

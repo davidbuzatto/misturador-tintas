@@ -1,7 +1,7 @@
 /**
  * @module ui/picker
  * Janela modal para escolher uma tinta da linha de ingredientes (marca e linha escolhidas na seção 1).
- * Clique adiciona à mistura; botão direito, toque longo ou a tecla T marcam "tenho" (vale para a tinta em todo o app).
+ * Clique adiciona à mistura; botão direito ou toque longo marcam "tenho" (vale para a tinta em todo o app).
  */
 
 import { t } from '../i18n/index.js';
@@ -50,8 +50,7 @@ export function createPicker(ctx) {
         () => {
           ctx.ui.ingredients.addPaint(p.code);
           close();
-        },
-        () => toggleOwn(p.code)
+        }
       );
       ligarTenho(c, () => toggleOwn(p.code));
       g.appendChild(c);

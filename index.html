@@ -22,7 +22,7 @@ if ('serviceWorker' in navigator && window.isSecureContext) addEventListener('lo
   <div class="hrow">
     <h1 data-i18n="app.title">Misturador de Tintas</h1>
     <div class="hctl">
-      <button class="sm" id="btnCatalog" data-i18n="cat.button" data-i18n-title="cat.button.title">Catálogo completo</button>
+      <button class="sm" id="btnCatalog" data-i18n="cat.button" data-i18n-title="cat.button.title">Catálogos completos</button>
       <button class="sm" id="btnReset" data-i18n="reset.button" data-i18n-title="reset.title">Restaurar configurações</button>
       <label class="muted lang"><span data-i18n="lang.label">Idioma</span> <select id="lang"></select></label>
     </div>
@@ -153,7 +153,7 @@ if ('serviceWorker' in navigator && window.isSecureContext) addEventListener('lo
 </div></div>
 
 <div class="modal" id="catModal" role="dialog" aria-modal="true" aria-labelledby="catTitle"><div class="box wide">
-  <div class="row"><b style="flex:1" id="catTitle" data-i18n="cat.title">Catálogo completo</b><button class="ajuda" id="catHelpBtn" aria-expanded="false" aria-controls="catHelp" data-i18n-title="common.helpOwn" data-i18n-aria-label="common.helpOwn">?</button><button id="catClose" data-i18n="common.close">Fechar</button></div>
+  <div class="row"><b style="flex:1" id="catTitle" data-i18n="cat.title">Catálogos completos de tintas</b><button class="ajuda" id="catHelpBtn" aria-expanded="false" aria-controls="catHelp" data-i18n-title="common.helpOwn" data-i18n-aria-label="common.helpOwn">?</button><button id="catClose" data-i18n="common.close">Fechar</button></div>
   <p class="dica" id="catHelp" hidden data-i18n="own.help"></p>
   <p class="muted" style="margin:6px 0" data-i18n="cat.help"></p>
   <div class="tabs" id="catTabs" role="group" data-i18n-aria-label="cat.tabs"></div>
