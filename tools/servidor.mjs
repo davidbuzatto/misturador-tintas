@@ -34,7 +34,8 @@ createServer(async (req, res) => {
     const arquivo = normalize(join(raiz, caminho));
     if (!arquivo.startsWith(raiz)) throw new Error('fora da raiz');
     const dados = await readFile(arquivo);
-    res.writeHead(200, { 'Content-Type': TIPOS[extname(arquivo)] || 'application/octet-stream' });
+    // no-cache: o navegador sempre confere com o servidor, então uma edição aparece no F5 seguinte
+    res.writeHead(200, { 'Content-Type': TIPOS[extname(arquivo)] || 'application/octet-stream', 'Cache-Control': 'no-cache' });
     res.end(dados);
   } catch {
     res.writeHead(404, { 'Content-Type': 'text/plain; charset=utf-8' });

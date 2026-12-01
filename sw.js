@@ -2,8 +2,10 @@
  * Service worker: deixa o app instalável e funcionando sem rede depois da primeira visita.
  *
  * - Na instalação, guarda todos os arquivos do app (lista abaixo; o teste `tests/pwa.test.js` confere se ela está completa).
- * - Depois, responde do cache e atualiza o cache em segundo plano ("stale-while-revalidate"): uma versão nova do app
- *   aparece na abertura seguinte à publicação. Para forçar a troca de tudo de uma vez, mude `VERSAO`.
+ * - Depois, com rede, busca sempre a versão do servidor ("rede primeiro", revalidando o cache HTTP do navegador) e
+ *   atualiza o cache; sem rede, responde do cache. Assim uma publicação aparece já na abertura seguinte, sem misturar
+ *   arquivos novos com antigos (antes, o F5 podia servir um CSS antigo do cache e o Ctrl+F5 o novo).
+ *   `VERSAO` só precisa mudar para descartar o cache inteiro (por exemplo, ao remover arquivos da lista).
  * - Só mexe em pedidos GET da própria origem; o resto (por exemplo, as páginas em `catalogos/`) segue pela rede.
  */
 
@@ -69,7 +71,9 @@ const ARQUIVOS = [
 ];
 
 self.addEventListener('install', (evento) => {
-  evento.waitUntil(caches.open(VERSAO).then((cache) => cache.addAll(ARQUIVOS)).then(() => self.skipWaiting()));
+  // `cache: 'reload'`: baixa do servidor, sem aproveitar uma cópia antiga do cache HTTP do navegador
+  const pedidos = ARQUIVOS.map((u) => new Request(u, { cache: 'reload' }));
+  evento.waitUntil(caches.open(VERSAO).then((cache) => cache.addAll(pedidos)).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', (evento) => {
@@ -88,18 +92,16 @@ self.addEventListener('fetch', (evento) => {
   if (url.pathname.includes('/catalogos/')) return;
   evento.respondWith(
     caches.open(VERSAO).then(async (cache) => {
-      const guardado = await cache.match(req, { ignoreSearch: true });
-      const rede = fetch(req)
-        .then((res) => {
-          if (res.ok) cache.put(req, res.clone());
-          return res;
-        })
-        .catch(() => null);
-      if (guardado) {
-        evento.waitUntil(rede);
-        return guardado;
+      try {
+        // rede primeiro; `no-cache` faz o navegador confirmar com o servidor (resposta 304 barata se nada mudou)
+        const res = await fetch(req, { cache: 'no-cache' });
+        if (res.ok) cache.put(req, res.clone());
+        return res;
+      } catch (e) {
+        // sem rede: o que estiver guardado (a navegação cai no index.html)
+        const guardado = await cache.match(req, { ignoreSearch: true });
+        return guardado || (req.mode === 'navigate' ? cache.match('index.html') : Response.error());
       }
-      return (await rede) || (req.mode === 'navigate' ? cache.match('index.html') : Response.error());
     })
   );
 });

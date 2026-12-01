@@ -46,3 +46,43 @@ test('workflow de publicação copia os arquivos do app instalável', () => {
   const w = ler('.github/workflows/pages.yml');
   for (const f of ['manifest.webmanifest', 'sw.js', 'icones']) assert.ok(w.includes(f), `${f} não é copiado para o site`);
 });
+
+test('service worker: rede primeiro (revalidando o cache HTTP) e cache só sem rede', async () => {
+  const vm = await import('node:vm');
+  const guardados = new Map();
+  const cache = {
+    put: async (req, res) => { guardados.set(typeof req === 'string' ? req : req.url, res); },
+    match: async (req) => guardados.get(typeof req === 'string' ? req : req.url),
+    addAll: async () => {},
+  };
+  const ouvintes = {};
+  let online = true;
+  const pedidos = [];
+  const ctx = {
+    self: { addEventListener: (tipo, fn) => { ouvintes[tipo] = fn; }, location: { origin: 'https://app' }, skipWaiting() {}, clients: { claim() {} } },
+    caches: { open: async () => cache, keys: async () => [] },
+    fetch: async (req, init) => {
+      pedidos.push(init);
+      if (!online) throw new TypeError('offline');
+      return { ok: true, clone() { return this; }, corpo: 'novo' };
+    },
+    URL, Request: class { constructor(u, i) { this.url = u; this.init = i; } }, Response: { error: () => 'erro' },
+  };
+  vm.createContext(ctx);
+  vm.runInContext(ler('sw.js'), ctx);
+  const responder = async (url, mode = 'no-cors') => {
+    let resposta;
+    ouvintes.fetch({ request: { method: 'GET', url, mode }, respondWith: (p) => { resposta = p; }, waitUntil() {} });
+    return resposta;
+  };
+  guardados.set('https://app/css/styles.css', { corpo: 'antigo' });
+  // com rede: vem do servidor (nunca o CSS antigo do cache) e o cache é atualizado
+  assert.equal((await responder('https://app/css/styles.css')).corpo, 'novo');
+  assert.equal(pedidos.at(-1).cache, 'no-cache');
+  assert.equal(guardados.get('https://app/css/styles.css').corpo, 'novo');
+  // sem rede: responde do cache; a navegação cai no index.html
+  online = false;
+  assert.equal((await responder('https://app/css/styles.css')).corpo, 'novo');
+  guardados.set('index.html', { corpo: 'pagina' });
+  assert.equal((await responder('https://app/qualquer', 'navigate')).corpo, 'pagina');
+});
