@@ -13,7 +13,7 @@
   "nombre": "Blanco Frío",
   "line": "Model Color",
   "series": "",
-  "hex": "#f6f5f9"
+  "hex": "#f6f6f8"
  },
  {
   "code": "70.820",
@@ -29,7 +29,7 @@
   "nombre": "Hueso",
   "line": "Model Color",
   "series": "",
-  "hex": "#eae2d2"
+  "hex": "#ebe2d1"
  },
  {
   "code": "70.928",
@@ -53,7 +53,7 @@
   "nombre": "Rosa Salmón",
   "line": "Model Color",
   "series": "",
-  "hex": "#e18e7c"
+  "hex": "#e28f7d"
  },
  {
   "code": "70.805",
@@ -61,7 +61,7 @@
   "nombre": "Naranja Alemán",
   "line": "Model Color",
   "series": "",
-  "hex": "#bc6255"
+  "hex": "#ba6254"
  },
  {
   "code": "70.944",
@@ -69,7 +69,7 @@
   "nombre": "Rosa Antiguo",
   "line": "Model Color",
   "series": "",
-  "hex": "#bc6e6f"
+  "hex": "#bc6d70"
  },
  {
   "code": "70.803",
@@ -77,7 +77,7 @@
   "nombre": "Rosa Marrón",
   "line": "Model Color",
   "series": "",
-  "hex": "#9c6660"
+  "hex": "#9c6560"
  },
  {
   "code": "70.745",
@@ -85,7 +85,7 @@
   "nombre": "Rosa Oscuro",
   "line": "Model Color",
   "series": "",
-  "hex": "#805251"
+  "hex": "#805252"
  },
  {
   "code": "70.845",
@@ -93,7 +93,7 @@
   "nombre": "Carne Dorada",
   "line": "Model Color",
   "series": "",
-  "hex": "#ec9745"
+  "hex": "#ed9646"
  },
  {
   "code": "70.804",
@@ -101,7 +101,7 @@
   "nombre": "Rojo Beige",
   "line": "Model Color",
   "series": "",
-  "hex": "#b16e4a"
+  "hex": "#b06e4b"
  },
  {
   "code": "70.843",
@@ -109,7 +109,7 @@
   "nombre": "Marrón Corcho",
   "line": "Model Color",
   "series": "",
-  "hex": "#a0704e"
+  "hex": "#a16f4e"
  },
  {
   "code": "70.876",
@@ -117,7 +117,7 @@
   "nombre": "Arena Marrón",
   "line": "Model Color",
   "series": "",
-  "hex": "#916144"
+  "hex": "#906143"
  },
  {
   "code": "70.746",
@@ -125,7 +125,7 @@
   "nombre": "Marrón Castaño",
   "line": "Model Color",
   "series": "",
-  "hex": "#613f39"
+  "hex": "#603f36"
  },
  {
   "code": "70.955",
@@ -141,7 +141,7 @@
   "nombre": "Carne Oscura",
   "line": "Model Color",
   "series": "",
-  "hex": "#d2933a"
+  "hex": "#d3933b"
  },
  {
   "code": "70.860",
@@ -149,7 +149,7 @@
   "nombre": "Carne Medio",
   "line": "Model Color",
   "series": "",
-  "hex": "#b0793f"
+  "hex": "#b07940"
  },
  {
   "code": "70.929",
@@ -157,7 +157,7 @@
   "nombre": "Marrón Claro",
   "line": "Model Color",
   "series": "",
-  "hex": "#a15b31"
+  "hex": "#a25b31"
  },
  {
   "code": "70.766",
@@ -165,7 +165,7 @@
   "nombre": "Blanco Crema",
   "line": "Model Color",
   "series": "",
-  "hex": "#e1d2c3"
+  "hex": "#e3d1c3"
  },
  {
   "code": "70.837",
@@ -181,7 +181,7 @@
   "nombre": "Amarillo Hielo",
   "line": "Model Color",
   "series": "",
-  "hex": "#eccf70"
+  "hex": "#edd072"
  },
  {
   "code": "70.949",
@@ -189,7 +189,7 @@
   "nombre": "Amarillo Claro",
   "line": "Model Color",
   "series": "",
-  "hex": "#f7d346"
+  "hex": "#f8d346"
  },
  {
   "code": "70.952",
@@ -197,7 +197,7 @@
   "nombre": "Amarillo Limón",
   "line": "Model Color",
   "series": "",
-  "hex": "#e5d203"
+  "hex": "#e4d202"
  },
  {
   "code": "70.915",
@@ -205,7 +205,7 @@
   "nombre": "Amarillo Intenso",
   "line": "Model Color",
   "series": "",
-  "hex": "#f0c700"
+  "hex": "#f1c701"
  },
  {
   "code": "70.953",
@@ -221,7 +221,7 @@
   "nombre": "Amarillo Dorado",
   "line": "Model Color",
   "series": "",
-  "hex": "#f7a833"
+  "hex": "#f8a734"
  },
  {
   "code": "70.911",
@@ -229,7 +229,7 @@
   "nombre": "Naranja Claro",
   "line": "Model Color",
   "series": "",
-  "hex": "#ee7326"
+  "hex": "#ed7326"
  },
  {
   "code": "70.851",
@@ -237,7 +237,7 @@
   "nombre": "Naranja Intenso",
   "line": "Model Color",
   "series": "",
-  "hex": "#de5a21"
+  "hex": "#e05921"
  },
  {
   "code": "70.956",
@@ -245,7 +245,7 @@
   "nombre": "Naranja",
   "line": "Model Color",
   "series": "",
-  "hex": "#cc4625"
+  "hex": "#cc4527"
  },
  {
   "code": "70.909",
@@ -261,7 +261,7 @@
   "nombre": "Rojo Carmín",
   "line": "Model Color",
   "series": "",
-  "hex": "#96211e"
+  "hex": "#97211f"
  },
  {
   "code": "70.926",
@@ -269,7 +269,7 @@
   "nombre": "Rojo",
   "line": "Model Color",
   "series": "",
-  "hex": "#7a2826"
+  "hex": "#792825"
  },
  {
   "code": "70.747",
@@ -285,7 +285,7 @@
   "nombre": "Rojo Amaranth",
   "line": "Model Color",
   "series": "",
-  "hex": "#d24e31"
+  "hex": "#d04f30"
  },
  {
   "code": "70.817",
@@ -309,7 +309,7 @@
   "nombre": "Rojo Mate",
   "line": "Model Color",
   "series": "",
-  "hex": "#a12b28"
+  "hex": "#a12b29"
  },
  {
   "code": "70.946",
@@ -317,7 +317,7 @@
   "nombre": "Rojo Oscuro",
   "line": "Model Color",
   "series": "",
-  "hex": "#692f25"
+  "hex": "#692f24"
  },
  {
   "code": "70.859",
@@ -325,7 +325,7 @@
   "nombre": "Rojo Negro",
   "line": "Model Color",
   "series": "",
-  "hex": "#552f2b"
+  "hex": "#552f2c"
  },
  {
   "code": "70.748",
@@ -333,7 +333,7 @@
   "nombre": "Rosa Claro",
   "line": "Model Color",
   "series": "",
-  "hex": "#e18da3"
+  "hex": "#e18da4"
  },
  {
   "code": "70.958",
@@ -341,7 +341,7 @@
   "nombre": "Rosa",
   "line": "Model Color",
   "series": "",
-  "hex": "#b14e7c"
+  "hex": "#b04f7c"
  },
  {
   "code": "70.945",
@@ -349,7 +349,7 @@
   "nombre": "Magenta",
   "line": "Model Color",
   "series": "",
-  "hex": "#903055"
+  "hex": "#903153"
  },
  {
   "code": "70.802",
@@ -357,7 +357,7 @@
   "nombre": "Rojo Sunset",
   "line": "Model Color",
   "series": "",
-  "hex": "#be2b4a"
+  "hex": "#c02b49"
  },
  {
   "code": "70.812",
@@ -365,7 +365,7 @@
   "nombre": "Rojo Violeta",
   "line": "Model Color",
   "series": "",
-  "hex": "#63353e"
+  "hex": "#63353f"
  },
  {
   "code": "70.959",
@@ -373,7 +373,7 @@
   "nombre": "Púrpura",
   "line": "Model Color",
   "series": "",
-  "hex": "#533153"
+  "hex": "#533152"
  },
  {
   "code": "70.810",
@@ -381,7 +381,7 @@
   "nombre": "Púrpura Real",
   "line": "Model Color",
   "series": "",
-  "hex": "#4b2740"
+  "hex": "#4d2740"
  },
  {
   "code": "70.749",
@@ -389,7 +389,7 @@
   "nombre": "Púrpura Oscuro",
   "line": "Model Color",
   "series": "",
-  "hex": "#452734"
+  "hex": "#452733"
  },
  {
   "code": "70.750",
@@ -397,7 +397,7 @@
   "nombre": "Violeta Claro",
   "line": "Model Color",
   "series": "",
-  "hex": "#a893bb"
+  "hex": "#a893bc"
  },
  {
   "code": "70.811",
@@ -405,7 +405,7 @@
   "nombre": "Violeta Azul",
   "line": "Model Color",
   "series": "",
-  "hex": "#5e3876"
+  "hex": "#58477e"
  },
  {
   "code": "70.807",
@@ -413,7 +413,7 @@
   "nombre": "Azul Oxford",
   "line": "Model Color",
   "series": "",
-  "hex": "#3e3954"
+  "hex": "#3e3a53"
  },
  {
   "code": "70.960",
@@ -421,7 +421,7 @@
   "nombre": "Violeta",
   "line": "Model Color",
   "series": "",
-  "hex": "#3c2c4b"
+  "hex": "#3c2c49"
  },
  {
   "code": "70.751",
@@ -445,7 +445,7 @@
   "nombre": "Azul de Prusia",
   "line": "Model Color",
   "series": "",
-  "hex": "#39415d"
+  "hex": "#3b405d"
  },
  {
   "code": "70.899",
@@ -453,7 +453,7 @@
   "nombre": "Azul de Prusia Osc.",
   "line": "Model Color",
   "series": "",
-  "hex": "#262539"
+  "hex": "#372741"
  },
  {
   "code": "70.901",
@@ -461,7 +461,7 @@
   "nombre": "Azul Pastel",
   "line": "Model Color",
   "series": "",
-  "hex": "#607a91"
+  "hex": "#607a93"
  },
  {
   "code": "70.962",
@@ -469,7 +469,7 @@
   "nombre": "Azul Mate",
   "line": "Model Color",
   "series": "",
-  "hex": "#3f4874"
+  "hex": "#3f4873"
  },
  {
   "code": "70.809",
@@ -477,7 +477,7 @@
   "nombre": "Azul Real",
   "line": "Model Color",
   "series": "",
-  "hex": "#1a437e"
+  "hex": "#1a427d"
  },
  {
   "code": "70.930",
@@ -485,7 +485,7 @@
   "nombre": "Azul Oscuro",
   "line": "Model Color",
   "series": "",
-  "hex": "#273462"
+  "hex": "#273461"
  },
  {
   "code": "70.925",
@@ -493,7 +493,7 @@
   "nombre": "Azul Intenso",
   "line": "Model Color",
   "series": "",
-  "hex": "#372c4b"
+  "hex": "#372c4c"
  },
  {
   "code": "70.752",
@@ -501,7 +501,7 @@
   "nombre": "Azul Infantería",
   "line": "Model Color",
   "series": "",
-  "hex": "#25202c"
+  "hex": "#25212f"
  },
  {
   "code": "70.961",
@@ -509,7 +509,7 @@
   "nombre": "Azul Cielo",
   "line": "Model Color",
   "series": "",
-  "hex": "#75b7d0"
+  "hex": "#74b8cf"
  },
  {
   "code": "70.844",
@@ -517,7 +517,7 @@
   "nombre": "Azul Profundo",
   "line": "Model Color",
   "series": "",
-  "hex": "#4d95c4"
+  "hex": "#4d95c5"
  },
  {
   "code": "70.841",
@@ -525,7 +525,7 @@
   "nombre": "Azul Andrea",
   "line": "Model Color",
   "series": "",
-  "hex": "#0071ad"
+  "hex": "#0270af"
  },
  {
   "code": "70.963",
@@ -533,7 +533,7 @@
   "nombre": "Azul Medio",
   "line": "Model Color",
   "series": "",
-  "hex": "#16416d"
+  "hex": "#16416c"
  },
  {
   "code": "70.753",
@@ -541,7 +541,7 @@
   "nombre": "Azul Verde Claro",
   "line": "Model Color",
   "series": "",
-  "hex": "#0097a5"
+  "hex": "#0098a5"
  },
  {
   "code": "70.808",
@@ -549,7 +549,7 @@
   "nombre": "Azul Verde",
   "line": "Model Color",
   "series": "",
-  "hex": "#007987"
+  "hex": "#007988"
  },
  {
   "code": "70.840",
@@ -557,7 +557,7 @@
   "nombre": "Turquesa Claro",
   "line": "Model Color",
   "series": "",
-  "hex": "#00688b"
+  "hex": "#006989"
  },
  {
   "code": "70.966",
@@ -565,7 +565,7 @@
   "nombre": "Turquesa",
   "line": "Model Color",
   "series": "",
-  "hex": "#0e425b"
+  "hex": "#0c425a"
  },
  {
   "code": "70.898",
@@ -573,7 +573,7 @@
   "nombre": "Azul Marina Osc.",
   "line": "Model Color",
   "series": "",
-  "hex": "#272d38"
+  "hex": "#262c38"
  },
  {
   "code": "70.754",
@@ -581,7 +581,7 @@
   "nombre": "Azul Continental",
   "line": "Model Color",
   "series": "",
-  "hex": "#25242b"
+  "hex": "#25242a"
  },
  {
   "code": "70.755",
@@ -589,7 +589,7 @@
   "nombre": "Esmeralda Claro",
   "line": "Model Color",
   "series": "",
-  "hex": "#007c73"
+  "hex": "#027b74"
  },
  {
   "code": "70.838",
@@ -605,7 +605,7 @@
   "nombre": "Verde Azul",
   "line": "Model Color",
   "series": "",
-  "hex": "#799165"
+  "hex": "#7a9165"
  },
  {
   "code": "70.756",
@@ -613,7 +613,7 @@
   "nombre": "Verde Splinter",
   "line": "Model Color",
   "series": "",
-  "hex": "#446441"
+  "hex": "#456341"
  },
  {
   "code": "70.969",
@@ -629,7 +629,7 @@
   "nombre": "Verde Oscuro",
   "line": "Model Color",
   "series": "",
-  "hex": "#1c4c2f"
+  "hex": "#1b4b31"
  },
  {
   "code": "70.980",
@@ -637,7 +637,7 @@
   "nombre": "Verde Negro",
   "line": "Model Color",
   "series": "",
-  "hex": "#28352a"
+  "hex": "#29352b"
  },
  {
   "code": "70.757",
@@ -645,7 +645,7 @@
   "nombre": "Verde Pacífi co",
   "line": "Model Color",
   "series": "",
-  "hex": "#587064"
+  "hex": "#586f65"
  },
  {
   "code": "70.895",
@@ -653,7 +653,7 @@
   "nombre": "Verde Acorazado",
   "line": "Model Color",
   "series": "",
-  "hex": "#4c5841"
+  "hex": "#4c5840"
  },
  {
   "code": "70.920",
@@ -661,7 +661,7 @@
   "nombre": "Uniforme Alemán",
   "line": "Model Color",
   "series": "",
-  "hex": "#434f42"
+  "hex": "#424e42"
  },
  {
   "code": "70.897",
@@ -669,7 +669,7 @@
   "nombre": "Verde Bronce",
   "line": "Model Color",
   "series": "",
-  "hex": "#313a28"
+  "hex": "#313a29"
  },
  {
   "code": "70.758",
@@ -677,7 +677,7 @@
   "nombre": "Verde Claro",
   "line": "Model Color",
   "series": "",
-  "hex": "#6f8349"
+  "hex": "#6f8348"
  },
  {
   "code": "70.891",
@@ -693,7 +693,7 @@
   "nombre": "Verde Helecho",
   "line": "Model Color",
   "series": "",
-  "hex": "#445634"
+  "hex": "#465534"
  },
  {
   "code": "70.968",
@@ -701,7 +701,7 @@
   "nombre": "Verde Oliva Osc.",
   "line": "Model Color",
   "series": "",
-  "hex": "#364b2d"
+  "hex": "#374b2f"
  },
  {
   "code": "70.979",
@@ -709,7 +709,7 @@
   "nombre": "Cam. Verde Osc.",
   "line": "Model Color",
   "series": "",
-  "hex": "#263122"
+  "hex": "#263123"
  },
  {
   "code": "70.954",
@@ -717,7 +717,7 @@
   "nombre": "Amarillo Verde",
   "line": "Model Color",
   "series": "",
-  "hex": "#dedd26"
+  "hex": "#dede26"
  },
  {
   "code": "70.827",
@@ -725,7 +725,7 @@
   "nombre": "Verde Lima",
   "line": "Model Color",
   "series": "",
-  "hex": "#7d9334"
+  "hex": "#7f9435"
  },
  {
   "code": "70.967",
@@ -733,7 +733,7 @@
   "nombre": "Verde Oliva",
   "line": "Model Color",
   "series": "",
-  "hex": "#506237"
+  "hex": "#516238"
  },
  {
   "code": "70.922",
@@ -741,7 +741,7 @@
   "nombre": "Verde Uniforme",
   "line": "Model Color",
   "series": "",
-  "hex": "#48542f"
+  "hex": "#4b5230"
  },
  {
   "code": "70.850",
@@ -749,7 +749,7 @@
   "nombre": "Oliva Medio",
   "line": "Model Color",
   "series": "",
-  "hex": "#404e31"
+  "hex": "#404f32"
  },
  {
   "code": "70.823",
@@ -757,7 +757,7 @@
   "nombre": "Verde Luftwaffe",
   "line": "Model Color",
   "series": "",
-  "hex": "#373f25"
+  "hex": "#393f25"
  },
  {
   "code": "70.975",
@@ -765,7 +765,7 @@
   "nombre": "Verde Militar",
   "line": "Model Color",
   "series": "",
-  "hex": "#434234"
+  "hex": "#434434"
  },
  {
   "code": "70.885",
@@ -773,7 +773,7 @@
   "nombre": "Verde Pastel",
   "line": "Model Color",
   "series": "",
-  "hex": "#94976f"
+  "hex": "#939870"
  },
  {
   "code": "70.886",
@@ -781,7 +781,7 @@
   "nombre": "Gris Verdoso",
   "line": "Model Color",
   "series": "",
-  "hex": "#65634f"
+  "hex": "#65624f"
  },
  {
   "code": "70.830",
@@ -789,7 +789,7 @@
   "nombre": "Verde Alemán WWII",
   "line": "Model Color",
   "series": "",
-  "hex": "#565239"
+  "hex": "#57523c"
  },
  {
   "code": "70.759",
@@ -797,7 +797,7 @@
   "nombre": "Carrista Alemán",
   "line": "Model Color",
   "series": "",
-  "hex": "#534b3e"
+  "hex": "#544a3e"
  },
  {
   "code": "70.892",
@@ -805,7 +805,7 @@
   "nombre": "Oliva Amarillo",
   "line": "Model Color",
   "series": "",
-  "hex": "#383b30"
+  "hex": "#383b32"
  },
  {
   "code": "70.896",
@@ -813,7 +813,7 @@
   "nombre": "Verde Extra Osc.",
   "line": "Model Color",
   "series": "",
-  "hex": "#2a2a14"
+  "hex": "#282a14"
  },
  {
   "code": "70.760",
@@ -821,7 +821,7 @@
   "nombre": "Lodo Claro",
   "line": "Model Color",
   "series": "",
-  "hex": "#7a765a"
+  "hex": "#7c755b"
  },
  {
   "code": "70.924",
@@ -829,7 +829,7 @@
   "nombre": "Unifor. Ruso WWII",
   "line": "Model Color",
   "series": "",
-  "hex": "#545235"
+  "hex": "#575336"
  },
  {
   "code": "70.893",
@@ -837,7 +837,7 @@
   "nombre": "Verde Americano",
   "line": "Model Color",
   "series": "",
-  "hex": "#4a4938"
+  "hex": "#494b36"
  },
  {
   "code": "70.890",
@@ -845,7 +845,7 @@
   "nombre": "Verde Refractario",
   "line": "Model Color",
   "series": "",
-  "hex": "#464834"
+  "hex": "#474a35"
  },
  {
   "code": "70.888",
@@ -853,7 +853,7 @@
   "nombre": "Gris Oliva",
   "line": "Model Color",
   "series": "",
-  "hex": "#42412d"
+  "hex": "#40422d"
  },
  {
   "code": "70.894",
@@ -861,7 +861,7 @@
   "nombre": "Cam. Verde Oliva",
   "line": "Model Color",
   "series": "",
-  "hex": "#3d3b2e"
+  "hex": "#3c3d2f"
  },
  {
   "code": "70.741",
@@ -869,7 +869,7 @@
   "nombre": "Cam. Verde Negro",
   "line": "Model Color",
   "series": "",
-  "hex": "#313028"
+  "hex": "#313129"
  },
  {
   "code": "70.986",
@@ -877,7 +877,7 @@
   "nombre": "Marrón Cubierta",
   "line": "Model Color",
   "series": "",
-  "hex": "#aaa390"
+  "hex": "#aba390"
  },
  {
   "code": "70.884",
@@ -885,7 +885,7 @@
   "nombre": "Gris Piedra",
   "line": "Model Color",
   "series": "",
-  "hex": "#8a7d64"
+  "hex": "#8c7c63"
  },
  {
   "code": "70.987",
@@ -901,7 +901,7 @@
   "nombre": "Beige Alem. WWII",
   "line": "Model Color",
   "series": "",
-  "hex": "#786a51"
+  "hex": "#796950"
  },
  {
   "code": "70.988",
@@ -909,7 +909,7 @@
   "nombre": "Marrón Caqui",
   "line": "Model Color",
   "series": "",
-  "hex": "#786538"
+  "hex": "#6f5f3b"
  },
  {
   "code": "70.762",
@@ -917,7 +917,7 @@
   "nombre": "Marrón Grisáceo",
   "line": "Model Color",
   "series": "",
-  "hex": "#5c4922"
+  "hex": "#5b4921"
  },
  {
   "code": "70.763",
@@ -925,7 +925,7 @@
   "nombre": "Lona",
   "line": "Model Color",
   "series": "",
-  "hex": "#4b3e1f"
+  "hex": "#4d3e1f"
  },
  {
   "code": "70.740",
@@ -933,7 +933,7 @@
   "nombre": "Cam. Marrón Medio",
   "line": "Model Color",
   "series": "",
-  "hex": "#513e21"
+  "hex": "#513e20"
  },
  {
   "code": "70.941",
@@ -941,7 +941,7 @@
   "nombre": "Sombra Tostada",
   "line": "Model Color",
   "series": "",
-  "hex": "#513b30"
+  "hex": "#513b2e"
  },
  {
   "code": "70.806",
@@ -949,7 +949,7 @@
   "nombre": "Amarillo Lasur",
   "line": "Model Color",
   "series": "",
-  "hex": "#cdb65e"
+  "hex": "#ceb65e"
  },
  {
   "code": "70.978",
@@ -957,7 +957,7 @@
   "nombre": "Amarillo Camuﬂ aje",
   "line": "Model Color",
   "series": "",
-  "hex": "#918739"
+  "hex": "#908738"
  },
  {
   "code": "70.881",
@@ -965,7 +965,7 @@
   "nombre": "Verde Amarillo",
   "line": "Model Color",
   "series": "",
-  "hex": "#6f653c"
+  "hex": "#6e653c"
  },
  {
   "code": "70.887",
@@ -973,7 +973,7 @@
   "nombre": "US Verde Oliva",
   "line": "Model Color",
   "series": "",
-  "hex": "#58523c"
+  "hex": "#59513c"
  },
  {
   "code": "70.976",
@@ -981,7 +981,7 @@
   "nombre": "Amarillo Caqui",
   "line": "Model Color",
   "series": "",
-  "hex": "#d6b04e"
+  "hex": "#d7af4d"
  },
  {
   "code": "70.882",
@@ -989,7 +989,7 @@
   "nombre": "Amarillo Piedra",
   "line": "Model Color",
   "series": "",
-  "hex": "#937f40"
+  "hex": "#937f42"
  },
  {
   "code": "70.764",
@@ -997,7 +997,7 @@
   "nombre": "Amarillo Militar",
   "line": "Model Color",
   "series": "",
-  "hex": "#937726"
+  "hex": "#937626"
  },
  {
   "code": "70.923",
@@ -1005,7 +1005,7 @@
   "nombre": "Unif. Japonés WWII",
   "line": "Model Color",
   "series": "",
-  "hex": "#9f802a"
+  "hex": "#9e802a"
  },
  {
   "code": "70.879",
@@ -1013,7 +1013,7 @@
   "nombre": "Marrón Verde",
   "line": "Model Color",
   "series": "",
-  "hex": "#816c31"
+  "hex": "#816d32"
  },
  {
   "code": "70.921",
@@ -1029,7 +1029,7 @@
   "nombre": "Pardo Medio",
   "line": "Model Color",
   "series": "",
-  "hex": "#5b473b"
+  "hex": "#5b483a"
  },
  {
   "code": "70.889",
@@ -1037,7 +1037,7 @@
   "nombre": "Pardo Oliva",
   "line": "Model Color",
   "series": "",
-  "hex": "#3f3127"
+  "hex": "#3f3126"
  },
  {
   "code": "70.917",
@@ -1045,7 +1045,7 @@
   "nombre": "Beige",
   "line": "Model Color",
   "series": "",
-  "hex": "#e0be6d"
+  "hex": "#dfbe6f"
  },
  {
   "code": "70.914",
@@ -1053,7 +1053,7 @@
   "nombre": "Ocre Verde",
   "line": "Model Color",
   "series": "",
-  "hex": "#a07f37"
+  "hex": "#a08035"
  },
  {
   "code": "70.824",
@@ -1061,7 +1061,7 @@
   "nombre": "Ocre Naranja",
   "line": "Model Color",
   "series": "",
-  "hex": "#ab8136"
+  "hex": "#ac8035"
  },
  {
   "code": "70.880",
@@ -1069,7 +1069,7 @@
   "nombre": "Gris Caqui",
   "line": "Model Color",
   "series": "",
-  "hex": "#7c6338"
+  "hex": "#7e6338"
  },
  {
   "code": "70.872",
@@ -1077,7 +1077,7 @@
   "nombre": "Marrón Chocolate",
   "line": "Model Color",
   "series": "",
-  "hex": "#604e45"
+  "hex": "#58443d"
  },
  {
   "code": "70.847",
@@ -1085,7 +1085,7 @@
   "nombre": "Arena Oscura",
   "line": "Model Color",
   "series": "",
-  "hex": "#cba665"
+  "hex": "#cba868"
  },
  {
   "code": "70.819",
@@ -1093,7 +1093,7 @@
   "nombre": "Arena Iraquí",
   "line": "Model Color",
   "series": "",
-  "hex": "#b5925e"
+  "hex": "#b4935e"
  },
  {
   "code": "70.767",
@@ -1101,7 +1101,7 @@
   "nombre": "Marrón Desierto",
   "line": "Model Color",
   "series": "",
-  "hex": "#ac8455"
+  "hex": "#ab8556"
  },
  {
   "code": "70.761",
@@ -1109,7 +1109,7 @@
   "nombre": "Madera Vieja",
   "line": "Model Color",
   "series": "",
-  "hex": "#816d53"
+  "hex": "#816d54"
  },
  {
   "code": "70.765",
@@ -1117,7 +1117,7 @@
   "nombre": "Arena Tostada",
   "line": "Model Color",
   "series": "",
-  "hex": "#b5a286"
+  "hex": "#b5a188"
  },
  {
   "code": "70.874",
@@ -1125,7 +1125,7 @@
   "nombre": "Tierra Oscura",
   "line": "Model Color",
   "series": "",
-  "hex": "#987558"
+  "hex": "#997457"
  },
  {
   "code": "70.873",
@@ -1133,7 +1133,7 @@
   "nombre": "Tierra",
   "line": "Model Color",
   "series": "",
-  "hex": "#816645"
+  "hex": "#826545"
  },
  {
   "code": "70.768",
@@ -1141,7 +1141,7 @@
   "nombre": "BC Marrón Oscuro",
   "line": "Model Color",
   "series": "",
-  "hex": "#76573d"
+  "hex": "#76563d"
  },
  {
   "code": "70.871",
@@ -1149,7 +1149,7 @@
   "nombre": "Cuero Oscuro",
   "line": "Model Color",
   "series": "",
-  "hex": "#594435"
+  "hex": "#594335"
  },
  {
   "code": "70.822",
@@ -1157,7 +1157,7 @@
   "nombre": "Cam. Pardo Negro",
   "line": "Model Color",
   "series": "",
-  "hex": "#413435"
+  "hex": "#403436"
  },
  {
   "code": "70.916",
@@ -1165,7 +1165,7 @@
   "nombre": "Amarillo Arena",
   "line": "Model Color",
   "series": "",
-  "hex": "#eac054"
+  "hex": "#eabf56"
  },
  {
   "code": "70.977",
@@ -1173,7 +1173,7 @@
   "nombre": "Amarillo Desierto",
   "line": "Model Color",
   "series": "",
-  "hex": "#b58547"
+  "hex": "#b6854a"
  },
  {
   "code": "70.769",
@@ -1181,7 +1181,7 @@
   "nombre": "Marrón Mostaza",
   "line": "Model Color",
   "series": "",
-  "hex": "#9e7249"
+  "hex": "#9d714a"
  },
  {
   "code": "70.770",
@@ -1189,7 +1189,7 @@
   "nombre": "Madera Nueva",
   "line": "Model Color",
   "series": "",
-  "hex": "#89613b"
+  "hex": "#8a633c"
  },
  {
   "code": "70.875",
@@ -1197,7 +1197,7 @@
   "nombre": "Marrón Beige",
   "line": "Model Color",
   "series": "",
-  "hex": "#815f43"
+  "hex": "#816041"
  },
  {
   "code": "70.983",
@@ -1205,7 +1205,7 @@
   "nombre": "Tierra Mate",
   "line": "Model Color",
   "series": "",
-  "hex": "#684429"
+  "hex": "#69442a"
  },
  {
   "code": "70.825",
@@ -1213,7 +1213,7 @@
   "nombre": "Pardo Claro",
   "line": "Model Color",
   "series": "",
-  "hex": "#9f8374"
+  "hex": "#9f8375"
  },
  {
   "code": "70.940",
@@ -1221,7 +1221,7 @@
   "nombre": "Marrón Cuero",
   "line": "Model Color",
   "series": "",
-  "hex": "#8b655b"
+  "hex": "#8c645c"
  },
  {
   "code": "70.846",
@@ -1229,7 +1229,7 @@
   "nombre": "Marrón Caoba",
   "line": "Model Color",
   "series": "",
-  "hex": "#784d47"
+  "hex": "#79504a"
  },
  {
   "code": "70.984",
@@ -1237,7 +1237,7 @@
   "nombre": "Marrón Mate",
   "line": "Model Color",
   "series": "",
-  "hex": "#6f4037"
+  "hex": "#703f38"
  },
  {
   "code": "70.771",
@@ -1245,7 +1245,7 @@
   "nombre": "Óxido Oscuro",
   "line": "Model Color",
   "series": "",
-  "hex": "#3c2525"
+  "hex": "#3b2625"
  },
  {
   "code": "70.913",
@@ -1253,7 +1253,7 @@
   "nombre": "Ocre Amarillo",
   "line": "Model Color",
   "series": "",
-  "hex": "#deaa46"
+  "hex": "#deaa45"
  },
  {
   "code": "70.877",
@@ -1285,7 +1285,7 @@
   "nombre": "Cuero Rojo",
   "line": "Model Color",
   "series": "",
-  "hex": "#955439"
+  "hex": "#95553c"
  },
  {
   "code": "70.982",
@@ -1293,7 +1293,7 @@
   "nombre": "Marrón Rojo",
   "line": "Model Color",
   "series": "",
-  "hex": "#854438"
+  "hex": "#84443a"
  },
  {
   "code": "70.814",
@@ -1301,7 +1301,7 @@
   "nombre": "Rojo Tostado",
   "line": "Model Color",
   "series": "",
-  "hex": "#753c3a"
+  "hex": "#763c3a"
  },
  {
   "code": "70.985",
@@ -1309,7 +1309,7 @@
   "nombre": "Marrón Rojizo",
   "line": "Model Color",
   "series": "",
-  "hex": "#5e3838"
+  "hex": "#5c383a"
  },
  {
   "code": "70.993",
@@ -1317,7 +1317,7 @@
   "nombre": "Gris Blanco",
   "line": "Model Color",
   "series": "",
-  "hex": "#e4e0de"
+  "hex": "#e3e2e0"
  },
  {
   "code": "70.883",
@@ -1325,7 +1325,7 @@
   "nombre": "Gris Plateado",
   "line": "Model Color",
   "series": "",
-  "hex": "#d7cfc6"
+  "hex": "#d8cdc7"
  },
  {
   "code": "70.971",
@@ -1333,7 +1333,7 @@
   "nombre": "Verde Gris Pálido",
   "line": "Model Color",
   "series": "",
-  "hex": "#b4b5ab"
+  "hex": "#b5b7ac"
  },
  {
   "code": "70.907",
@@ -1341,7 +1341,7 @@
   "nombre": "Azul Gris Claro",
   "line": "Model Color",
   "series": "",
-  "hex": "#a8b5b5"
+  "hex": "#a7b6b3"
  },
  {
   "code": "70.906",
@@ -1349,7 +1349,7 @@
   "nombre": "Azul Pálido",
   "line": "Model Color",
   "series": "",
-  "hex": "#90a3a7"
+  "hex": "#90a3a9"
  },
  {
   "code": "70.972",
@@ -1357,7 +1357,7 @@
   "nombre": "Verde Azul Pálido",
   "line": "Model Color",
   "series": "",
-  "hex": "#86968e"
+  "hex": "#86958e"
  },
  {
   "code": "70.772",
@@ -1365,7 +1365,7 @@
   "nombre": "Azul Gris Medio",
   "line": "Model Color",
   "series": "",
-  "hex": "#769c94"
+  "hex": "#779d92"
  },
  {
   "code": "70.943",
@@ -1373,7 +1373,7 @@
   "nombre": "Azul Gris",
   "line": "Model Color",
   "series": "",
-  "hex": "#596e84"
+  "hex": "#596d85"
  },
  {
   "code": "70.964",
@@ -1381,7 +1381,7 @@
   "nombre": "Azul Militar",
   "line": "Model Color",
   "series": "",
-  "hex": "#4d5257"
+  "hex": "#4d5256"
  },
  {
   "code": "70.816",
@@ -1389,7 +1389,7 @@
   "nombre": "Uniforme Luftwaffe",
   "line": "Model Color",
   "series": "",
-  "hex": "#45414c"
+  "hex": "#44404e"
  },
  {
   "code": "70.994",
@@ -1397,7 +1397,7 @@
   "nombre": "Gris Oscuro",
   "line": "Model Color",
   "series": "",
-  "hex": "#322e34"
+  "hex": "#312f32"
  },
  {
   "code": "70.989",
@@ -1405,7 +1405,7 @@
   "nombre": "Gris Cielo",
   "line": "Model Color",
   "series": "",
-  "hex": "#a9aaab"
+  "hex": "#aaabad"
  },
  {
   "code": "70.990",
@@ -1413,7 +1413,7 @@
   "nombre": "Gris Pálido",
   "line": "Model Color",
   "series": "",
-  "hex": "#8f9293"
+  "hex": "#919294"
  },
  {
   "code": "70.905",
@@ -1421,7 +1421,7 @@
   "nombre": "Gris Azul Claro",
   "line": "Model Color",
   "series": "",
-  "hex": "#818586"
+  "hex": "#808686"
  },
  {
   "code": "70.992",
@@ -1429,7 +1429,7 @@
   "nombre": "Gris Neutral",
   "line": "Model Color",
   "series": "",
-  "hex": "#61605f"
+  "hex": "#61615f"
  },
  {
   "code": "70.867",
@@ -1437,7 +1437,7 @@
   "nombre": "Azul Gris Oscuro",
   "line": "Model Color",
   "series": "",
-  "hex": "#424346"
+  "hex": "#424345"
  },
  {
   "code": "70.870",
@@ -1445,7 +1445,7 @@
   "nombre": "Gris Marina Medio",
   "line": "Model Color",
   "series": "",
-  "hex": "#7d7b7b"
+  "hex": "#7d7b7c"
  },
  {
   "code": "70.991",
@@ -1453,7 +1453,7 @@
   "nombre": "Gris Marina",
   "line": "Model Color",
   "series": "",
-  "hex": "#6c6b6a"
+  "hex": "#6c6b69"
  },
  {
   "code": "70.773",
@@ -1461,7 +1461,7 @@
   "nombre": "Gris Violeta",
   "line": "Model Color",
   "series": "",
-  "hex": "#5a5a58"
+  "hex": "#5a5957"
  },
  {
   "code": "70.866",
@@ -1469,7 +1469,7 @@
   "nombre": "Gris Verde",
   "line": "Model Color",
   "series": "",
-  "hex": "#423f3d"
+  "hex": "#41403e"
  },
  {
   "code": "70.862",
@@ -1477,7 +1477,7 @@
   "nombre": "Gris Negro",
   "line": "Model Color",
   "series": "",
-  "hex": "#2f2722"
+  "hex": "#2f2822"
  },
  {
   "code": "70.836",
@@ -1485,7 +1485,7 @@
   "nombre": "Gris Londres",
   "line": "Model Color",
   "series": "",
-  "hex": "#696362"
+  "hex": "#696363"
  },
  {
   "code": "70.869",
@@ -1493,7 +1493,7 @@
   "nombre": "Gris Basalto",
   "line": "Model Color",
   "series": "",
-  "hex": "#5c595d"
+  "hex": "#5c5a5d"
  },
  {
   "code": "70.868",
@@ -1501,7 +1501,7 @@
   "nombre": "Verde Marina Osc.",
   "line": "Model Color",
   "series": "",
-  "hex": "#4b4546"
+  "hex": "#4b4545"
  },
  {
   "code": "70.995",
@@ -1509,7 +1509,7 @@
   "nombre": "Gris Alemán",
   "line": "Model Color",
   "series": "",
-  "hex": "#2d2e2b"
+  "hex": "#2e2e2c"
  },
  {
   "code": "70.774",
@@ -1517,7 +1517,7 @@
   "nombre": "Gris Lavanda",
   "line": "Model Color",
   "series": "",
-  "hex": "#7f6f6e"
+  "hex": "#7f6f6f"
  },
  {
   "code": "70.950",
@@ -1525,7 +1525,7 @@
   "nombre": "Negro",
   "line": "Model Color",
   "series": "",
-  "hex": "#231c1d"
+  "hex": "#231d1d"
  },
  {
   "code": "70.861",
@@ -1533,7 +1533,7 @@
   "nombre": "Negro Brillante",
   "line": "Model Color",
   "series": "",
-  "hex": "#241e1f"
+  "hex": "#241e1e"
  },
  {
   "code": "70.828",
@@ -1541,7 +1541,7 @@
   "nombre": "Tinta Caoba",
   "line": "Model Color",
   "series": "",
-  "hex": "#674540"
+  "hex": "#674641"
  },
  {
   "code": "70.939",
@@ -1549,7 +1549,7 @@
   "nombre": "Tinta Humo",
   "line": "Model Color",
   "series": "",
-  "hex": "#5d4944"
+  "hex": "#5c4945"
  },
  {
   "code": "70.997",
@@ -1557,8 +1557,7 @@
   "nombre": "Plata",
   "line": "Model Color",
   "series": "Metallic",
-  "hex": "#d7d5d4",
-  "degrade": true
+  "hex": "#939290"
  },
  {
   "code": "70.865",
@@ -1566,8 +1565,7 @@
   "nombre": "Acero Engrasado",
   "line": "Model Color",
   "series": "Metallic",
-  "hex": "#b4abac",
-  "degrade": true
+  "hex": "#484246"
  },
  {
   "code": "70.864",
@@ -1575,8 +1573,7 @@
   "nombre": "Acero Natural",
   "line": "Model Color",
   "series": "Metallic",
-  "hex": "#bcb6b8",
-  "degrade": true
+  "hex": "#535258"
  },
  {
   "code": "70.863",
@@ -1584,8 +1581,7 @@
   "nombre": "Gris Metalizado",
   "line": "Model Color",
   "series": "Metallic",
-  "hex": "#a69c9d",
-  "degrade": true
+  "hex": "#342b2e"
  },
  {
   "code": "70.996",
@@ -1593,8 +1589,7 @@
   "nombre": "Oro",
   "line": "Model Color",
   "series": "Metallic",
-  "hex": "#d9c5a9",
-  "degrade": true
+  "hex": "#996728"
  },
  {
   "code": "70.878",
@@ -1602,8 +1597,7 @@
   "nombre": "Oro Viejo",
   "line": "Model Color",
   "series": "Metallic",
-  "hex": "#b6a391",
-  "degrade": true
+  "hex": "#55371d"
  },
  {
   "code": "70.998",
@@ -1611,8 +1605,7 @@
   "nombre": "Bronce",
   "line": "Model Color",
   "series": "Metallic",
-  "hex": "#b6a593",
-  "degrade": true
+  "hex": "#533c1d"
  },
  {
   "code": "70.801",
@@ -1620,8 +1613,7 @@
   "nombre": "Latón",
   "line": "Model Color",
   "series": "Metallic",
-  "hex": "#bea894",
-  "degrade": true
+  "hex": "#643b1d"
  },
  {
   "code": "70.999",
@@ -1629,8 +1621,7 @@
   "nombre": "Cobre",
   "line": "Model Color",
   "series": "Metallic",
-  "hex": "#cbac9f",
-  "degrade": true
+  "hex": "#803427"
  },
  {
   "code": "70.800",
@@ -1638,8 +1629,7 @@
   "nombre": "Metal Azul",
   "line": "Model Color",
   "series": "Metallic",
-  "hex": "#a099a0",
-  "degrade": true
+  "hex": "#282834"
  },
  {
   "code": "70.790",
@@ -1647,7 +1637,7 @@
   "nombre": "Plata",
   "line": "Liquid Metal",
   "series": "",
-  "hex": "#eff1f3",
+  "hex": "#e9edf0",
   "degrade": true
  },
  {
@@ -1656,7 +1646,7 @@
   "nombre": "Oro",
   "line": "Liquid Metal",
   "series": "",
-  "hex": "#d4c8ba",
+  "hex": "#e4cfab",
   "degrade": true
  },
  {
@@ -1665,7 +1655,7 @@
   "nombre": "Oro Viejo",
   "line": "Liquid Metal",
   "series": "",
-  "hex": "#dfd289",
+  "hex": "#e3c7aa",
   "degrade": true
  },
  {
@@ -1674,7 +1664,7 @@
   "nombre": "Oro Rico",
   "line": "Liquid Metal",
   "series": "",
-  "hex": "#d0b682",
+  "hex": "#d7c4a3",
   "degrade": true
  },
  {
@@ -1683,7 +1673,7 @@
   "nombre": "Oro Rojo",
   "line": "Liquid Metal",
   "series": "",
-  "hex": "#e2bd7b",
+  "hex": "#ccb0a3",
   "degrade": true
  },
  {
@@ -1692,7 +1682,7 @@
   "nombre": "Oro Verde",
   "line": "Liquid Metal",
   "series": "",
-  "hex": "#bcaa7a",
+  "hex": "#d0bb8f",
   "degrade": true
  },
  {
@@ -1701,7 +1691,7 @@
   "nombre": "Oro Blanco",
   "line": "Liquid Metal",
   "series": "",
-  "hex": "#ededef",
+  "hex": "#e3e4de",
   "degrade": true
  },
  {
@@ -1710,7 +1700,7 @@
   "nombre": "Cobre",
   "line": "Liquid Metal",
   "series": "",
-  "hex": "#c59073",
+  "hex": "#d0aba5",
   "degrade": true
  },
  {
@@ -1719,7 +1709,7 @@
   "nombre": "Blanco",
   "line": "Model Air",
   "series": "",
-  "hex": "#f9faf9"
+  "hex": "#f9fbf8"
  },
  {
   "code": "71.002",
@@ -1727,7 +1717,7 @@
   "nombre": "Amarillo Medio",
   "line": "Model Air",
   "series": "",
-  "hex": "#f9b000"
+  "hex": "#fab001"
  },
  {
   "code": "71.003",
@@ -1735,7 +1725,7 @@
   "nombre": "RLM23 Rot",
   "line": "Model Air",
   "series": "",
-  "hex": "#c82517"
+  "hex": "#c82418"
  },
  {
   "code": "71.004",
@@ -1743,7 +1733,7 @@
   "nombre": "Azul",
   "line": "Model Air",
   "series": "",
-  "hex": "#354168"
+  "hex": "#344267"
  },
  {
   "code": "71.005",
@@ -1751,7 +1741,7 @@
   "nombre": "Azul Gris",
   "line": "Model Air",
   "series": "",
-  "hex": "#474b59"
+  "hex": "#464c58"
  },
  {
   "code": "71.006",
@@ -1759,7 +1749,7 @@
   "nombre": "Verde Claro Cromo",
   "line": "Model Air",
   "series": "",
-  "hex": "#606845"
+  "hex": "#616846"
  },
  {
   "code": "71.007",
@@ -1767,7 +1757,7 @@
   "nombre": "Verde Oliva",
   "line": "Model Air",
   "series": "",
-  "hex": "#373b3a"
+  "hex": "#38453c"
  },
  {
   "code": "71.008",
@@ -1783,7 +1773,7 @@
   "nombre": "Verde Huevo Pato",
   "line": "Model Air",
   "series": "",
-  "hex": "#aab981"
+  "hex": "#c2c89c"
  },
  {
   "code": "71.010",
@@ -1791,7 +1781,7 @@
   "nombre": "Verde Interior",
   "line": "Model Air",
   "series": "",
-  "hex": "#675f41"
+  "hex": "#665f42"
  },
  {
   "code": "71.011",
@@ -1799,7 +1789,7 @@
   "nombre": "RLM83 Dunkelgrün",
   "line": "Model Air",
   "series": "",
-  "hex": "#525047"
+  "hex": "#525248"
  },
  {
   "code": "71.012",
@@ -1807,7 +1797,7 @@
   "nombre": "Verde Oscuro",
   "line": "Model Air",
   "series": "",
-  "hex": "#575643"
+  "hex": "#616157"
  },
  {
   "code": "71.013",
@@ -1815,7 +1805,7 @@
   "nombre": "Oliva Amarillo",
   "line": "Model Air",
   "series": "",
-  "hex": "#474844"
+  "hex": "#474745"
  },
  {
   "code": "71.014",
@@ -1823,7 +1813,7 @@
   "nombre": "Verde Acorazado",
   "line": "Model Air",
   "series": "",
-  "hex": "#4d5846"
+  "hex": "#556155"
  },
  {
   "code": "71.015",
@@ -1831,7 +1821,7 @@
   "nombre": "RLM71 Dunkelgrün",
   "line": "Model Air",
   "series": "",
-  "hex": "#514a30"
+  "hex": "#594f43"
  },
  {
   "code": "71.016",
@@ -1839,7 +1829,7 @@
   "nombre": "USAF Verde Oliva",
   "line": "Model Air",
   "series": "",
-  "hex": "#655d49"
+  "hex": "#655d4a"
  },
  {
   "code": "71.017",
@@ -1847,7 +1837,7 @@
   "nombre": "Verde Ruso 4BO",
   "line": "Model Air",
   "series": "",
-  "hex": "#575545"
+  "hex": "#555646"
  },
  {
   "code": "71.018",
@@ -1855,7 +1845,7 @@
   "nombre": "Verde Negro",
   "line": "Model Air",
   "series": "",
-  "hex": "#484f50"
+  "hex": "#484e4e"
  },
  {
   "code": "71.019",
@@ -1863,7 +1853,7 @@
   "nombre": "RAL6007 Grün",
   "line": "Model Air",
   "series": "",
-  "hex": "#4f514b"
+  "hex": "#50534c"
  },
  {
   "code": "71.020",
@@ -1871,7 +1861,7 @@
   "nombre": "Verde Pardo",
   "line": "Model Air",
   "series": "",
-  "hex": "#4e4d42"
+  "hex": "#534e48"
  },
  {
   "code": "71.021",
@@ -1879,7 +1869,7 @@
   "nombre": "RLM70 Schwarzgrün",
   "line": "Model Air",
   "series": "",
-  "hex": "#454b48"
+  "hex": "#474948"
  },
  {
   "code": "71.022",
@@ -1887,7 +1877,7 @@
   "nombre": "RLM82 Hellgrün",
   "line": "Model Air",
   "series": "",
-  "hex": "#4d5240"
+  "hex": "#4d5140"
  },
  {
   "code": "71.023",
@@ -1895,7 +1885,7 @@
   "nombre": "Tan Green",
   "line": "Model Air",
   "series": "",
-  "hex": "#857a5d"
+  "hex": "#827968"
  },
  {
   "code": "71.024",
@@ -1903,7 +1893,7 @@
   "nombre": "Marrón Caqui",
   "line": "Model Air",
   "series": "",
-  "hex": "#92795c"
+  "hex": "#937a5c"
  },
  {
   "code": "71.025",
@@ -1911,7 +1901,7 @@
   "nombre": "RAL7028 Dunkelgelb",
   "line": "Model Air",
   "series": "",
-  "hex": "#967a49"
+  "hex": "#977b4b"
  },
  {
   "code": "71.026",
@@ -1919,7 +1909,7 @@
   "nombre": "Marrón USA",
   "line": "Model Air",
   "series": "",
-  "hex": "#896847"
+  "hex": "#916d4d"
  },
  {
   "code": "71.027",
@@ -1927,7 +1917,7 @@
   "nombre": "Marrón Claro",
   "line": "Model Air",
   "series": "",
-  "hex": "#b19268"
+  "hex": "#ae906c"
  },
  {
   "code": "71.028",
@@ -1935,7 +1925,7 @@
   "nombre": "Amarillo Arena",
   "line": "Model Air",
   "series": "",
-  "hex": "#a38d72"
+  "hex": "#a18d74"
  },
  {
   "code": "71.029",
@@ -1943,7 +1933,7 @@
   "nombre": "Tierra Oscura",
   "line": "Model Air",
   "series": "",
-  "hex": "#625644"
+  "hex": "#635747"
  },
  {
   "code": "71.030",
@@ -1951,7 +1941,7 @@
   "nombre": "Marrón Verdoso",
   "line": "Model Air",
   "series": "",
-  "hex": "#917049"
+  "hex": "#91704d"
  },
  {
   "code": "71.031",
@@ -1959,7 +1949,7 @@
   "nombre": "Piedra Medio",
   "line": "Model Air",
   "series": "",
-  "hex": "#997e50"
+  "hex": "#997e51"
  },
  {
   "code": "71.032",
@@ -1967,7 +1957,7 @@
   "nombre": "Marrón Dorado",
   "line": "Model Air",
   "series": "",
-  "hex": "#876441"
+  "hex": "#876341"
  },
  {
   "code": "71.033",
@@ -1975,7 +1965,7 @@
   "nombre": "RAL1006 Gelb",
   "line": "Model Air",
   "series": "",
-  "hex": "#d9922e"
+  "hex": "#da9132"
  },
  {
   "code": "71.034",
@@ -1983,7 +1973,7 @@
   "nombre": "Marrón Arena",
   "line": "Model Air",
   "series": "",
-  "hex": "#976b54"
+  "hex": "#966c56"
  },
  {
   "code": "71.035",
@@ -1991,7 +1981,7 @@
   "nombre": "Camuf. Pardo Claro",
   "line": "Model Air",
   "series": "",
-  "hex": "#705947"
+  "hex": "#7b6655"
  },
  {
   "code": "71.036",
@@ -1999,7 +1989,7 @@
   "nombre": "Caoba",
   "line": "Model Air",
   "series": "",
-  "hex": "#4d3d36"
+  "hex": "#503d39"
  },
  {
   "code": "71.037",
@@ -2007,7 +1997,7 @@
   "nombre": "Marrón Lodo",
   "line": "Model Air",
   "series": "",
-  "hex": "#8e664c"
+  "hex": "#8e674a"
  },
  {
   "code": "71.038",
@@ -2015,7 +2005,7 @@
   "nombre": "Camuf. Pardo Medio",
   "line": "Model Air",
   "series": "",
-  "hex": "#625142"
+  "hex": "#625042"
  },
  {
   "code": "71.039",
@@ -2023,7 +2013,7 @@
   "nombre": "Marrón Rojizo",
   "line": "Model Air",
   "series": "",
-  "hex": "#483732"
+  "hex": "#4b403a"
  },
  {
   "code": "71.040",
@@ -2031,7 +2021,7 @@
   "nombre": "Sombra Tostada",
   "line": "Model Air",
   "series": "",
-  "hex": "#40332c"
+  "hex": "#4a4036"
  },
  {
   "code": "71.041",
@@ -2039,7 +2029,7 @@
   "nombre": "RAL8017 Rotbraun",
   "line": "Model Air",
   "series": "",
-  "hex": "#453b38"
+  "hex": "#524443"
  },
  {
   "code": "71.042",
@@ -2047,7 +2037,7 @@
   "nombre": "RLM61 Dunkelbraun",
   "line": "Model Air",
   "series": "",
-  "hex": "#4a3f3a"
+  "hex": "#4e4848"
  },
  {
   "code": "71.043",
@@ -2055,7 +2045,7 @@
   "nombre": "US Verde Oliva",
   "line": "Model Air",
   "series": "",
-  "hex": "#5c5347"
+  "hex": "#5c5246"
  },
  {
   "code": "71.044",
@@ -2063,7 +2053,7 @@
   "nombre": "RLM02 Grau",
   "line": "Model Air",
   "series": "",
-  "hex": "#767463"
+  "hex": "#7b7c6e"
  },
  {
   "code": "71.045",
@@ -2071,7 +2061,7 @@
   "nombre": "Gris Cemento",
   "line": "Model Air",
   "series": "",
-  "hex": "#909482"
+  "hex": "#91948b"
  },
  {
   "code": "71.046",
@@ -2079,7 +2069,7 @@
   "nombre": "Azul Gris Claro",
   "line": "Model Air",
   "series": "",
-  "hex": "#969ca0"
+  "hex": "#969da7"
  },
  {
   "code": "71.047",
@@ -2087,7 +2077,7 @@
   "nombre": "Gris",
   "line": "Model Air",
   "series": "",
-  "hex": "#575b62"
+  "hex": "#5a5e69"
  },
  {
   "code": "71.048",
@@ -2095,7 +2085,7 @@
   "nombre": "Gris Motor",
   "line": "Model Air",
   "series": "",
-  "hex": "#535b67"
+  "hex": "#585c67"
  },
  {
   "code": "71.049",
@@ -2103,7 +2093,7 @@
   "nombre": "Gris Mar",
   "line": "Model Air",
   "series": "",
-  "hex": "#666971"
+  "hex": "#696975"
  },
  {
   "code": "71.050",
@@ -2111,7 +2101,7 @@
   "nombre": "Gris Claro",
   "line": "Model Air",
   "series": "",
-  "hex": "#8e9397"
+  "hex": "#8e929e"
  },
  {
   "code": "71.051",
@@ -2119,7 +2109,7 @@
   "nombre": "Gris Neutral",
   "line": "Model Air",
   "series": "",
-  "hex": "#72787d"
+  "hex": "#737a84"
  },
  {
   "code": "71.052",
@@ -2127,7 +2117,7 @@
   "nombre": "Gris Antracita",
   "line": "Model Air",
   "series": "",
-  "hex": "#505255"
+  "hex": "#515257"
  },
  {
   "code": "71.053",
@@ -2135,7 +2125,7 @@
   "nombre": "Gris Mar Oscuro",
   "line": "Model Air",
   "series": "",
-  "hex": "#51565b"
+  "hex": "#525661"
  },
  {
   "code": "71.054",
@@ -2143,7 +2133,7 @@
   "nombre": "Gris Azul Oscuro",
   "line": "Model Air",
   "series": "",
-  "hex": "#4b4e55"
+  "hex": "#4d4d55"
  },
  {
   "code": "71.055",
@@ -2151,7 +2141,7 @@
   "nombre": "RLM66 Schwarzgrau",
   "line": "Model Air",
   "series": "",
-  "hex": "#515557"
+  "hex": "#555658"
  },
  {
   "code": "71.056",
@@ -2167,7 +2157,7 @@
   "nombre": "Negro",
   "line": "Model Air",
   "series": "",
-  "hex": "#323132"
+  "hex": "#313131"
  },
  {
   "code": "71.062",
@@ -2175,8 +2165,7 @@
   "nombre": "Aluminio (Metaliz.)",
   "line": "Model Air",
   "series": "",
-  "hex": "#e0e0e5",
-  "degrade": true
+  "hex": "#acacb8"
  },
  {
   "code": "71.063",
@@ -2184,8 +2173,7 @@
   "nombre": "RLM01 Silber (Metal.)",
   "line": "Model Air",
   "series": "",
-  "hex": "#e1e0e6",
-  "degrade": true
+  "hex": "#adacbc"
  },
  {
   "code": "71.064",
@@ -2193,8 +2181,7 @@
   "nombre": "Cromo (Metalizado)",
   "line": "Model Air",
   "series": "",
-  "hex": "#e0dfe4",
-  "degrade": true
+  "hex": "#a8a8b4"
  },
  {
   "code": "71.065",
@@ -2202,8 +2189,7 @@
   "nombre": "Acero (Metalizado)",
   "line": "Model Air",
   "series": "",
-  "hex": "#e6e6ec",
-  "degrade": true
+  "hex": "#bbbaca"
  },
  {
   "code": "71.066",
@@ -2211,8 +2197,7 @@
   "nombre": "Oro (Metalizado)",
   "line": "Model Air",
   "series": "",
-  "hex": "#dacebe",
-  "degrade": true
+  "hex": "#a0855a"
  },
  {
   "code": "71.067",
@@ -2220,8 +2205,7 @@
   "nombre": "Latón (Metalizado)",
   "line": "Model Air",
   "series": "",
-  "hex": "#dcd3c1",
-  "degrade": true
+  "hex": "#9f8f5e"
  },
  {
   "code": "71.068",
@@ -2229,8 +2213,7 @@
   "nombre": "Cobre (Metalizado)",
   "line": "Model Air",
   "series": "",
-  "hex": "#d2bfb5",
-  "degrade": true
+  "hex": "#8e5d4e"
  },
  {
   "code": "71.069",
@@ -2238,8 +2221,7 @@
   "nombre": "Óxido (Metalizado)",
   "line": "Model Air",
   "series": "",
-  "hex": "#c9bab2",
-  "degrade": true
+  "hex": "#8c685c"
  },
  {
   "code": "71.070",
@@ -2247,8 +2229,7 @@
   "nombre": "Rojo Señal (Metaliz.)",
   "line": "Model Air",
   "series": "",
-  "hex": "#ecc5ca",
-  "degrade": true
+  "hex": "#cb5972"
  },
  {
   "code": "71.071",
@@ -2256,8 +2237,7 @@
   "nombre": "Azul Ártico (Metaliz.)",
   "line": "Model Air",
   "series": "",
-  "hex": "#aca8b1",
-  "degrade": true
+  "hex": "#3e3c51"
  },
  {
   "code": "71.072",
@@ -2265,8 +2245,7 @@
   "nombre": "Fusil (Metalizado)",
   "line": "Model Air",
   "series": "",
-  "hex": "#cecbcf",
-  "degrade": true
+  "hex": "#7d7d85"
  },
  {
   "code": "71.073",
@@ -2274,8 +2253,7 @@
   "nombre": "Negro (Metalizado)",
   "line": "Model Air",
   "series": "",
-  "hex": "#c3bec4",
-  "degrade": true
+  "hex": "#666270"
  },
  {
   "code": "71.074",
@@ -2283,7 +2261,7 @@
   "nombre": "Beige",
   "line": "Model Air",
   "series": "",
-  "hex": "#e6c580"
+  "hex": "#e1c184"
  },
  {
   "code": "71.075",
@@ -2291,7 +2269,7 @@
   "nombre": "RAL1001 Elfenbein",
   "line": "Model Air",
   "series": "",
-  "hex": "#c1ae89"
+  "hex": "#c1af89"
  },
  {
   "code": "71.076",
@@ -2299,7 +2277,7 @@
   "nombre": "Color Piel",
   "line": "Model Air",
   "series": "",
-  "hex": "#f9c391"
+  "hex": "#fbc392"
  },
  {
   "code": "71.077",
@@ -2307,7 +2285,7 @@
   "nombre": "Madera",
   "line": "Model Air",
   "series": "",
-  "hex": "#a9743b"
+  "hex": "#ab743c"
  },
  {
   "code": "71.078",
@@ -2315,7 +2293,7 @@
   "nombre": "RLM04 Gelb",
   "line": "Model Air",
   "series": "",
-  "hex": "#e89f22"
+  "hex": "#e9a020"
  },
  {
   "code": "71.079",
@@ -2323,7 +2301,7 @@
   "nombre": "Tierra",
   "line": "Model Air",
   "series": "",
-  "hex": "#a8816c"
+  "hex": "#a7816e"
  },
  {
   "code": "71.080",
@@ -2331,7 +2309,7 @@
   "nombre": "Óxido",
   "line": "Model Air",
   "series": "",
-  "hex": "#765750"
+  "hex": "#78574e"
  },
  {
   "code": "71.081",
@@ -2339,7 +2317,7 @@
   "nombre": "Ocre",
   "line": "Model Air",
   "series": "",
-  "hex": "#7a6a3c"
+  "hex": "#7b6a3c"
  },
  {
   "code": "71.082",
@@ -2347,7 +2325,7 @@
   "nombre": "Rojo Fluorescente",
   "line": "Model Air",
   "series": "",
-  "hex": "#ec604d"
+  "hex": "#ed604e"
  },
  {
   "code": "71.083",
@@ -2355,7 +2333,7 @@
   "nombre": "Naranja",
   "line": "Model Air",
   "series": "",
-  "hex": "#e4481f"
+  "hex": "#e64a21"
  },
  {
   "code": "71.084",
@@ -2363,7 +2341,7 @@
   "nombre": "Rojo Fuego",
   "line": "Model Air",
   "series": "",
-  "hex": "#873e31"
+  "hex": "#893d30"
  },
  {
   "code": "71.085",
@@ -2379,7 +2357,7 @@
   "nombre": "Rojo Claro",
   "line": "Model Air",
   "series": "",
-  "hex": "#e1431e"
+  "hex": "#e3431f"
  },
  {
   "code": "71.087",
@@ -2387,7 +2365,7 @@
   "nombre": "Azul Acero",
   "line": "Model Air",
   "series": "",
-  "hex": "#1c3f55"
+  "hex": "#285773"
  },
  {
   "code": "71.088",
@@ -2395,7 +2373,7 @@
   "nombre": "Azul Francés",
   "line": "Model Air",
   "series": "",
-  "hex": "#2a4570"
+  "hex": "#2f4e7d"
  },
  {
   "code": "71.089",
@@ -2403,7 +2381,7 @@
   "nombre": "Azul Mar Claro",
   "line": "Model Air",
   "series": "",
-  "hex": "#00a4d8"
+  "hex": "#00a5d9"
  },
  {
   "code": "71.090",
@@ -2411,7 +2389,7 @@
   "nombre": "Azul Oscuro",
   "line": "Model Air",
   "series": "",
-  "hex": "#273956"
+  "hex": "#3c415e"
  },
  {
   "code": "71.091",
@@ -2419,7 +2397,7 @@
   "nombre": "Azul Señal",
   "line": "Model Air",
   "series": "",
-  "hex": "#2a3340"
+  "hex": "#3b3841"
  },
  {
   "code": "71.092",
@@ -2427,7 +2405,7 @@
   "nombre": "Ral6003 Olivgrün",
   "line": "Model Air",
   "series": "",
-  "hex": "#535545"
+  "hex": "#535645"
  },
  {
   "code": "71.093",
@@ -2435,7 +2413,7 @@
   "nombre": "Verde OTAN",
   "line": "Model Air",
   "series": "",
-  "hex": "#555b50"
+  "hex": "#575a51"
  },
  {
   "code": "71.094",
@@ -2443,7 +2421,7 @@
   "nombre": "Verde Zinc",
   "line": "Model Air",
   "series": "",
-  "hex": "#58613c"
+  "hex": "#5a613f"
  },
  {
   "code": "71.095",
@@ -2451,7 +2429,7 @@
   "nombre": "Verde Pálido",
   "line": "Model Air",
   "series": "",
-  "hex": "#728354"
+  "hex": "#758560"
  },
  {
   "code": "71.096",
@@ -2459,7 +2437,7 @@
   "nombre": "Verde Oliva Grisáceo",
   "line": "Model Air",
   "series": "",
-  "hex": "#616758"
+  "hex": "#6e6761"
  },
  {
   "code": "71.097",
@@ -2467,7 +2445,7 @@
   "nombre": "Gris Medio USAF",
   "line": "Model Air",
   "series": "",
-  "hex": "#5c6067"
+  "hex": "#5e626e"
  },
  {
   "code": "71.101",
@@ -2483,7 +2461,7 @@
   "nombre": "Rojo",
   "line": "Model Air",
   "series": "",
-  "hex": "#b32c32"
+  "hex": "#b42d31"
  },
  {
   "code": "71.103",
@@ -2491,7 +2469,7 @@
   "nombre": "RLM84 Graublau",
   "line": "Model Air",
   "series": "",
-  "hex": "#a1a49a"
+  "hex": "#a1a49b"
  },
  {
   "code": "71.104",
@@ -2499,7 +2477,7 @@
   "nombre": "RLM62 Grün",
   "line": "Model Air",
   "series": "",
-  "hex": "#5d5f46"
+  "hex": "#5d604b"
  },
  {
   "code": "71.105",
@@ -2507,7 +2485,7 @@
   "nombre": "RLM26 Braun",
   "line": "Model Air",
   "series": "",
-  "hex": "#874237"
+  "hex": "#86433a"
  },
  {
   "code": "71.106",
@@ -2515,7 +2493,7 @@
   "nombre": "RLM05 Elfenbein",
   "line": "Model Air",
   "series": "",
-  "hex": "#c6b36b"
+  "hex": "#c5b26d"
  },
  {
   "code": "71.107",
@@ -2523,7 +2501,7 @@
   "nombre": "US Amarillo Interior",
   "line": "Model Air",
   "series": "",
-  "hex": "#cca553"
+  "hex": "#cba552"
  },
  {
   "code": "71.108",
@@ -2531,7 +2509,7 @@
   "nombre": "UK Azul Azure",
   "line": "Model Air",
   "series": "",
-  "hex": "#718caf"
+  "hex": "#728caf"
  },
  {
   "code": "71.109",
@@ -2539,7 +2517,7 @@
   "nombre": "M-485 Blue Gray",
   "line": "Model Air",
   "series": "",
-  "hex": "#546e77"
+  "hex": "#4c6675"
  },
  {
   "code": "71.110",
@@ -2547,7 +2525,7 @@
   "nombre": "Gris Oscuro",
   "line": "Model Air",
   "series": "",
-  "hex": "#565a5d"
+  "hex": "#585c67"
  },
  {
   "code": "71.111",
@@ -2555,7 +2533,7 @@
   "nombre": "USAF Azul Claro",
   "line": "Model Air",
   "series": "",
-  "hex": "#556978"
+  "hex": "#54697a"
  },
  {
   "code": "71.112",
@@ -2563,7 +2541,7 @@
   "nombre": "Arena",
   "line": "Model Air",
   "series": "",
-  "hex": "#9f867c"
+  "hex": "#9e887b"
  },
  {
   "code": "71.113",
@@ -2571,7 +2549,7 @@
   "nombre": "Azul IDF",
   "line": "Model Air",
   "series": "",
-  "hex": "#537588"
+  "hex": "#5a768e"
  },
  {
   "code": "71.114",
@@ -2579,7 +2557,7 @@
   "nombre": "Gris Medio",
   "line": "Model Air",
   "series": "",
-  "hex": "#6b7f83"
+  "hex": "#687e8c"
  },
  {
   "code": "71.115",
@@ -2587,7 +2565,7 @@
   "nombre": "RAL7016 Blaugrau",
   "line": "Model Air",
   "series": "",
-  "hex": "#484c53"
+  "hex": "#484d53"
  },
  {
   "code": "71.116",
@@ -2595,7 +2573,7 @@
   "nombre": "RAL7008 Graugrün",
   "line": "Model Air",
   "series": "",
-  "hex": "#7d6b4f"
+  "hex": "#7c6b51"
  },
  {
   "code": "71.117",
@@ -2603,7 +2581,7 @@
   "nombre": "RAL8020 Braun",
   "line": "Model Air",
   "series": "",
-  "hex": "#b0906f"
+  "hex": "#b29172"
  },
  {
   "code": "71.118",
@@ -2611,7 +2589,7 @@
   "nombre": "RAL7027 Grau",
   "line": "Model Air",
   "series": "",
-  "hex": "#88765a"
+  "hex": "#887d6b"
  },
  {
   "code": "71.119",
@@ -2619,7 +2597,7 @@
   "nombre": "RAL9002 Grauweiss",
   "line": "Model Air",
   "series": "",
-  "hex": "#d9d7cc"
+  "hex": "#d7d7cd"
  },
  {
   "code": "71.120",
@@ -2627,7 +2605,7 @@
   "nombre": "Gris Oscuro USAF",
   "line": "Model Air",
   "series": "",
-  "hex": "#8c979f"
+  "hex": "#8b97a3"
  },
  {
   "code": "71.121",
@@ -2635,7 +2613,7 @@
   "nombre": "Gris Gaviota USN",
   "line": "Model Air",
   "series": "",
-  "hex": "#a9aba5"
+  "hex": "#aaaca9"
  },
  {
   "code": "71.122",
@@ -2651,7 +2629,7 @@
   "nombre": "RLM42 Dunkelgrau",
   "line": "Model Air",
   "series": "",
-  "hex": "#555557"
+  "hex": "#565658"
  },
  {
   "code": "71.124",
@@ -2659,7 +2637,7 @@
   "nombre": "Verde USAF",
   "line": "Model Air",
   "series": "",
-  "hex": "#505c5c"
+  "hex": "#515b5a"
  },
  {
   "code": "71.125",
@@ -2667,7 +2645,7 @@
   "nombre": "Marrón USAF",
   "line": "Model Air",
   "series": "",
-  "hex": "#8c7260"
+  "hex": "#8d7460"
  },
  {
   "code": "71.126",
@@ -2675,7 +2653,7 @@
   "nombre": "Verde IDF/IAF",
   "line": "Model Air",
   "series": "",
-  "hex": "#788870"
+  "hex": "#79876e"
  },
  {
   "code": "71.128",
@@ -2683,7 +2661,7 @@
   "nombre": "Gris Violeta",
   "line": "Model Air",
   "series": "",
-  "hex": "#686561"
+  "hex": "#686868"
  },
  {
   "code": "71.129",
@@ -2691,7 +2669,7 @@
   "nombre": "Óxido Claro",
   "line": "Model Air",
   "series": "",
-  "hex": "#916045"
+  "hex": "#936045"
  },
  {
   "code": "71.130",
@@ -2699,7 +2677,7 @@
   "nombre": "Óxido Anaranjado",
   "line": "Model Air",
   "series": "",
-  "hex": "#c76632"
+  "hex": "#ca6632"
  },
  {
   "code": "71.131",
@@ -2707,7 +2685,7 @@
   "nombre": "Cemento",
   "line": "Model Air",
   "series": "",
-  "hex": "#797064"
+  "hex": "#796f63"
  },
  {
   "code": "71.132",
@@ -2715,7 +2693,7 @@
   "nombre": "Blanco Envejecido",
   "line": "Model Air",
   "series": "",
-  "hex": "#e4d3b2"
+  "hex": "#e3d3b2"
  },
  {
   "code": "71.133",
@@ -2723,7 +2701,7 @@
   "nombre": "Suciedad",
   "line": "Model Air",
   "series": "",
-  "hex": "#7b6342"
+  "hex": "#7b6341"
  },
  {
   "code": "71.134",
@@ -2731,7 +2709,7 @@
   "nombre": "IJA Verde Midouri",
   "line": "Model Air",
   "series": "",
-  "hex": "#424c3e"
+  "hex": "#424d3f"
  },
  {
   "code": "71.135",
@@ -2739,7 +2717,7 @@
   "nombre": "IJA Amarillo Cromado",
   "line": "Model Air",
   "series": "",
-  "hex": "#f4a700"
+  "hex": "#f4a701"
  },
  {
   "code": "71.136",
@@ -2747,7 +2725,7 @@
   "nombre": "IJA Marrón Tierra",
   "line": "Model Air",
   "series": "",
-  "hex": "#7b654f"
+  "hex": "#7b674f"
  },
  {
   "code": "71.137",
@@ -2755,7 +2733,7 @@
   "nombre": "US Verde Claro",
   "line": "Model Air",
   "series": "",
-  "hex": "#696643"
+  "hex": "#696741"
  },
  {
   "code": "71.138",
@@ -2763,7 +2741,7 @@
   "nombre": "US Arena",
   "line": "Model Air",
   "series": "",
-  "hex": "#96866a"
+  "hex": "#978770"
  },
  {
   "code": "71.139",
@@ -2771,7 +2749,7 @@
   "nombre": "US Marrón Verdoso",
   "line": "Model Air",
   "series": "",
-  "hex": "#6d5c44"
+  "hex": "#6c5c43"
  },
  {
   "code": "71.140",
@@ -2779,7 +2757,7 @@
   "nombre": "US Arena Desierto",
   "line": "Model Air",
   "series": "",
-  "hex": "#a98e7c"
+  "hex": "#a88c7e"
  },
  {
   "code": "71.141",
@@ -2787,7 +2765,7 @@
   "nombre": "IDF Gris Arena 73",
   "line": "Model Air",
   "series": "",
-  "hex": "#ab9f87"
+  "hex": "#aca088"
  },
  {
   "code": "71.142",
@@ -2795,7 +2773,7 @@
   "nombre": "IDF Gris Sinai 82",
   "line": "Model Air",
   "series": "",
-  "hex": "#7b7467"
+  "hex": "#7b746e"
  },
  {
   "code": "71.143",
@@ -2803,7 +2781,7 @@
   "nombre": "UK Piedra Clara",
   "line": "Model Air",
   "series": "",
-  "hex": "#b39b6a"
+  "hex": "#b4996c"
  },
  {
   "code": "71.244",
@@ -2811,7 +2789,7 @@
   "nombre": "Sandbeige",
   "line": "Model Air",
   "series": "",
-  "hex": "#b79f7e"
+  "hex": "#b6a58b"
  },
  {
   "code": "71.245",
@@ -2819,7 +2797,7 @@
   "nombre": "Lehmbeige",
   "line": "Model Air",
   "series": "",
-  "hex": "#988865"
+  "hex": "#99886a"
  },
  {
   "code": "71.246",
@@ -2827,7 +2805,7 @@
   "nombre": "Sandbraun",
   "line": "Model Air",
   "series": "",
-  "hex": "#98866a"
+  "hex": "#978674"
  },
  {
   "code": "71.247",
@@ -2835,7 +2813,7 @@
   "nombre": "Helloliv",
   "line": "Model Air",
   "series": "",
-  "hex": "#69624a"
+  "hex": "#6a6150"
  },
  {
   "code": "71.248",
@@ -2843,7 +2821,7 @@
   "nombre": "Gris Marrón",
   "line": "Model Air",
   "series": "",
-  "hex": "#676259"
+  "hex": "#676161"
  },
  {
   "code": "71.249",
@@ -2851,7 +2829,7 @@
   "nombre": "Lederbraun",
   "line": "Model Air",
   "series": "",
-  "hex": "#5f4f47"
+  "hex": "#614e47"
  },
  {
   "code": "71.250",
@@ -2859,7 +2837,7 @@
   "nombre": "Bronzegrün",
   "line": "Model Air",
   "series": "",
-  "hex": "#57584c"
+  "hex": "#57594e"
  },
  {
   "code": "71.251",
@@ -2867,7 +2845,7 @@
   "nombre": "Teerschwarz",
   "line": "Model Air",
   "series": "",
-  "hex": "#333233"
+  "hex": "#3b3b3d"
  },
  {
   "code": "71.255",
@@ -2875,7 +2853,7 @@
   "nombre": "RLM65 Hellblau",
   "line": "Model Air",
   "series": "",
-  "hex": "#8a9f9b"
+  "hex": "#899ca2"
  },
  {
   "code": "71.256",
@@ -2883,7 +2861,7 @@
   "nombre": "RLM73 Grün",
   "line": "Model Air",
   "series": "",
-  "hex": "#474e48"
+  "hex": "#47504f"
  },
  {
   "code": "71.257",
@@ -2891,7 +2869,7 @@
   "nombre": "RLM76 Lichtblau",
   "line": "Model Air",
   "series": "",
-  "hex": "#98aaa7"
+  "hex": "#96aba6"
  },
  {
   "code": "71.258",
@@ -2899,7 +2877,7 @@
   "nombre": "RLM74 Graugrün",
   "line": "Model Air",
   "series": "",
-  "hex": "#545651"
+  "hex": "#565759"
  },
  {
   "code": "71.259",
@@ -2915,7 +2893,7 @@
   "nombre": "RLM63 Hellgrau",
   "line": "Model Air",
   "series": "",
-  "hex": "#6d7064"
+  "hex": "#6e7166"
  },
  {
   "code": "71.263",
@@ -2923,7 +2901,7 @@
   "nombre": "RLM72 Grün",
   "line": "Model Air",
   "series": "",
-  "hex": "#474741"
+  "hex": "#4c4c4c"
  },
  {
   "code": "71.264",
@@ -2931,7 +2909,7 @@
   "nombre": "RLM81 Braunviolett",
   "line": "Model Air",
   "series": "",
-  "hex": "#675d4c"
+  "hex": "#665d4c"
  },
  {
   "code": "71.265",
@@ -2939,7 +2917,7 @@
   "nombre": "RLM80 Olivgrün",
   "line": "Model Air",
   "series": "",
-  "hex": "#4b5041"
+  "hex": "#47504f"
  },
  {
   "code": "71.266",
@@ -2947,7 +2925,7 @@
   "nombre": "RLM24 Dunkelblau",
   "line": "Model Air",
   "series": "",
-  "hex": "#374962"
+  "hex": "#384965"
  },
  {
   "code": "71.267",
@@ -2955,7 +2933,7 @@
   "nombre": "RLM25 Hellgrün",
   "line": "Model Air",
   "series": "",
-  "hex": "#4a796d"
+  "hex": "#4a7a6c"
  },
  {
   "code": "71.268",
@@ -2963,7 +2941,7 @@
   "nombre": "RAL6006 Feldgrau",
   "line": "Model Air",
   "series": "",
-  "hex": "#494b44"
+  "hex": "#4a4b45"
  },
  {
   "code": "71.269",
@@ -2979,7 +2957,7 @@
   "nombre": "RAL9001 Weiss",
   "line": "Model Air",
   "series": "",
-  "hex": "#e6d9be"
+  "hex": "#e8d8be"
  },
  {
   "code": "71.271",
@@ -2987,7 +2965,7 @@
   "nombre": "RAL8012 Rotbraun",
   "line": "Model Air",
   "series": "",
-  "hex": "#684339"
+  "hex": "#68433a"
  },
  {
   "code": "71.272",
@@ -2995,7 +2973,7 @@
   "nombre": "RAL8000 Gelbbraun",
   "line": "Model Air",
   "series": "",
-  "hex": "#856f4c"
+  "hex": "#866f4d"
  },
  {
   "code": "71.273",
@@ -3003,7 +2981,7 @@
   "nombre": "Gris Oceano",
   "line": "Model Air",
   "series": "",
-  "hex": "#6d7682"
+  "hex": "#6e7683"
  },
  {
   "code": "71.274",
@@ -3011,7 +2989,7 @@
   "nombre": "Gris Aggressor",
   "line": "Model Air",
   "series": "",
-  "hex": "#7c7d82"
+  "hex": "#7d7e83"
  },
  {
   "code": "71.275",
@@ -3019,7 +2997,7 @@
   "nombre": "USAF Gris Medio",
   "line": "Model Air",
   "series": "",
-  "hex": "#83848b"
+  "hex": "#83838b"
  },
  {
   "code": "71.276",
@@ -3027,7 +3005,7 @@
   "nombre": "Gris Claro",
   "line": "Model Air",
   "series": "",
-  "hex": "#c2c5c0"
+  "hex": "#c3c5c4"
  },
  {
   "code": "71.277",
@@ -3035,7 +3013,7 @@
   "nombre": "Gris Gaviota Oscuro",
   "line": "Model Air",
   "series": "",
-  "hex": "#828383"
+  "hex": "#83838b"
  },
  {
   "code": "71.278",
@@ -3043,7 +3021,7 @@
   "nombre": "RLM79 Sandgelb",
   "line": "Model Air",
   "series": "",
-  "hex": "#967651"
+  "hex": "#967552"
  },
  {
   "code": "71.279",
@@ -3051,7 +3029,7 @@
   "nombre": "Blanco Insignia",
   "line": "Model Air",
   "series": "",
-  "hex": "#e2e3d5"
+  "hex": "#e2e4d9"
  },
  {
   "code": "71.280",
@@ -3059,7 +3037,7 @@
   "nombre": "Gris Camuﬂ aje",
   "line": "Model Air",
   "series": "",
-  "hex": "#6c6d6b"
+  "hex": "#6c6d6f"
  },
  {
   "code": "71.281",
@@ -3067,7 +3045,7 @@
   "nombre": "3B Verde Ruso",
   "line": "Model Air",
   "series": "",
-  "hex": "#484845"
+  "hex": "#4c4c4a"
  },
  {
   "code": "71.282",
@@ -3075,7 +3053,7 @@
   "nombre": "6K Marrón Ruso",
   "line": "Model Air",
   "series": "",
-  "hex": "#4d4541"
+  "hex": "#524c4e"
  },
  {
   "code": "71.283",
@@ -3083,7 +3061,7 @@
   "nombre": "7K Tierra Rusa",
   "line": "Model Air",
   "series": "",
-  "hex": "#7c725c"
+  "hex": "#7c715d"
  },
  {
   "code": "71.284",
@@ -3091,7 +3069,7 @@
   "nombre": "UK Marrón Claro",
   "line": "Model Air",
   "series": "",
-  "hex": "#857f70"
+  "hex": "#898471"
  },
  {
   "code": "71.285",
@@ -3099,7 +3077,7 @@
   "nombre": "IJA Verde Oscuro",
   "line": "Model Air",
   "series": "",
-  "hex": "#575545"
+  "hex": "#555646"
  },
  {
   "code": "71.286",
@@ -3107,7 +3085,7 @@
   "nombre": "IJA Verde Oliva",
   "line": "Model Air",
   "series": "",
-  "hex": "#514a30"
+  "hex": "#594f43"
  },
  {
   "code": "71.287",
@@ -3115,7 +3093,7 @@
   "nombre": "IJA Marrón Caqui",
   "line": "Model Air",
   "series": "",
-  "hex": "#6d5c44"
+  "hex": "#6c5c43"
  },
  {
   "code": "71.288",
@@ -3123,7 +3101,7 @@
   "nombre": "UK BSC 64 Piedra Portl.",
   "line": "Model Air",
   "series": "",
-  "hex": "#ccbd94"
+  "hex": "#cbbe94"
  },
  {
   "code": "71.289",
@@ -3131,7 +3109,7 @@
   "nombre": "US Verde Oscuro",
   "line": "Model Air",
   "series": "",
-  "hex": "#595a48"
+  "hex": "#595b46"
  },
  {
   "code": "71.290",
@@ -3139,7 +3117,7 @@
   "nombre": "US Tierra Marrón",
   "line": "Model Air",
   "series": "",
-  "hex": "#60544a"
+  "hex": "#685b52"
  },
  {
   "code": "71.291",
@@ -3147,7 +3125,7 @@
   "nombre": "US Tierra Amarilla",
   "line": "Model Air",
   "series": "",
-  "hex": "#b98e5f"
+  "hex": "#b88e5c"
  },
  {
   "code": "71.292",
@@ -3155,7 +3133,7 @@
   "nombre": "US Marrón Barro",
   "line": "Model Air",
   "series": "",
-  "hex": "#53554c"
+  "hex": "#5a5957"
  },
  {
   "code": "71.293",
@@ -3163,7 +3141,7 @@
   "nombre": "US Tierra Roja",
   "line": "Model Air",
   "series": "",
-  "hex": "#7d6150"
+  "hex": "#7c6052"
  },
  {
   "code": "71.294",
@@ -3171,7 +3149,7 @@
   "nombre": "US Verde Bosque",
   "line": "Model Air",
   "series": "",
-  "hex": "#555548"
+  "hex": "#58584e"
  },
  {
   "code": "71.295",
@@ -3179,7 +3157,7 @@
   "nombre": "USN Azul Marino",
   "line": "Model Air",
   "series": "",
-  "hex": "#44474d"
+  "hex": "#484850"
  },
  {
   "code": "71.296",
@@ -3187,7 +3165,7 @@
   "nombre": "Curtiss Grey",
   "line": "Model Air",
   "series": "",
-  "hex": "#bdbbad"
+  "hex": "#bcbcb2"
  },
  {
   "code": "71.297",
@@ -3195,7 +3173,7 @@
   "nombre": "JGSD Marrón 3606",
   "line": "Model Air",
   "series": "",
-  "hex": "#6b6158"
+  "hex": "#726761"
  },
  {
   "code": "71.298",
@@ -3203,7 +3181,7 @@
   "nombre": "M495 Gris Claro",
   "line": "Model Air",
   "series": "",
-  "hex": "#9d9988"
+  "hex": "#9a9b8d"
  },
  {
   "code": "71.299",
@@ -3211,7 +3189,7 @@
   "nombre": "Azul Intermedio",
   "line": "Model Air",
   "series": "",
-  "hex": "#5d6a76"
+  "hex": "#647182"
  },
  {
   "code": "71.300",
@@ -3219,7 +3197,7 @@
   "nombre": "Azul Mar Brillante",
   "line": "Model Air",
   "series": "",
-  "hex": "#272d35"
+  "hex": "#262d37"
  },
  {
   "code": "71.301",
@@ -3227,7 +3205,7 @@
   "nombre": "AMT-4 Camuf. Verde",
   "line": "Model Air",
   "series": "",
-  "hex": "#675f41"
+  "hex": "#665f42"
  },
  {
   "code": "71.302",
@@ -3243,7 +3221,7 @@
   "nombre": "A-24M Verde Camuﬂ aje",
   "line": "Model Air",
   "series": "",
-  "hex": "#595a48"
+  "hex": "#595b46"
  },
  {
   "code": "71.304",
@@ -3251,7 +3229,7 @@
   "nombre": "AMT-11 Azul Grisáceo",
   "line": "Model Air",
   "series": "",
-  "hex": "#5c6067"
+  "hex": "#5e626e"
  },
  {
   "code": "71.305",
@@ -3267,7 +3245,7 @@
   "nombre": "Azul Cielo",
   "line": "Model Air",
   "series": "",
-  "hex": "#cbd9db"
+  "hex": "#c2d5db"
  },
  {
   "code": "71.307",
@@ -3275,7 +3253,7 @@
   "nombre": "BS Gris Mar Medio",
   "line": "Model Air",
   "series": "",
-  "hex": "#838b8c"
+  "hex": "#818a93"
  },
  {
   "code": "71.308",
@@ -3283,7 +3261,7 @@
   "nombre": "AMT-12 Gris Oscuro",
   "line": "Model Air",
   "series": "",
-  "hex": "#474950"
+  "hex": "#484850"
  },
  {
   "code": "71.309",
@@ -3291,7 +3269,7 @@
   "nombre": "Gris Pizarra Oscuro",
   "line": "Model Air",
   "series": "",
-  "hex": "#575643"
+  "hex": "#616157"
  },
  {
   "code": "71.310",
@@ -3299,7 +3277,7 @@
   "nombre": "IJN Verde Osc. Intenso",
   "line": "Model Air",
   "series": "",
-  "hex": "#384f4e"
+  "hex": "#3b5353"
  },
  {
   "code": "71.311",
@@ -3307,7 +3285,7 @@
   "nombre": "IJN Gris Ceniza",
   "line": "Model Air",
   "series": "",
-  "hex": "#8a826e"
+  "hex": "#8b8370"
  },
  {
   "code": "71.312",
@@ -3315,7 +3293,7 @@
   "nombre": "IJN Gris Medio",
   "line": "Model Air",
   "series": "",
-  "hex": "#9c998d"
+  "hex": "#9c9a8d"
  },
  {
   "code": "71.313",
@@ -3323,7 +3301,7 @@
   "nombre": "Azul Mediterraneo Osc.",
   "line": "Model Air",
   "series": "",
-  "hex": "#29384f"
+  "hex": "#2a3553"
  },
  {
   "code": "71.314",
@@ -3331,7 +3309,7 @@
   "nombre": "Gris Hidroavión",
   "line": "Model Air",
   "series": "",
-  "hex": "#585857"
+  "hex": "#58585a"
  },
  {
   "code": "71.315",
@@ -3339,7 +3317,7 @@
   "nombre": "Negro Caucho",
   "line": "Model Air",
   "series": "",
-  "hex": "#464845"
+  "hex": "#525355"
  },
  {
   "code": "71.316",
@@ -3347,7 +3325,7 @@
   "nombre": "N. 41 Verde Oliva Osc.",
   "line": "Model Air",
   "series": "",
-  "hex": "#514a30"
+  "hex": "#594f43"
  },
  {
   "code": "71.317",
@@ -3355,7 +3333,7 @@
   "nombre": "AII SV. Gol Azul Claro",
   "line": "Model Air",
   "series": "",
-  "hex": "#7ac6da"
+  "hex": "#7ac7db"
  },
  {
   "code": "71.318",
@@ -3363,7 +3341,7 @@
   "nombre": "AMT-7 Azul Grisáceo",
   "line": "Model Air",
   "series": "",
-  "hex": "#628b9c"
+  "hex": "#618ba3"
  },
  {
   "code": "71.319",
@@ -3371,7 +3349,7 @@
   "nombre": "A-28M Azul Grisáceo",
   "line": "Model Air",
   "series": "",
-  "hex": "#70a098"
+  "hex": "#72a09d"
  },
  {
   "code": "71.320",
@@ -3379,7 +3357,7 @@
   "nombre": "AMT-1 Marrón Gr. Claro",
   "line": "Model Air",
   "series": "",
-  "hex": "#958b7e"
+  "hex": "#958a84"
  },
  {
   "code": "71.321",
@@ -3387,7 +3365,7 @@
   "nombre": "Sky Green",
   "line": "Model Air",
   "series": "",
-  "hex": "#a5ab96"
+  "hex": "#a6ab95"
  },
  {
   "code": "71.322",
@@ -3395,7 +3373,7 @@
   "nombre": "IJN Verde Negro",
   "line": "Model Air",
   "series": "",
-  "hex": "#424c3e"
+  "hex": "#424d3f"
  },
  {
   "code": "71.323",
@@ -3403,7 +3381,7 @@
   "nombre": "BS Tierra Oscura",
   "line": "Model Air",
   "series": "",
-  "hex": "#705d43"
+  "hex": "#715d44"
  },
  {
   "code": "71.324",
@@ -3411,7 +3389,7 @@
   "nombre": "BS Verde Oscuro",
   "line": "Model Air",
   "series": "",
-  "hex": "#484735"
+  "hex": "#464833"
  },
  {
   "code": "71.325",
@@ -3419,7 +3397,7 @@
   "nombre": "IJN Verde Negro Osc.",
   "line": "Model Air",
   "series": "",
-  "hex": "#474844"
+  "hex": "#474745"
  },
  {
   "code": "71.326",
@@ -3427,7 +3405,7 @@
   "nombre": "IJA Gris Verdoso",
   "line": "Model Air",
   "series": "",
-  "hex": "#bcb49c"
+  "hex": "#bbb39e"
  },
  {
   "code": "71.327",
@@ -3435,7 +3413,7 @@
   "nombre": "Arena IAF",
   "line": "Model Air",
   "series": "",
-  "hex": "#bcad97"
+  "hex": "#c4b29c"
  },
  {
   "code": "71.328",
@@ -3443,7 +3421,7 @@
   "nombre": "Azul Claro",
   "line": "Model Air",
   "series": "",
-  "hex": "#c4cbbe"
+  "hex": "#c6c9be"
  },
  {
   "code": "71.329",
@@ -3451,7 +3429,7 @@
   "nombre": "Verde",
   "line": "Model Air",
   "series": "",
-  "hex": "#656c62"
+  "hex": "#656d62"
  },
  {
   "code": "71.330",
@@ -3459,7 +3437,7 @@
   "nombre": "Verde Caqui N. 3",
   "line": "Model Air",
   "series": "",
-  "hex": "#594e43"
+  "hex": "#594c43"
  },
  {
   "code": "71.331",
@@ -3467,7 +3445,7 @@
   "nombre": "Verde Interior Cabina",
   "line": "Model Air",
   "series": "",
-  "hex": "#449886"
+  "hex": "#47897f"
  },
  {
   "code": "71.332",
@@ -3475,7 +3453,7 @@
   "nombre": "Azul Desgastado",
   "line": "Model Air",
   "series": "",
-  "hex": "#89b0c5"
+  "hex": "#c1d5d4"
  },
  {
   "code": "71.333",
@@ -3483,7 +3461,7 @@
   "nombre": "Azul AF Ruso",
   "line": "Model Air",
   "series": "",
-  "hex": "#008fb9"
+  "hex": "#0091ba"
  },
  {
   "code": "71.334",
@@ -3491,7 +3469,7 @@
   "nombre": "Azul Claro Flanker",
   "line": "Model Air",
   "series": "",
-  "hex": "#b1c9c3"
+  "hex": "#b0c5ca"
  },
  {
   "code": "71.335",
@@ -3499,7 +3477,7 @@
   "nombre": "Gris Claro Flanker",
   "line": "Model Air",
   "series": "",
-  "hex": "#9ba6a1"
+  "hex": "#99a7a8"
  },
  {
   "code": "71.336",
@@ -3507,7 +3485,7 @@
   "nombre": "A-14 Gris Acero",
   "line": "Model Air",
   "series": "",
-  "hex": "#69706f"
+  "hex": "#6a7473"
  },
  {
   "code": "71.337",
@@ -3523,7 +3501,7 @@
   "nombre": "Gris Azul AF Ruso",
   "line": "Model Air",
   "series": "",
-  "hex": "#a0acaa"
+  "hex": "#9fadae"
  },
  {
   "code": "71.339",
@@ -3531,7 +3509,7 @@
   "nombre": "Gris N.3 AF Ruso",
   "line": "Model Air",
   "series": "",
-  "hex": "#888e8d"
+  "hex": "#898e92"
  },
  {
   "code": "71.340",
@@ -3539,7 +3517,7 @@
   "nombre": "Gris Verdoso",
   "line": "Model Air",
   "series": "",
-  "hex": "#797e78"
+  "hex": "#7b817d"
  },
  {
   "code": "71.341",
@@ -3547,7 +3525,7 @@
   "nombre": "Verde Grisáceo",
   "line": "Model Air",
   "series": "",
-  "hex": "#5b6558"
+  "hex": "#5b6658"
  },
  {
   "code": "71.342",
@@ -3555,7 +3533,7 @@
   "nombre": "Azul Claro AF Ruso",
   "line": "Model Air",
   "series": "",
-  "hex": "#a9c9c4"
+  "hex": "#aac8ca"
  },
  {
   "code": "71.343",
@@ -3563,7 +3541,7 @@
   "nombre": "Gris N.7 AF Ruso",
   "line": "Model Air",
   "series": "",
-  "hex": "#6f98af"
+  "hex": "#729bb7"
  },
  {
   "code": "71.344",
@@ -3571,7 +3549,7 @@
   "nombre": "Gris AF Ruso",
   "line": "Model Air",
   "series": "",
-  "hex": "#b4ced5"
+  "hex": "#b2ccd9"
  },
  {
   "code": "71.345",
@@ -3579,7 +3557,7 @@
   "nombre": "Gris N.8 AF Ruso",
   "line": "Model Air",
   "series": "",
-  "hex": "#a0b4c2"
+  "hex": "#a1b4c2"
  },
  {
   "code": "71.346",
@@ -3587,7 +3565,7 @@
   "nombre": "Gris N.4 AF Ruso",
   "line": "Model Air",
   "series": "",
-  "hex": "#aca894"
+  "hex": "#a8a99b"
  },
  {
   "code": "71.347",
@@ -3595,7 +3573,7 @@
   "nombre": "Verde Oscuro AF Ruso",
   "line": "Model Air",
   "series": "",
-  "hex": "#4e4939"
+  "hex": "#4c4936"
  },
  {
   "code": "71.348",
@@ -3603,7 +3581,7 @@
   "nombre": "USAF Marrón Arena",
   "line": "Model Air",
   "series": "",
-  "hex": "#c1976b"
+  "hex": "#be986b"
  },
  {
   "code": "72.001",
@@ -3619,7 +3597,7 @@
   "nombre": "Blanco Sucio",
   "line": "Game Color",
   "series": "",
-  "hex": "#ffefb8"
+  "hex": "#fff0b9"
  },
  {
   "code": "72.098",
@@ -3635,7 +3613,7 @@
   "nombre": "Blanco Hueso",
   "line": "Game Color",
   "series": "",
-  "hex": "#b49b6d"
+  "hex": "#d4c9a9"
  },
  {
   "code": "72.003",
@@ -3643,7 +3621,7 @@
   "nombre": "Carne Pálida",
   "line": "Game Color",
   "series": "",
-  "hex": "#ce9a7a"
+  "hex": "#cf9a7b"
  },
  {
   "code": "72.100",
@@ -3651,7 +3629,7 @@
   "nombre": "Carne Rosa",
   "line": "Game Color",
   "series": "",
-  "hex": "#e17262"
+  "hex": "#e27362"
  },
  {
   "code": "72.107",
@@ -3659,7 +3637,7 @@
   "nombre": "Piel de Atenea",
   "line": "Game Color",
   "series": "",
-  "hex": "#b46354"
+  "hex": "#b26354"
  },
  {
   "code": "72.108",
@@ -3667,7 +3645,7 @@
   "nombre": "Piel de Súcubo",
   "line": "Game Color",
   "series": "",
-  "hex": "#73423b"
+  "hex": "#72413c"
  },
  {
   "code": "72.099",
@@ -3675,7 +3653,7 @@
   "nombre": "Piel",
   "line": "Game Color",
   "series": "",
-  "hex": "#e4ac84"
+  "hex": "#f6b281"
  },
  {
   "code": "72.004",
@@ -3683,7 +3661,7 @@
   "nombre": "Piel de Elfos",
   "line": "Game Color",
   "series": "",
-  "hex": "#c47e52"
+  "hex": "#c57e52"
  },
  {
   "code": "72.071",
@@ -3691,7 +3669,7 @@
   "nombre": "Piel de Bárbaro",
   "line": "Game Color",
   "series": "",
-  "hex": "#785a3f"
+  "hex": "#785a3e"
  },
  {
   "code": "72.109",
@@ -3699,7 +3677,7 @@
   "nombre": "Amarillo Tóxico",
   "line": "Game Color",
   "series": "",
-  "hex": "#e2c33a"
+  "hex": "#e3c33a"
  },
  {
   "code": "72.005",
@@ -3707,7 +3685,7 @@
   "nombre": "Amarillo Lunar",
   "line": "Game Color",
   "series": "",
-  "hex": "#efb800"
+  "hex": "#eeb800"
  },
  {
   "code": "72.006",
@@ -3715,7 +3693,7 @@
   "nombre": "Amarillo Soleado",
   "line": "Game Color",
   "series": "",
-  "hex": "#f49405"
+  "hex": "#f49304"
  },
  {
   "code": "72.007",
@@ -3723,7 +3701,7 @@
   "nombre": "Amarillo Dorado",
   "line": "Game Color",
   "series": "",
-  "hex": "#e77712"
+  "hex": "#e77713"
  },
  {
   "code": "72.038",
@@ -3747,7 +3725,7 @@
   "nombre": "Naranja Fuego",
   "line": "Game Color",
   "series": "",
-  "hex": "#e9531d"
+  "hex": "#e9531e"
  },
  {
   "code": "72.009",
@@ -3755,7 +3733,7 @@
   "nombre": "Naranja Tostado",
   "line": "Game Color",
   "series": "",
-  "hex": "#d8311d"
+  "hex": "#d8311e"
  },
  {
   "code": "72.106",
@@ -3763,7 +3741,7 @@
   "nombre": "Sangre Escarlata",
   "line": "Game Color",
   "series": "",
-  "hex": "#ac1f1d"
+  "hex": "#ad1f1d"
  },
  {
   "code": "72.010",
@@ -3771,7 +3749,7 @@
   "nombre": "Rojo Sanguina",
   "line": "Game Color",
   "series": "",
-  "hex": "#d41d1b"
+  "hex": "#aa1f18"
  },
  {
   "code": "72.012",
@@ -3779,7 +3757,7 @@
   "nombre": "Rojo Escarlata",
   "line": "Game Color",
   "series": "",
-  "hex": "#581a22"
+  "hex": "#571a22"
  },
  {
   "code": "72.011",
@@ -3787,7 +3765,7 @@
   "nombre": "Rojo Visceral",
   "line": "Game Color",
   "series": "",
-  "hex": "#611715"
+  "hex": "#611716"
  },
  {
   "code": "72.111",
@@ -3795,7 +3773,7 @@
   "nombre": "Rojo Nocturno",
   "line": "Game Color",
   "series": "",
-  "hex": "#551d22"
+  "hex": "#39191a"
  },
  {
   "code": "72.112",
@@ -3803,7 +3781,7 @@
   "nombre": "Rojo Maligno",
   "line": "Game Color",
   "series": "",
-  "hex": "#451f25"
+  "hex": "#341a23"
  },
  {
   "code": "72.013",
@@ -3819,7 +3797,7 @@
   "nombre": "Púrpura",
   "line": "Game Color",
   "series": "",
-  "hex": "#7e223e"
+  "hex": "#7f223d"
  },
  {
   "code": "72.113",
@@ -3827,7 +3805,7 @@
   "nombre": "Magenta Profundo",
   "line": "Game Color",
   "series": "",
-  "hex": "#4a1b2f"
+  "hex": "#4b1c30"
  },
  {
   "code": "72.114",
@@ -3835,7 +3813,7 @@
   "nombre": "Púrpura Lujurioso",
   "line": "Game Color",
   "series": "",
-  "hex": "#7d6092"
+  "hex": "#7e6092"
  },
  {
   "code": "72.076",
@@ -3843,7 +3821,7 @@
   "nombre": "Púrpura Alienígena",
   "line": "Game Color",
   "series": "",
-  "hex": "#53417c"
+  "hex": "#54407d"
  },
  {
   "code": "72.015",
@@ -3851,7 +3829,7 @@
   "nombre": "Púrpura Hechicero",
   "line": "Game Color",
   "series": "",
-  "hex": "#351939"
+  "hex": "#341938"
  },
  {
   "code": "72.016",
@@ -3859,7 +3837,7 @@
   "nombre": "Púrpura Real",
   "line": "Game Color",
   "series": "",
-  "hex": "#251930"
+  "hex": "#25192f"
  },
  {
   "code": "72.116",
@@ -3867,7 +3845,7 @@
   "nombre": "Púrpura Medianoche",
   "line": "Game Color",
   "series": "",
-  "hex": "#251531"
+  "hex": "#251530"
  },
  {
   "code": "72.117",
@@ -3875,7 +3853,7 @@
   "nombre": "Azul Élfi co",
   "line": "Game Color",
   "series": "",
-  "hex": "#3d5474"
+  "hex": "#3c5574"
  },
  {
   "code": "72.022",
@@ -3883,7 +3861,7 @@
   "nombre": "Azul Ultramar",
   "line": "Game Color",
   "series": "",
-  "hex": "#1b224b"
+  "hex": "#1b224c"
  },
  {
   "code": "72.019",
@@ -3891,7 +3869,7 @@
   "nombre": "Azul Negro",
   "line": "Game Color",
   "series": "",
-  "hex": "#0f0f1c"
+  "hex": "#0f0f1b"
  },
  {
   "code": "72.118",
@@ -3915,7 +3893,7 @@
   "nombre": "Azul Mágico",
   "line": "Game Color",
   "series": "",
-  "hex": "#133d7d"
+  "hex": "#143d7d"
  },
  {
   "code": "72.020",
@@ -3923,7 +3901,7 @@
   "nombre": "Azul Imperial",
   "line": "Game Color",
   "series": "",
-  "hex": "#132032"
+  "hex": "#132033"
  },
  {
   "code": "72.096",
@@ -3931,7 +3909,7 @@
   "nombre": "Verdín",
   "line": "Game Color",
   "series": "",
-  "hex": "#86c7aa"
+  "hex": "#86c7a9"
  },
  {
   "code": "72.119",
@@ -3939,7 +3917,7 @@
   "nombre": "Aguamarina",
   "line": "Game Color",
   "series": "",
-  "hex": "#007c74"
+  "hex": "#007473"
  },
  {
   "code": "72.024",
@@ -3955,7 +3933,7 @@
   "nombre": "Turquesa Abisal",
   "line": "Game Color",
   "series": "",
-  "hex": "#132332"
+  "hex": "#132533"
  },
  {
   "code": "72.121",
@@ -3971,7 +3949,7 @@
   "nombre": "Verde Malicioso",
   "line": "Game Color",
   "series": "",
-  "hex": "#156d53"
+  "hex": "#156d54"
  },
  {
   "code": "72.026",
@@ -3987,7 +3965,7 @@
   "nombre": "Verde Casposo",
   "line": "Game Color",
   "series": "",
-  "hex": "#003426"
+  "hex": "#003427"
  },
  {
   "code": "72.122",
@@ -4003,7 +3981,7 @@
   "nombre": "Verde Escorpena",
   "line": "Game Color",
   "series": "",
-  "hex": "#427a33"
+  "hex": "#417a33"
  },
  {
   "code": "72.030",
@@ -4011,7 +3989,7 @@
   "nombre": "Verde Goblin",
   "line": "Game Color",
   "series": "",
-  "hex": "#43502a"
+  "hex": "#44502a"
  },
  {
   "code": "72.029",
@@ -4019,7 +3997,7 @@
   "nombre": "Verde Asqueroso",
   "line": "Game Color",
   "series": "",
-  "hex": "#3b5b33"
+  "hex": "#3b5b32"
  },
  {
   "code": "72.123",
@@ -4027,7 +4005,7 @@
   "nombre": "Verde Angelical",
   "line": "Game Color",
   "series": "",
-  "hex": "#233822"
+  "hex": "#253822"
  },
  {
   "code": "72.028",
@@ -4051,7 +4029,7 @@
   "nombre": "Verde Camuﬂ aje",
   "line": "Game Color",
   "series": "",
-  "hex": "#6e6128"
+  "hex": "#6d6127"
  },
  {
   "code": "72.145",
@@ -4059,7 +4037,7 @@
   "nombre": "Gris Sucio",
   "line": "Game Color",
   "series": "",
-  "hex": "#493d20"
+  "hex": "#493e20"
  },
  {
   "code": "72.067",
@@ -4067,7 +4045,7 @@
   "nombre": "Verde Caimán",
   "line": "Game Color",
   "series": "",
-  "hex": "#41391a"
+  "hex": "#42391a"
  },
  {
   "code": "72.061",
@@ -4091,7 +4069,7 @@
   "nombre": "Tierra",
   "line": "Game Color",
   "series": "",
-  "hex": "#563d25"
+  "hex": "#563e26"
  },
  {
   "code": "72.036",
@@ -4099,7 +4077,7 @@
   "nombre": "Marrón Bronceado",
   "line": "Game Color",
   "series": "",
-  "hex": "#985b1b"
+  "hex": "#985b1c"
  },
  {
   "code": "72.039",
@@ -4115,7 +4093,7 @@
   "nombre": "Marrón Cuero",
   "line": "Game Color",
   "series": "",
-  "hex": "#4f3413"
+  "hex": "#4e3413"
  },
  {
   "code": "72.043",
@@ -4123,7 +4101,7 @@
   "nombre": "Marrón Bichos",
   "line": "Game Color",
   "series": "",
-  "hex": "#55381d"
+  "hex": "#55371b"
  },
  {
   "code": "72.042",
@@ -4131,7 +4109,7 @@
   "nombre": "Piel de Parásitos",
   "line": "Game Color",
   "series": "",
-  "hex": "#6f3c1a"
+  "hex": "#6e3c19"
  },
  {
   "code": "72.115",
@@ -4139,7 +4117,7 @@
   "nombre": "Marrón Mugre",
   "line": "Game Color",
   "series": "",
-  "hex": "#69361c"
+  "hex": "#69361b"
  },
  {
   "code": "72.124",
@@ -4147,7 +4125,7 @@
   "nombre": "Marrón Gorgona",
   "line": "Game Color",
   "series": "",
-  "hex": "#3e2317"
+  "hex": "#3e2417"
  },
  {
   "code": "72.066",
@@ -4171,7 +4149,7 @@
   "nombre": "Marrón Carbonizado",
   "line": "Game Color",
   "series": "",
-  "hex": "#281a14"
+  "hex": "#281b15"
  },
  {
   "code": "72.047",
@@ -4179,7 +4157,7 @@
   "nombre": "Gris Lobo",
   "line": "Game Color",
   "series": "",
-  "hex": "#95b4bb"
+  "hex": "#96b4bc"
  },
  {
   "code": "72.095",
@@ -4187,7 +4165,7 @@
   "nombre": "Azul Glaciar",
   "line": "Game Color",
   "series": "",
-  "hex": "#b7d0ec"
+  "hex": "#b7d1ec"
  },
  {
   "code": "72.102",
@@ -4195,7 +4173,7 @@
   "nombre": "Gris Acero",
   "line": "Game Color",
   "series": "",
-  "hex": "#4a5a62"
+  "hex": "#495a62"
  },
  {
   "code": "72.048",
@@ -4203,7 +4181,7 @@
   "nombre": "Gris Sombra",
   "line": "Game Color",
   "series": "",
-  "hex": "#373e45"
+  "hex": "#373e46"
  },
  {
   "code": "72.148",
@@ -4219,7 +4197,7 @@
   "nombre": "Gris Muralla",
   "line": "Game Color",
   "series": "",
-  "hex": "#615e5b"
+  "hex": "#625e5b"
  },
  {
   "code": "72.050",
@@ -4227,7 +4205,7 @@
   "nombre": "Gris Neutral",
   "line": "Game Color",
   "series": "",
-  "hex": "#484744"
+  "hex": "#484743"
  },
  {
   "code": "72.155",
@@ -4235,7 +4213,7 @@
   "nombre": "Gris Carbón",
   "line": "Game Color",
   "series": "",
-  "hex": "#18170f"
+  "hex": "#1a1710"
  },
  {
   "code": "72.051",
@@ -4251,7 +4229,7 @@
   "nombre": "Amarillo",
   "line": "Game Color",
   "series": "Wash",
-  "hex": "#f8ef59",
+  "hex": "#f9f170",
   "degrade": true
  },
  {
@@ -4260,7 +4238,7 @@
   "nombre": "Carne",
   "line": "Game Color",
   "series": "Wash",
-  "hex": "#bd998c",
+  "hex": "#c6a69b",
   "degrade": true
  },
  {
@@ -4269,7 +4247,7 @@
   "nombre": "Rojo",
   "line": "Game Color",
   "series": "Wash",
-  "hex": "#d56c6a",
+  "hex": "#db7f7e",
   "degrade": true
  },
  {
@@ -4278,7 +4256,7 @@
   "nombre": "Violeta",
   "line": "Game Color",
   "series": "Wash",
-  "hex": "#9f73ac",
+  "hex": "#ac86b7",
   "degrade": true
  },
  {
@@ -4287,7 +4265,7 @@
   "nombre": "Azul",
   "line": "Game Color",
   "series": "Wash",
-  "hex": "#65a0cf",
+  "hex": "#7aadd6",
   "degrade": true
  },
  {
@@ -4296,7 +4274,7 @@
   "nombre": "Sombra",
   "line": "Game Color",
   "series": "Wash",
-  "hex": "#9c8c80",
+  "hex": "#a99c93",
   "degrade": true
  },
  {
@@ -4305,7 +4283,7 @@
   "nombre": "Sepia",
   "line": "Game Color",
   "series": "Wash",
-  "hex": "#9b876b",
+  "hex": "#a8967e",
   "degrade": true
  },
  {
@@ -4314,7 +4292,7 @@
   "nombre": "Negro",
   "line": "Game Color",
   "series": "Wash",
-  "hex": "#7a787c",
+  "hex": "#8c8a8d",
   "degrade": true
  },
  {
@@ -4323,7 +4301,7 @@
   "nombre": "Vómito",
   "line": "Game Color",
   "series": "Special FX",
-  "hex": "#f4ab2c",
+  "hex": "#fbb231",
   "degrade": true
  },
  {
@@ -4332,7 +4310,7 @@
   "nombre": "Sangre Fresca",
   "line": "Game Color",
   "series": "Special FX",
-  "hex": "#ec665c",
+  "hex": "#ed6c62",
   "degrade": true
  },
  {
@@ -4341,7 +4319,7 @@
   "nombre": "Sangre Espesa",
   "line": "Game Color",
   "series": "Special FX",
-  "hex": "#99483a",
+  "hex": "#9b4c3f",
   "degrade": true
  },
  {
@@ -4350,7 +4328,7 @@
   "nombre": "Sangre Demoníaca",
   "line": "Game Color",
   "series": "Special FX",
-  "hex": "#795286",
+  "hex": "#7b5588",
   "degrade": true
  },
  {
@@ -4359,7 +4337,7 @@
   "nombre": "Escarcha",
   "line": "Game Color",
   "series": "Special FX",
-  "hex": "#6fb6e2",
+  "hex": "#5eb1e2",
   "degrade": true
  },
  {
@@ -4368,7 +4346,7 @@
   "nombre": "Óxido Verde",
   "line": "Game Color",
   "series": "Special FX",
-  "hex": "#97c6b3",
+  "hex": "#9bc8b4",
   "degrade": true
  },
  {
@@ -4377,7 +4355,7 @@
   "nombre": "Bilis",
   "line": "Game Color",
   "series": "Special FX",
-  "hex": "#b9cc10",
+  "hex": "#c2d401",
   "degrade": true
  },
  {
@@ -4386,7 +4364,7 @@
   "nombre": "Ácido",
   "line": "Game Color",
   "series": "Special FX",
-  "hex": "#6aa260",
+  "hex": "#6ea564",
   "degrade": true
  },
  {
@@ -4395,7 +4373,7 @@
   "nombre": "Corrosión",
   "line": "Game Color",
   "series": "Special FX",
-  "hex": "#633329",
+  "hex": "#6a3a30",
   "degrade": true
  },
  {
@@ -4404,7 +4382,7 @@
   "nombre": "Óxido",
   "line": "Game Color",
   "series": "Special FX",
-  "hex": "#70574f",
+  "hex": "#755c55",
   "degrade": true
  },
  {
@@ -4413,7 +4391,7 @@
   "nombre": "Corrosión Galvánica",
   "line": "Game Color",
   "series": "Special FX",
-  "hex": "#d8843c",
+  "hex": "#df8d44",
   "degrade": true
  },
  {
@@ -4422,7 +4400,7 @@
   "nombre": "Musgo y Líquen",
   "line": "Game Color",
   "series": "Special FX",
-  "hex": "#d2cb5c",
+  "hex": "#ddd55b",
   "degrade": true
  },
  {
@@ -4431,7 +4409,7 @@
   "nombre": "Amarillo Fluorescente",
   "line": "Game Color",
   "series": "Fluo",
-  "hex": "#faeb3d"
+  "hex": "#fbeb3d"
  },
  {
   "code": "72.156",
@@ -4439,7 +4417,7 @@
   "nombre": "Naranja Fluorescente",
   "line": "Game Color",
   "series": "Fluo",
-  "hex": "#e63b11"
+  "hex": "#e63b10"
  },
  {
   "code": "72.157",
@@ -4447,7 +4425,7 @@
   "nombre": "Rojo Fluorescente",
   "line": "Game Color",
   "series": "Fluo",
-  "hex": "#e42e3e"
+  "hex": "#e42d3f"
  },
  {
   "code": "72.158",
@@ -4463,7 +4441,7 @@
   "nombre": "Violeta Fluorescente",
   "line": "Game Color",
   "series": "Fluo",
-  "hex": "#6e257a"
+  "hex": "#6f257a"
  },
  {
   "code": "72.160",
@@ -4487,7 +4465,7 @@
   "nombre": "Verde Frío Fluorescente",
   "line": "Game Color",
   "series": "Fluo",
-  "hex": "#00604d"
+  "hex": "#015f4d"
  },
  {
   "code": "72.082",
@@ -4503,7 +4481,7 @@
   "nombre": "Piel",
   "line": "Game Color",
   "series": "Ink",
-  "hex": "#452118"
+  "hex": "#462118"
  },
  {
   "code": "72.085",
@@ -4519,7 +4497,7 @@
   "nombre": "Rojo",
   "line": "Game Color",
   "series": "Ink",
-  "hex": "#a71521"
+  "hex": "#a71520"
  },
  {
   "code": "72.083",
@@ -4527,7 +4505,7 @@
   "nombre": "Magenta",
   "line": "Game Color",
   "series": "Ink",
-  "hex": "#9b2242"
+  "hex": "#9b2241"
  },
  {
   "code": "72.087",
@@ -4535,7 +4513,7 @@
   "nombre": "Violeta",
   "line": "Game Color",
   "series": "Ink",
-  "hex": "#49315e"
+  "hex": "#48315d"
  },
  {
   "code": "72.088",
@@ -4543,7 +4521,7 @@
   "nombre": "Azul",
   "line": "Game Color",
   "series": "Ink",
-  "hex": "#153768"
+  "hex": "#153767"
  },
  {
   "code": "72.084",
@@ -4551,7 +4529,7 @@
   "nombre": "Turquesa Oscuro",
   "line": "Game Color",
   "series": "Ink",
-  "hex": "#043e3d"
+  "hex": "#043f3d"
  },
  {
   "code": "72.089",
@@ -4559,7 +4537,7 @@
   "nombre": "Verde",
   "line": "Game Color",
   "series": "Ink",
-  "hex": "#007033"
+  "hex": "#007133"
  },
  {
   "code": "72.090",
@@ -4567,7 +4545,7 @@
   "nombre": "Verde Negro",
   "line": "Game Color",
   "series": "Ink",
-  "hex": "#253b2b"
+  "hex": "#253c2c"
  },
  {
   "code": "72.091",
@@ -4575,7 +4553,7 @@
   "nombre": "Sepia",
   "line": "Game Color",
   "series": "Ink",
-  "hex": "#342613"
+  "hex": "#352613"
  },
  {
   "code": "72.094",
@@ -4591,7 +4569,7 @@
   "nombre": "Plata",
   "line": "Game Color",
   "series": "Metallic",
-  "hex": "#d2d6d6",
+  "hex": "#e1e2e4",
   "degrade": true
  },
  {
@@ -4600,7 +4578,7 @@
   "nombre": "Malla de Acero",
   "line": "Game Color",
   "series": "Metallic",
-  "hex": "#c1c4c8",
+  "hex": "#d5d6da",
   "degrade": true
  },
  {
@@ -4609,7 +4587,7 @@
   "nombre": "Gris Metalizado Osc.",
   "line": "Game Color",
   "series": "Metallic",
-  "hex": "#aaaaad",
+  "hex": "#c5c5c7",
   "degrade": true
  },
  {
@@ -4618,7 +4596,7 @@
   "nombre": "Dorado Pulido",
   "line": "Game Color",
   "series": "Metallic",
-  "hex": "#f1d57c",
+  "hex": "#f5e2a5",
   "degrade": true
  },
  {
@@ -4627,7 +4605,7 @@
   "nombre": "Oro Glorioso",
   "line": "Game Color",
   "series": "Metallic",
-  "hex": "#e6b880",
+  "hex": "#eecea7",
   "degrade": true
  },
  {
@@ -4636,7 +4614,7 @@
   "nombre": "Bronce",
   "line": "Game Color",
   "series": "Metallic",
-  "hex": "#ca9e6f",
+  "hex": "#dabb9b",
   "degrade": true
  },
  {
@@ -4645,7 +4623,7 @@
   "nombre": "Bronce Pulido",
   "line": "Game Color",
   "series": "Metallic",
-  "hex": "#cea48a",
+  "hex": "#ddc0ae",
   "degrade": true
  },
  {
@@ -4654,7 +4632,7 @@
   "nombre": "Cobre Bruñido",
   "line": "Game Color",
   "series": "Metallic",
-  "hex": "#ae9586",
+  "hex": "#c7b6ac",
   "degrade": true
  },
  {
@@ -4663,7 +4641,7 @@
   "nombre": "Hojalata",
   "line": "Game Color",
   "series": "Metallic",
-  "hex": "#9a8477",
+  "hex": "#b9a9a1",
   "degrade": true
  },
  {
@@ -4672,7 +4650,7 @@
   "nombre": "Blanco Templario",
   "line": "Xpress Color",
   "series": "",
-  "hex": "#d4d7d7",
+  "hex": "#e4e5e4",
   "degrade": true
  },
  {
@@ -4681,7 +4659,7 @@
   "nombre": "Piel de Enano",
   "line": "Xpress Color",
   "series": "",
-  "hex": "#75392c",
+  "hex": "#8a4130",
   "degrade": true
  },
  {
@@ -4690,7 +4668,7 @@
   "nombre": "Amarillo Imperial",
   "line": "Xpress Color",
   "series": "",
-  "hex": "#f39c28"
+  "hex": "#f7a32e"
  },
  {
   "code": "72.404",
@@ -4698,7 +4676,7 @@
   "nombre": "Amarillo Nuclear",
   "line": "Xpress Color",
   "series": "",
-  "hex": "#da8619",
+  "hex": "#de9810",
   "degrade": true
  },
  {
@@ -4707,7 +4685,7 @@
   "nombre": "Naranja Marte",
   "line": "Xpress Color",
   "series": "",
-  "hex": "#c7411a"
+  "hex": "#d14918"
  },
  {
   "code": "72.406",
@@ -4715,7 +4693,7 @@
   "nombre": "Rojo Plasma",
   "line": "Xpress Color",
   "series": "",
-  "hex": "#a02823"
+  "hex": "#ac2823"
  },
  {
   "code": "72.407",
@@ -4723,7 +4701,7 @@
   "nombre": "Rojo Terciopelo",
   "line": "Xpress Color",
   "series": "",
-  "hex": "#752729"
+  "hex": "#85292e"
  },
  {
   "code": "72.408",
@@ -4731,7 +4709,7 @@
   "nombre": "Púrpura Cardenal",
   "line": "Xpress Color",
   "series": "",
-  "hex": "#c11b28"
+  "hex": "#ca1827"
  },
  {
   "code": "72.409",
@@ -4739,7 +4717,7 @@
   "nombre": "Púrpura Oscuro",
   "line": "Xpress Color",
   "series": "",
-  "hex": "#68293d"
+  "hex": "#742c44"
  },
  {
   "code": "72.410",
@@ -4747,7 +4725,7 @@
   "nombre": "Violeta Tenebroso",
   "line": "Xpress Color",
   "series": "",
-  "hex": "#452f59",
+  "hex": "#4f3469",
   "degrade": true
  },
  {
@@ -4756,7 +4734,7 @@
   "nombre": "Azul Místico",
   "line": "Xpress Color",
   "series": "",
-  "hex": "#154278",
+  "hex": "#004f8c",
   "degrade": true
  },
  {
@@ -4765,7 +4743,7 @@
   "nombre": "Azul Tormenta",
   "line": "Xpress Color",
   "series": "",
-  "hex": "#323875"
+  "hex": "#303b80"
  },
  {
   "code": "72.413",
@@ -4773,7 +4751,7 @@
   "nombre": "Azul Omega",
   "line": "Xpress Color",
   "series": "",
-  "hex": "#373253"
+  "hex": "#3a385f"
  },
  {
   "code": "72.414",
@@ -4781,7 +4759,7 @@
   "nombre": "Turquesa Caribe",
   "line": "Xpress Color",
   "series": "",
-  "hex": "#004f5a",
+  "hex": "#006167",
   "degrade": true
  },
  {
@@ -4790,7 +4768,7 @@
   "nombre": "Piel de Orco",
   "line": "Xpress Color",
   "series": "",
-  "hex": "#566e30"
+  "hex": "#637a31"
  },
  {
   "code": "72.416",
@@ -4798,7 +4776,7 @@
   "nombre": "Verde Trol",
   "line": "Xpress Color",
   "series": "",
-  "hex": "#005a30"
+  "hex": "#006233"
  },
  {
   "code": "72.417",
@@ -4806,7 +4784,7 @@
   "nombre": "Verde Serpiente",
   "line": "Xpress Color",
   "series": "",
-  "hex": "#005540"
+  "hex": "#005f45"
  },
  {
   "code": "72.418",
@@ -4814,7 +4792,7 @@
   "nombre": "Verde Lagarto",
   "line": "Xpress Color",
   "series": "",
-  "hex": "#223629"
+  "hex": "#233e2f"
  },
  {
   "code": "72.419",
@@ -4822,7 +4800,7 @@
   "nombre": "Verde Plaga",
   "line": "Xpress Color",
   "series": "",
-  "hex": "#46472b"
+  "hex": "#525131"
  },
  {
   "code": "72.420",
@@ -4830,8 +4808,7 @@
   "nombre": "Marrón Yermo",
   "line": "Xpress Color",
   "series": "",
-  "hex": "#5c3d24",
-  "degrade": true
+  "hex": "#6d4925"
  },
  {
   "code": "72.421",
@@ -4839,7 +4816,7 @@
   "nombre": "Marrón Cobrizo",
   "line": "Xpress Color",
   "series": "",
-  "hex": "#4c2922"
+  "hex": "#542d23"
  },
  {
   "code": "72.422",
@@ -4847,7 +4824,7 @@
   "nombre": "Gris Espacial",
   "line": "Xpress Color",
   "series": "",
-  "hex": "#2f575b"
+  "hex": "#2e5b60"
  },
  {
   "code": "72.423",
@@ -4855,8 +4832,7 @@
   "nombre": "Magnolia Negra",
   "line": "Xpress Color",
   "series": "",
-  "hex": "#282120",
-  "degrade": true
+  "hex": "#312829"
  },
  {
   "code": "72.448",
@@ -4864,7 +4840,7 @@
   "nombre": "Medium Xpress",
   "line": "Xpress Color",
   "series": "",
-  "hex": "#ffffff"
+  "hex": "#fffbf8"
  },
  {
   "code": "72.449",
@@ -4872,7 +4848,7 @@
   "nombre": "Blanco Momia",
   "line": "Xpress Color",
   "series": "",
-  "hex": "#bba082",
+  "hex": "#dac1a2",
   "degrade": true
  },
  {
@@ -4881,7 +4857,7 @@
   "nombre": "Saco de Huesos",
   "line": "Xpress Color",
   "series": "",
-  "hex": "#b1905e",
+  "hex": "#cbad78",
   "degrade": true
  },
  {
@@ -4890,7 +4866,7 @@
   "nombre": "Uniforme Caqui",
   "line": "Xpress Color",
   "series": "",
-  "hex": "#b7864f",
+  "hex": "#d39f63",
   "degrade": true
  },
  {
@@ -4899,7 +4875,7 @@
   "nombre": "Carne Putrefacta",
   "line": "Xpress Color",
   "series": "",
-  "hex": "#786533",
+  "hex": "#9f8c49",
   "degrade": true
  },
  {
@@ -4908,7 +4884,7 @@
   "nombre": "Amarillo Militar",
   "line": "Xpress Color",
   "series": "",
-  "hex": "#745128",
+  "hex": "#8f6c35",
   "degrade": true
  },
  {
@@ -4917,7 +4893,7 @@
   "nombre": "Ocre Desierto",
   "line": "Xpress Color",
   "series": "",
-  "hex": "#8b5423",
+  "hex": "#b37e32",
   "degrade": true
  },
  {
@@ -4926,7 +4902,7 @@
   "nombre": "Naranja Camaleón",
   "line": "Xpress Color",
   "series": "",
-  "hex": "#c05229",
+  "hex": "#dd7735",
   "degrade": true
  },
  {
@@ -4935,7 +4911,7 @@
   "nombre": "Violeta Perverso",
   "line": "Xpress Color",
   "series": "",
-  "hex": "#67575b",
+  "hex": "#887676",
   "degrade": true
  },
  {
@@ -4944,7 +4920,7 @@
   "nombre": "Piel de Hada",
   "line": "Xpress Color",
   "series": "",
-  "hex": "#bb7666",
+  "hex": "#d59883",
   "degrade": true
  },
  {
@@ -4953,7 +4929,7 @@
   "nombre": "Piel Demoníaca",
   "line": "Xpress Color",
   "series": "",
-  "hex": "#874c4b",
+  "hex": "#a67169",
   "degrade": true
  },
  {
@@ -4962,7 +4938,7 @@
   "nombre": "Rosa Fluido",
   "line": "Xpress Color",
   "series": "",
-  "hex": "#ac5185",
+  "hex": "#d680a3",
   "degrade": true
  },
  {
@@ -4971,7 +4947,7 @@
   "nombre": "Rosa Crepuscular",
   "line": "Xpress Color",
   "series": "",
-  "hex": "#663b4c",
+  "hex": "#8d5560",
   "degrade": true
  },
  {
@@ -4980,7 +4956,8 @@
   "nombre": "Púrpura Vampírico",
   "line": "Xpress Color",
   "series": "",
-  "hex": "#452754"
+  "hex": "#4e2859",
+  "degrade": true
  },
  {
   "code": "72.462",
@@ -4988,7 +4965,7 @@
   "nombre": "Acero Estelar",
   "line": "Xpress Color",
   "series": "",
-  "hex": "#46666c",
+  "hex": "#628183",
   "degrade": true
  },
  {
@@ -4997,7 +4974,7 @@
   "nombre": "Gris Iceberg",
   "line": "Xpress Color",
   "series": "",
-  "hex": "#414f62",
+  "hex": "#486176",
   "degrade": true
  },
  {
@@ -5006,7 +4983,7 @@
   "nombre": "Azul Wagram",
   "line": "Xpress Color",
   "series": "",
-  "hex": "#0a3e58",
+  "hex": "#004d6b",
   "degrade": true
  },
  {
@@ -5015,7 +4992,7 @@
   "nombre": "Verde Bosque",
   "line": "Xpress Color",
   "series": "",
-  "hex": "#16582e",
+  "hex": "#237533",
   "degrade": true
  },
  {
@@ -5024,7 +5001,7 @@
   "nombre": "Verde Blindaje",
   "line": "Xpress Color",
   "series": "",
-  "hex": "#1f3c2c",
+  "hex": "#2a502b",
   "degrade": true
  },
  {
@@ -5033,7 +5010,7 @@
   "nombre": "Verde Camuﬂ aje",
   "line": "Xpress Color",
   "series": "",
-  "hex": "#524d30",
+  "hex": "#716e38",
   "degrade": true
  },
  {
@@ -5042,7 +5019,7 @@
   "nombre": "Verde Comando",
   "line": "Xpress Color",
   "series": "",
-  "hex": "#34433c",
+  "hex": "#525f40",
   "degrade": true
  },
  {
@@ -5051,7 +5028,7 @@
   "nombre": "Gris Infantería",
   "line": "Xpress Color",
   "series": "",
-  "hex": "#49443f",
+  "hex": "#5e5c4f",
   "degrade": true
  },
  {
@@ -5060,7 +5037,7 @@
   "nombre": "Piel de Zombi",
   "line": "Xpress Color",
   "series": "",
-  "hex": "#775e52",
+  "hex": "#957962",
   "degrade": true
  },
  {
@@ -5069,7 +5046,7 @@
   "nombre": "Piel Bronceada",
   "line": "Xpress Color",
   "series": "",
-  "hex": "#703a2b",
+  "hex": "#915031",
   "degrade": true
  },
  {
@@ -5078,7 +5055,7 @@
   "nombre": "Piel Caoba",
   "line": "Xpress Color",
   "series": "",
-  "hex": "#50342e",
+  "hex": "#643e33",
   "degrade": true
  },
  {
@@ -5087,7 +5064,7 @@
   "nombre": "Marrón Uniforme",
   "line": "Xpress Color",
   "series": "",
-  "hex": "#534231",
+  "hex": "#6d5637",
   "degrade": true
  },
  {
@@ -5096,7 +5073,7 @@
   "nombre": "Corteza de Sauce",
   "line": "Xpress Color",
   "series": "",
-  "hex": "#413028",
+  "hex": "#563f30",
   "degrade": true
  },
  {
@@ -5105,7 +5082,7 @@
   "nombre": "Terreno Embarrado",
   "line": "Xpress Color",
   "series": "",
-  "hex": "#3d2923",
+  "hex": "#50322b",
   "degrade": true
  },
  {
@@ -5114,7 +5091,7 @@
   "nombre": "Negro Grasiento",
   "line": "Xpress Color",
   "series": "",
-  "hex": "#3b3130",
+  "hex": "#463d3b",
   "degrade": true
  },
  {
@@ -5123,7 +5100,7 @@
   "nombre": "Amarillo Acorazado",
   "line": "Xpress Color",
   "series": "Intense",
-  "hex": "#d48803",
+  "hex": "#efb200",
   "degrade": true
  },
  {
@@ -5132,7 +5109,7 @@
   "nombre": "Naranja Fénix",
   "line": "Xpress Color",
   "series": "Intense",
-  "hex": "#b03911",
+  "hex": "#d25a14",
   "degrade": true
  },
  {
@@ -5141,7 +5118,7 @@
   "nombre": "Rojo Serafín",
   "line": "Xpress Color",
   "series": "Intense",
-  "hex": "#721e12",
+  "hex": "#941719",
   "degrade": true
  },
  {
@@ -5150,7 +5127,7 @@
   "nombre": "Azul Legado",
   "line": "Xpress Color",
   "series": "Intense",
-  "hex": "#2e295b",
+  "hex": "#2e387d",
   "degrade": true
  },
  {
@@ -5159,7 +5136,7 @@
   "nombre": "Turquesa Herético",
   "line": "Xpress Color",
   "series": "Intense",
-  "hex": "#07514b",
+  "hex": "#006a5c",
   "degrade": true
  },
  {
@@ -5168,7 +5145,8 @@
   "nombre": "Verde Monástico",
   "line": "Xpress Color",
   "series": "Intense",
-  "hex": "#004a36"
+  "hex": "#006535",
+  "degrade": true
  },
  {
   "code": "72.483",
@@ -5176,7 +5154,7 @@
   "nombre": "Gris Vikingo",
   "line": "Xpress Color",
   "series": "Intense",
-  "hex": "#3c4855",
+  "hex": "#535a68",
   "degrade": true
  },
  {
@@ -5185,8 +5163,7 @@
   "nombre": "Negro Hospitalario",
   "line": "Xpress Color",
   "series": "Intense",
-  "hex": "#242021",
-  "degrade": true
+  "hex": "#2b2b2d"
  },
  {
   "code": "76.001",
@@ -5202,7 +5179,7 @@
   "nombre": "Blanco Hueso",
   "line": "Game Air",
   "series": "",
-  "hex": "#af976b"
+  "hex": "#d4c9a9"
  },
  {
   "code": "76.003",
@@ -5218,7 +5195,7 @@
   "nombre": "Carne Rosa",
   "line": "Game Air",
   "series": "",
-  "hex": "#e16f59"
+  "hex": "#e26f5a"
  },
  {
   "code": "76.107",
@@ -5226,7 +5203,7 @@
   "nombre": "Piel de Atenea",
   "line": "Game Air",
   "series": "",
-  "hex": "#af5444"
+  "hex": "#af5344"
  },
  {
   "code": "76.004",
@@ -5234,7 +5211,7 @@
   "nombre": "Piel de Elfos",
   "line": "Game Air",
   "series": "",
-  "hex": "#d68849"
+  "hex": "#d68848"
  },
  {
   "code": "76.071",
@@ -5242,7 +5219,7 @@
   "nombre": "Piel de Bárbaro",
   "line": "Game Air",
   "series": "",
-  "hex": "#7b5c38"
+  "hex": "#7c5b38"
  },
  {
   "code": "76.109",
@@ -5282,7 +5259,7 @@
   "nombre": "Naranja Fuego",
   "line": "Game Air",
   "series": "",
-  "hex": "#e84b0f"
+  "hex": "#e74b10"
  },
  {
   "code": "76.010",
@@ -5290,7 +5267,7 @@
   "nombre": "Rojo Sanguina",
   "line": "Game Air",
   "series": "",
-  "hex": "#9e1e14"
+  "hex": "#9e1e13"
  },
  {
   "code": "76.012",
@@ -5306,7 +5283,7 @@
   "nombre": "Rojo Nocturno",
   "line": "Game Air",
   "series": "",
-  "hex": "#2d1211"
+  "hex": "#2e1211"
  },
  {
   "code": "76.013",
@@ -5322,7 +5299,7 @@
   "nombre": "Púrpura",
   "line": "Game Air",
   "series": "",
-  "hex": "#5d1738"
+  "hex": "#5d1739"
  },
  {
   "code": "76.114",
@@ -5330,7 +5307,7 @@
   "nombre": "Púrpura Lujurioso",
   "line": "Game Air",
   "series": "",
-  "hex": "#8966a8"
+  "hex": "#8a65a8"
  },
  {
   "code": "76.076",
@@ -5346,7 +5323,7 @@
   "nombre": "Púrpura Real",
   "line": "Game Air",
   "series": "",
-  "hex": "#291d34"
+  "hex": "#291d33"
  },
  {
   "code": "76.116",
@@ -5354,7 +5331,7 @@
   "nombre": "Púrpura Medianoche",
   "line": "Game Air",
   "series": "",
-  "hex": "#170b18"
+  "hex": "#170b17"
  },
  {
   "code": "76.022",
@@ -5362,7 +5339,7 @@
   "nombre": "Azul Ultramar",
   "line": "Game Air",
   "series": "",
-  "hex": "#232341"
+  "hex": "#232241"
  },
  {
   "code": "76.019",
@@ -5370,7 +5347,7 @@
   "nombre": "Azul Negro",
   "line": "Game Air",
   "series": "",
-  "hex": "#1d1a24"
+  "hex": "#1d1a23"
  },
  {
   "code": "76.118",
@@ -5378,7 +5355,7 @@
   "nombre": "Azul Amanecer",
   "line": "Game Air",
   "series": "",
-  "hex": "#52b0d4"
+  "hex": "#53b1d5"
  },
  {
   "code": "76.023",
@@ -5386,7 +5363,7 @@
   "nombre": "Azul Eléctrico",
   "line": "Game Air",
   "series": "",
-  "hex": "#337ca4"
+  "hex": "#337da4"
  },
  {
   "code": "76.021",
@@ -5394,7 +5371,7 @@
   "nombre": "Azul Mágico",
   "line": "Game Air",
   "series": "",
-  "hex": "#1c3f88"
+  "hex": "#1d3f87"
  },
  {
   "code": "76.020",
@@ -5410,7 +5387,7 @@
   "nombre": "Halcón Milenario",
   "line": "Game Air",
   "series": "",
-  "hex": "#004a52"
+  "hex": "#004b51"
  },
  {
   "code": "76.120",
@@ -5426,7 +5403,7 @@
   "nombre": "Verde Espectral",
   "line": "Game Air",
   "series": "",
-  "hex": "#55b484"
+  "hex": "#54b484"
  },
  {
   "code": "76.026",
@@ -5434,7 +5411,7 @@
   "nombre": "Verde Jade",
   "line": "Game Air",
   "series": "",
-  "hex": "#00654d"
+  "hex": "#00664e"
  },
  {
   "code": "76.027",
@@ -5442,7 +5419,7 @@
   "nombre": "Verde Casposo",
   "line": "Game Air",
   "series": "",
-  "hex": "#183b33"
+  "hex": "#183b34"
  },
  {
   "code": "76.122",
@@ -5466,7 +5443,7 @@
   "nombre": "Verde Angelical",
   "line": "Game Air",
   "series": "",
-  "hex": "#222c1b"
+  "hex": "#212c1b"
  },
  {
   "code": "76.028",
@@ -5482,7 +5459,7 @@
   "nombre": "Carne Muerta",
   "line": "Game Air",
   "series": "",
-  "hex": "#a58d46"
+  "hex": "#a58d45"
  },
  {
   "code": "76.031",
@@ -5490,7 +5467,7 @@
   "nombre": "Verde Camuﬂ aje",
   "line": "Game Air",
   "series": "",
-  "hex": "#796a2d"
+  "hex": "#796b2e"
  },
  {
   "code": "76.063",
@@ -5506,7 +5483,7 @@
   "nombre": "Tierra",
   "line": "Game Air",
   "series": "",
-  "hex": "#423118"
+  "hex": "#423018"
  },
  {
   "code": "76.036",
@@ -5514,7 +5491,7 @@
   "nombre": "Marrón Bronceado",
   "line": "Game Air",
   "series": "",
-  "hex": "#b16821"
+  "hex": "#b16921"
  },
  {
   "code": "76.040",
@@ -5522,7 +5499,7 @@
   "nombre": "Marrón Cuero",
   "line": "Game Air",
   "series": "",
-  "hex": "#5f3d19"
+  "hex": "#5f3d18"
  },
  {
   "code": "76.043",
@@ -5530,7 +5507,7 @@
   "nombre": "Marrón Bichos",
   "line": "Game Air",
   "series": "",
-  "hex": "#492e0c"
+  "hex": "#482e0b"
  },
  {
   "code": "76.042",
@@ -5538,7 +5515,7 @@
   "nombre": "Piel de Parásitos",
   "line": "Game Air",
   "series": "",
-  "hex": "#67370d"
+  "hex": "#67380e"
  },
  {
   "code": "76.115",
@@ -5546,7 +5523,7 @@
   "nombre": "Marrón Mugre",
   "line": "Game Air",
   "series": "",
-  "hex": "#633625"
+  "hex": "#643626"
  },
  {
   "code": "76.045",
@@ -5578,7 +5555,7 @@
   "nombre": "Gris Muralla",
   "line": "Game Air",
   "series": "",
-  "hex": "#726d65"
+  "hex": "#726e65"
  },
  {
   "code": "76.050",
@@ -5602,7 +5579,7 @@
   "nombre": "Plata de Ley",
   "line": "True Metallic Metal",
   "series": "Light",
-  "hex": "#ebeceb"
+  "hex": "#e9e9e9"
  },
  {
   "code": "77.102",
@@ -5610,7 +5587,7 @@
   "nombre": "Amarillo Radiante",
   "line": "True Metallic Metal",
   "series": "Light",
-  "hex": "#e8d33d",
+  "hex": "#e5d02d",
   "degrade": true
  },
  {
@@ -5619,7 +5596,7 @@
   "nombre": "Oro Imperial",
   "line": "True Metallic Metal",
   "series": "Light",
-  "hex": "#d3aa67",
+  "hex": "#cea05c",
   "degrade": true
  },
  {
@@ -5628,7 +5605,7 @@
   "nombre": "Cobre Antiguo",
   "line": "True Metallic Metal",
   "series": "Light",
-  "hex": "#e49f78",
+  "hex": "#e0936b",
   "degrade": true
  },
  {
@@ -5637,7 +5614,7 @@
   "nombre": "Rojo Forjado",
   "line": "True Metallic Metal",
   "series": "Light",
-  "hex": "#e97a2d",
+  "hex": "#e77220",
   "degrade": true
  },
  {
@@ -5646,7 +5623,7 @@
   "nombre": "Rojo Rubí",
   "line": "True Metallic Metal",
   "series": "Light",
-  "hex": "#ee9c88",
+  "hex": "#ea8e7b",
   "degrade": true
  },
  {
@@ -5655,7 +5632,7 @@
   "nombre": "Magenta Carmesí",
   "line": "True Metallic Metal",
   "series": "Light",
-  "hex": "#e598bd",
+  "hex": "#e28db6",
   "degrade": true
  },
  {
@@ -5664,7 +5641,7 @@
   "nombre": "Púrpura Amatista",
   "line": "True Metallic Metal",
   "series": "Light",
-  "hex": "#c79ac6",
+  "hex": "#c394c2",
   "degrade": true
  },
  {
@@ -5673,7 +5650,7 @@
   "nombre": "Violeta Celestial",
   "line": "True Metallic Metal",
   "series": "Light",
-  "hex": "#b8a5cf",
+  "hex": "#b39ccb",
   "degrade": true
  },
  {
@@ -5682,7 +5659,7 @@
   "nombre": "Azul Ultramar",
   "line": "True Metallic Metal",
   "series": "Light",
-  "hex": "#7eb1cc",
+  "hex": "#7baeca",
   "degrade": true
  },
  {
@@ -5691,7 +5668,7 @@
   "nombre": "Azul Zafi ro",
   "line": "True Metallic Metal",
   "series": "Light",
-  "hex": "#55b0e3",
+  "hex": "#27a8df",
   "degrade": true
  },
  {
@@ -5700,7 +5677,7 @@
   "nombre": "Turquesa Hidra",
   "line": "True Metallic Metal",
   "series": "Light",
-  "hex": "#83ccdd",
+  "hex": "#76c9da",
   "degrade": true
  },
  {
@@ -5709,7 +5686,7 @@
   "nombre": "Verde Escarabajo",
   "line": "True Metallic Metal",
   "series": "Light",
-  "hex": "#92cbb0",
+  "hex": "#86c7a9",
   "degrade": true
  },
  {
@@ -5718,7 +5695,7 @@
   "nombre": "Verde Sombrío",
   "line": "True Metallic Metal",
   "series": "Light",
-  "hex": "#7bb380",
+  "hex": "#6aab75",
   "degrade": true
  },
  {
@@ -5727,7 +5704,7 @@
   "nombre": "Verde Ámbar",
   "line": "True Metallic Metal",
   "series": "Light",
-  "hex": "#a6b06c",
+  "hex": "#a1ab5d",
   "degrade": true
  },
  {
@@ -5736,7 +5713,7 @@
   "nombre": "Oro Verde",
   "line": "True Metallic Metal",
   "series": "Light",
-  "hex": "#eed36f",
+  "hex": "#ecd26b",
   "degrade": true
  },
  {
@@ -5745,7 +5722,7 @@
   "nombre": "Oro Arcano",
   "line": "True Metallic Metal",
   "series": "Light",
-  "hex": "#e1b96c",
+  "hex": "#ddb164",
   "degrade": true
  },
  {
@@ -5754,7 +5731,7 @@
   "nombre": "Metal Oxidado",
   "line": "True Metallic Metal",
   "series": "Light",
-  "hex": "#c69e88",
+  "hex": "#c29580",
   "degrade": true
  },
  {
@@ -5763,7 +5740,7 @@
   "nombre": "Metal Envejecido",
   "line": "True Metallic Metal",
   "series": "Light",
-  "hex": "#b7a771",
+  "hex": "#b0a168",
   "degrade": true
  },
  {
@@ -5772,7 +5749,7 @@
   "nombre": "Negro Obsidiana",
   "line": "True Metallic Metal",
   "series": "Light",
-  "hex": "#9e9f9e",
+  "hex": "#979587",
   "degrade": true
  },
  {
@@ -5781,7 +5758,7 @@
   "nombre": "Plata de Ley",
   "line": "True Metallic Metal",
   "series": "Base",
-  "hex": "#bbc5ca",
+  "hex": "#b5c1c7",
   "degrade": true
  },
  {
@@ -5790,7 +5767,7 @@
   "nombre": "Amarillo Radiante",
   "line": "True Metallic Metal",
   "series": "Base",
-  "hex": "#ebbd1e",
+  "hex": "#e7b505",
   "degrade": true
  },
  {
@@ -5799,7 +5776,7 @@
   "nombre": "Oro Imperial",
   "line": "True Metallic Metal",
   "series": "Base",
-  "hex": "#cd8e53",
+  "hex": "#c88143",
   "degrade": true
  },
  {
@@ -5808,7 +5785,7 @@
   "nombre": "Cobre Antiguo",
   "line": "True Metallic Metal",
   "series": "Base",
-  "hex": "#da7939",
+  "hex": "#d46521",
   "degrade": true
  },
  {
@@ -5817,7 +5794,7 @@
   "nombre": "Rojo Forjado",
   "line": "True Metallic Metal",
   "series": "Base",
-  "hex": "#d05c3d",
+  "hex": "#c94530",
   "degrade": true
  },
  {
@@ -5826,7 +5803,7 @@
   "nombre": "Rojo Rubí",
   "line": "True Metallic Metal",
   "series": "Base",
-  "hex": "#c03342",
+  "hex": "#b71936",
   "degrade": true
  },
  {
@@ -5835,7 +5812,7 @@
   "nombre": "Magenta Carmesí",
   "line": "True Metallic Metal",
   "series": "Base",
-  "hex": "#ba4e86",
+  "hex": "#b6447f",
   "degrade": true
  },
  {
@@ -5844,7 +5821,7 @@
   "nombre": "Púrpura Amatista",
   "line": "True Metallic Metal",
   "series": "Base",
-  "hex": "#9d5b9f",
+  "hex": "#964e97",
   "degrade": true
  },
  {
@@ -5853,7 +5830,7 @@
   "nombre": "Violeta Celestial",
   "line": "True Metallic Metal",
   "series": "Base",
-  "hex": "#7f529b",
+  "hex": "#723e8e",
   "degrade": true
  },
  {
@@ -5862,7 +5839,7 @@
   "nombre": "Azul Ultramar",
   "line": "True Metallic Metal",
   "series": "Base",
-  "hex": "#365885",
+  "hex": "#2d527e",
   "degrade": true
  },
  {
@@ -5871,7 +5848,7 @@
   "nombre": "Azul Zafi ro",
   "line": "True Metallic Metal",
   "series": "Base",
-  "hex": "#0077a8",
+  "hex": "#0074a2",
   "degrade": true
  },
  {
@@ -5880,7 +5857,7 @@
   "nombre": "Turquesa Hidra",
   "line": "True Metallic Metal",
   "series": "Base",
-  "hex": "#0085a3",
+  "hex": "#007a95",
   "degrade": true
  },
  {
@@ -5889,7 +5866,7 @@
   "nombre": "Verde Escarabajo",
   "line": "True Metallic Metal",
   "series": "Base",
-  "hex": "#0c9279",
+  "hex": "#008a70",
   "degrade": true
  },
  {
@@ -5898,7 +5875,7 @@
   "nombre": "Verde Sombrío",
   "line": "True Metallic Metal",
   "series": "Base",
-  "hex": "#3c6643",
+  "hex": "#2f5936",
   "degrade": true
  },
  {
@@ -5907,7 +5884,7 @@
   "nombre": "Verde Ámbar",
   "line": "True Metallic Metal",
   "series": "Base",
-  "hex": "#637d3b",
+  "hex": "#55712f",
   "degrade": true
  },
  {
@@ -5916,7 +5893,7 @@
   "nombre": "Oro Verde",
   "line": "True Metallic Metal",
   "series": "Base",
-  "hex": "#8a7c38",
+  "hex": "#7d6d32",
   "degrade": true
  },
  {
@@ -5925,7 +5902,7 @@
   "nombre": "Oro Arcano",
   "line": "True Metallic Metal",
   "series": "Base",
-  "hex": "#a16f2d",
+  "hex": "#95631f",
   "degrade": true
  },
  {
@@ -5934,7 +5911,7 @@
   "nombre": "Metal Oxidado",
   "line": "True Metallic Metal",
   "series": "Base",
-  "hex": "#896449",
+  "hex": "#81593f",
   "degrade": true
  },
  {
@@ -5943,7 +5920,7 @@
   "nombre": "Metal Envejecido",
   "line": "True Metallic Metal",
   "series": "Base",
-  "hex": "#605730",
+  "hex": "#584f27",
   "degrade": true
  },
  {
@@ -5952,7 +5929,7 @@
   "nombre": "Negro Obsidiana",
   "line": "True Metallic Metal",
   "series": "Base",
-  "hex": "#444847",
+  "hex": "#363837",
   "degrade": true
  },
  {
@@ -5961,7 +5938,7 @@
   "nombre": "Plata de Ley",
   "line": "True Metallic Metal",
   "series": "Shade",
-  "hex": "#3b3a3a",
+  "hex": "#51514f",
   "degrade": true
  },
  {
@@ -5970,7 +5947,7 @@
   "nombre": "Amarillo Radiante",
   "line": "True Metallic Metal",
   "series": "Shade",
-  "hex": "#72541e",
+  "hex": "#947227",
   "degrade": true
  },
  {
@@ -5979,7 +5956,7 @@
   "nombre": "Oro Imperial",
   "line": "True Metallic Metal",
   "series": "Shade",
-  "hex": "#5c3a1c",
+  "hex": "#704923",
   "degrade": true
  },
  {
@@ -5988,7 +5965,7 @@
   "nombre": "Cobre Antiguo",
   "line": "True Metallic Metal",
   "series": "Shade",
-  "hex": "#8d3d0a",
+  "hex": "#9e4716",
   "degrade": true
  },
  {
@@ -5997,7 +5974,7 @@
   "nombre": "Rojo Forjado",
   "line": "True Metallic Metal",
   "series": "Shade",
-  "hex": "#801418",
+  "hex": "#8c201e",
   "degrade": true
  },
  {
@@ -6006,7 +5983,7 @@
   "nombre": "Rojo Rubí",
   "line": "True Metallic Metal",
   "series": "Shade",
-  "hex": "#7d1f35",
+  "hex": "#872b3a",
   "degrade": true
  },
  {
@@ -6015,7 +5992,7 @@
   "nombre": "Magenta Carmesí",
   "line": "True Metallic Metal",
   "series": "Shade",
-  "hex": "#91015b",
+  "hex": "#971c64",
   "degrade": true
  },
  {
@@ -6024,7 +6001,7 @@
   "nombre": "Púrpura Amatista",
   "line": "True Metallic Metal",
   "series": "Shade",
-  "hex": "#46134f",
+  "hex": "#50175b",
   "degrade": true
  },
  {
@@ -6033,7 +6010,8 @@
   "nombre": "Violeta Celestial",
   "line": "True Metallic Metal",
   "series": "Shade",
-  "hex": "#311842"
+  "hex": "#361c4c",
+  "degrade": true
  },
  {
   "code": "77.150",
@@ -6041,7 +6019,7 @@
   "nombre": "Azul Ultramar",
   "line": "True Metallic Metal",
   "series": "Shade",
-  "hex": "#003361",
+  "hex": "#102860",
   "degrade": true
  },
  {
@@ -6050,7 +6028,7 @@
   "nombre": "Azul Zafi ro",
   "line": "True Metallic Metal",
   "series": "Shade",
-  "hex": "#003d6c",
+  "hex": "#004a7b",
   "degrade": true
  },
  {
@@ -6059,7 +6037,7 @@
   "nombre": "Turquesa Hidra",
   "line": "True Metallic Metal",
   "series": "Shade",
-  "hex": "#006277",
+  "hex": "#006f78",
   "degrade": true
  },
  {
@@ -6068,7 +6046,7 @@
   "nombre": "Verde Escarabajo",
   "line": "True Metallic Metal",
   "series": "Shade",
-  "hex": "#005e54",
+  "hex": "#006d4d",
   "degrade": true
  },
  {
@@ -6077,7 +6055,7 @@
   "nombre": "Verde Sombrío",
   "line": "True Metallic Metal",
   "series": "Shade",
-  "hex": "#003317",
+  "hex": "#003d1d",
   "degrade": true
  },
  {
@@ -6086,8 +6064,7 @@
   "nombre": "Verde Ámbar",
   "line": "True Metallic Metal",
   "series": "Shade",
-  "hex": "#2f482e",
-  "degrade": true
+  "hex": "#364f32"
  },
  {
   "code": "77.156",
@@ -6095,7 +6072,7 @@
   "nombre": "Oro Verde",
   "line": "True Metallic Metal",
   "series": "Shade",
-  "hex": "#2b3310",
+  "hex": "#383f19",
   "degrade": true
  },
  {
@@ -6104,7 +6081,7 @@
   "nombre": "Oro Arcano",
   "line": "True Metallic Metal",
   "series": "Shade",
-  "hex": "#4a3319",
+  "hex": "#5f4223",
   "degrade": true
  },
  {
@@ -6113,7 +6090,7 @@
   "nombre": "Metal Oxidado",
   "line": "True Metallic Metal",
   "series": "Shade",
-  "hex": "#463832",
+  "hex": "#4f4039",
   "degrade": true
  },
  {
@@ -6122,7 +6099,7 @@
   "nombre": "Metal Envejecido",
   "line": "True Metallic Metal",
   "series": "Shade",
-  "hex": "#3c3908",
+  "hex": "#45420d",
   "degrade": true
  },
  {
@@ -6131,7 +6108,7 @@
   "nombre": "Negro Obsidiana",
   "line": "True Metallic Metal",
   "series": "Shade",
-  "hex": "#272726",
+  "hex": "#31312f",
   "degrade": true
  },
  {
@@ -6140,7 +6117,7 @@
   "nombre": "Plata de Ley",
   "line": "True Metallic Metal",
   "series": "Airbrush",
-  "hex": "#bfc9cd",
+  "hex": "#b5c1c7",
   "degrade": true
  },
  {
@@ -6149,7 +6126,7 @@
   "nombre": "Amarillo Radiante",
   "line": "True Metallic Metal",
   "series": "Airbrush",
-  "hex": "#edc22b",
+  "hex": "#e7b505",
   "degrade": true
  },
  {
@@ -6158,7 +6135,7 @@
   "nombre": "Oro Imperial",
   "line": "True Metallic Metal",
   "series": "Airbrush",
-  "hex": "#d09459",
+  "hex": "#c88143",
   "degrade": true
  },
  {
@@ -6167,7 +6144,7 @@
   "nombre": "Cobre Antiguo",
   "line": "True Metallic Metal",
   "series": "Airbrush",
-  "hex": "#dc8144",
+  "hex": "#d46521",
   "degrade": true
  },
  {
@@ -6176,7 +6153,7 @@
   "nombre": "Rojo Forjado",
   "line": "True Metallic Metal",
   "series": "Airbrush",
-  "hex": "#d46645",
+  "hex": "#c84630",
   "degrade": true
  },
  {
@@ -6185,7 +6162,7 @@
   "nombre": "Rojo Rubí",
   "line": "True Metallic Metal",
   "series": "Airbrush",
-  "hex": "#c34048",
+  "hex": "#b71936",
   "degrade": true
  },
  {
@@ -6194,7 +6171,7 @@
   "nombre": "Magenta Carmesí",
   "line": "True Metallic Metal",
   "series": "Airbrush",
-  "hex": "#be548a",
+  "hex": "#b6447f",
   "degrade": true
  },
  {
@@ -6203,7 +6180,7 @@
   "nombre": "Púrpura Amatista",
   "line": "True Metallic Metal",
   "series": "Airbrush",
-  "hex": "#9f61a2",
+  "hex": "#964e97",
   "degrade": true
  },
  {
@@ -6212,7 +6189,7 @@
   "nombre": "Violeta Celestial",
   "line": "True Metallic Metal",
   "series": "Airbrush",
-  "hex": "#845ca1",
+  "hex": "#723e8e",
   "degrade": true
  },
  {
@@ -6221,7 +6198,7 @@
   "nombre": "Azul Ultramar",
   "line": "True Metallic Metal",
   "series": "Airbrush",
-  "hex": "#3d5b87",
+  "hex": "#2d527e",
   "degrade": true
  },
  {
@@ -6230,7 +6207,7 @@
   "nombre": "Azul Zafi ro",
   "line": "True Metallic Metal",
   "series": "Airbrush",
-  "hex": "#007aa8",
+  "hex": "#0074a2",
   "degrade": true
  },
  {
@@ -6239,7 +6216,7 @@
   "nombre": "Turquesa Hidra",
   "line": "True Metallic Metal",
   "series": "Airbrush",
-  "hex": "#0088a7",
+  "hex": "#007a95",
   "degrade": true
  },
  {
@@ -6248,7 +6225,7 @@
   "nombre": "Verde Escarabajo",
   "line": "True Metallic Metal",
   "series": "Airbrush",
-  "hex": "#2a967f",
+  "hex": "#008a70",
   "degrade": true
  },
  {
@@ -6257,7 +6234,7 @@
   "nombre": "Verde Sombrío",
   "line": "True Metallic Metal",
   "series": "Airbrush",
-  "hex": "#426a48",
+  "hex": "#2f5936",
   "degrade": true
  },
  {
@@ -6266,7 +6243,7 @@
   "nombre": "Verde Ámbar",
   "line": "True Metallic Metal",
   "series": "Airbrush",
-  "hex": "#688140",
+  "hex": "#527330",
   "degrade": true
  },
  {
@@ -6275,7 +6252,7 @@
   "nombre": "Oro Verde",
   "line": "True Metallic Metal",
   "series": "Airbrush",
-  "hex": "#8f833d",
+  "hex": "#7d6d32",
   "degrade": true
  },
  {
@@ -6284,7 +6261,7 @@
   "nombre": "Oro Arcano",
   "line": "True Metallic Metal",
   "series": "Airbrush",
-  "hex": "#a57435",
+  "hex": "#95631f",
   "degrade": true
  },
  {
@@ -6293,7 +6270,7 @@
   "nombre": "Metal Oxidado",
   "line": "True Metallic Metal",
   "series": "Airbrush",
-  "hex": "#8c684d",
+  "hex": "#81593f",
   "degrade": true
  },
  {
@@ -6302,7 +6279,7 @@
   "nombre": "Metal Envejecido",
   "line": "True Metallic Metal",
   "series": "Airbrush",
-  "hex": "#645a35",
+  "hex": "#584f27",
   "degrade": true
  },
  {
@@ -6311,7 +6288,7 @@
   "nombre": "Negro Obsidiana",
   "line": "True Metallic Metal",
   "series": "Airbrush",
-  "hex": "#4a4c4c",
+  "hex": "#363837",
   "degrade": true
  },
  {
@@ -6320,7 +6297,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "",
-  "hex": "#ffffff"
+  "hex": "#f9fbf8"
  },
  {
   "code": "69.002",
@@ -6328,7 +6305,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "",
-  "hex": "#bdbaa9"
+  "hex": "#f0ece3"
  },
  {
   "code": "69.003",
@@ -6336,7 +6313,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "",
-  "hex": "#ebe3c9"
+  "hex": "#edebdf"
  },
  {
   "code": "69.004",
@@ -6344,7 +6321,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "",
-  "hex": "#e59800"
+  "hex": "#e8a30a"
  },
  {
   "code": "69.005",
@@ -6352,7 +6329,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "",
-  "hex": "#fbc991"
+  "hex": "#f8d8c9"
  },
  {
   "code": "69.006",
@@ -6360,7 +6337,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "",
-  "hex": "#d5745f"
+  "hex": "#d08379"
  },
  {
   "code": "69.007",
@@ -6368,7 +6345,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "",
-  "hex": "#e84b19"
+  "hex": "#eb5e29"
  },
  {
   "code": "69.008",
@@ -6376,7 +6353,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "",
-  "hex": "#a8201b"
+  "hex": "#bd4143"
  },
  {
   "code": "69.009",
@@ -6384,7 +6361,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "",
-  "hex": "#912322"
+  "hex": "#b53738"
  },
  {
   "code": "69.010",
@@ -6392,7 +6369,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "",
-  "hex": "#8b2a5f"
+  "hex": "#c11c22"
  },
  {
   "code": "69.011",
@@ -6400,7 +6377,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "",
-  "hex": "#601320"
+  "hex": "#902827"
  },
  {
   "code": "69.012",
@@ -6408,7 +6385,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "",
-  "hex": "#8f6aa5"
+  "hex": "#ab8abf"
  },
  {
   "code": "69.013",
@@ -6416,7 +6393,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "",
-  "hex": "#121e2d"
+  "hex": "#534f70"
  },
  {
   "code": "69.014",
@@ -6424,7 +6401,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "",
-  "hex": "#465759"
+  "hex": "#6d848c"
  },
  {
   "code": "69.015",
@@ -6432,7 +6409,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "",
-  "hex": "#46656f"
+  "hex": "#68879c"
  },
  {
   "code": "69.016",
@@ -6440,7 +6417,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "",
-  "hex": "#435f7a"
+  "hex": "#6d8bbf"
  },
  {
   "code": "69.017",
@@ -6448,7 +6425,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "",
-  "hex": "#08abce"
+  "hex": "#7bcaf1"
  },
  {
   "code": "69.018",
@@ -6456,7 +6433,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "",
-  "hex": "#005f92"
+  "hex": "#0a96c7"
  },
  {
   "code": "69.019",
@@ -6464,7 +6441,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "",
-  "hex": "#1c2347"
+  "hex": "#48679d"
  },
  {
   "code": "69.020",
@@ -6472,7 +6449,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "",
-  "hex": "#1b245c"
+  "hex": "#1a6eb4"
  },
  {
   "code": "69.021",
@@ -6480,7 +6457,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "",
-  "hex": "#20313f"
+  "hex": "#425b7a"
  },
  {
   "code": "69.022",
@@ -6488,7 +6465,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "",
-  "hex": "#121c1c"
+  "hex": "#44494f"
  },
  {
   "code": "69.023",
@@ -6496,7 +6473,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "",
-  "hex": "#00777b"
+  "hex": "#019ca1"
  },
  {
   "code": "69.024",
@@ -6504,7 +6481,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "",
-  "hex": "#768c89"
+  "hex": "#9fb1b5"
  },
  {
   "code": "69.025",
@@ -6512,7 +6489,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "",
-  "hex": "#b8b8a7"
+  "hex": "#c4cabe"
  },
  {
   "code": "69.026",
@@ -6520,7 +6497,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "",
-  "hex": "#76826a"
+  "hex": "#a4a796"
  },
  {
   "code": "69.027",
@@ -6528,7 +6505,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "",
-  "hex": "#618662"
+  "hex": "#889f82"
  },
  {
   "code": "69.028",
@@ -6536,7 +6513,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "",
-  "hex": "#50623c"
+  "hex": "#647048"
  },
  {
   "code": "69.029",
@@ -6544,7 +6521,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "",
-  "hex": "#646d57"
+  "hex": "#717538"
  },
  {
   "code": "69.030",
@@ -6552,7 +6529,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "",
-  "hex": "#353525"
+  "hex": "#565749"
  },
  {
   "code": "69.031",
@@ -6560,7 +6537,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "",
-  "hex": "#908472"
+  "hex": "#b7a074"
  },
  {
   "code": "69.032",
@@ -6568,7 +6545,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "",
-  "hex": "#ae7020"
+  "hex": "#eba231"
  },
  {
   "code": "69.033",
@@ -6576,7 +6553,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "",
-  "hex": "#f5bf57"
+  "hex": "#e4b871"
  },
  {
   "code": "69.034",
@@ -6584,7 +6561,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "",
-  "hex": "#6a4b31"
+  "hex": "#7d6750"
  },
  {
   "code": "69.035",
@@ -6592,7 +6569,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "",
-  "hex": "#2b1e17"
+  "hex": "#4c4744"
  },
  {
   "code": "69.036",
@@ -6600,7 +6577,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "",
-  "hex": "#77817e"
+  "hex": "#959ca6"
  },
  {
   "code": "69.037",
@@ -6608,7 +6585,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "",
-  "hex": "#5c6760"
+  "hex": "#8b97a3"
  },
  {
   "code": "69.038",
@@ -6616,7 +6593,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "",
-  "hex": "#5a5b5b"
+  "hex": "#83838b"
  },
  {
   "code": "69.039",
@@ -6624,7 +6601,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "",
-  "hex": "#50524e"
+  "hex": "#7c7d82"
  },
  {
   "code": "69.040",
@@ -6632,7 +6609,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "",
-  "hex": "#222c2e"
+  "hex": "#565a66"
  },
  {
   "code": "69.041",
@@ -6640,7 +6617,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "",
-  "hex": "#34312f"
+  "hex": "#535554"
  },
  {
   "code": "69.042",
@@ -6656,7 +6633,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "Fluorescent",
-  "hex": "#e0de12"
+  "hex": "#efe63f"
  },
  {
   "code": "69.055",
@@ -6664,7 +6641,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "Fluorescent",
-  "hex": "#e84610"
+  "hex": "#e95d10"
  },
  {
   "code": "69.056",
@@ -6672,7 +6649,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "Fluorescent",
-  "hex": "#e40074"
+  "hex": "#e8418f"
  },
  {
   "code": "69.057",
@@ -6680,7 +6657,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "Fluorescent",
-  "hex": "#27a737"
+  "hex": "#a5ca59"
  },
  {
   "code": "70.640",
@@ -6688,7 +6665,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "Fluorescent",
-  "hex": "#ffffff"
+  "hex": "#f9fbf8"
  },
  {
   "code": "70.641",
@@ -6696,7 +6673,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "Fluorescent",
-  "hex": "#c1c2c2"
+  "hex": "#c6c5ca"
  },
  {
   "code": "70.642",
@@ -6704,7 +6681,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "Fluorescent",
-  "hex": "#020203"
+  "hex": "#020001"
  },
  {
   "code": "70.643",
@@ -6712,7 +6689,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "Fluorescent",
-  "hex": "#f0ebcb"
+  "hex": "#f3efd4"
  },
  {
   "code": "70.644",
@@ -6720,7 +6697,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "Fluorescent",
-  "hex": "#c0a478"
+  "hex": "#dac397"
  },
  {
   "code": "69.058",
@@ -6728,8 +6705,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "Metallic",
-  "hex": "#b1b0b0",
-  "degrade": true
+  "hex": "#666865"
  },
  {
   "code": "69.059",
@@ -6737,8 +6713,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "Metallic",
-  "hex": "#e7d4ad",
-  "degrade": true
+  "hex": "#ac8327"
  },
  {
   "code": "69.060",
@@ -6746,8 +6721,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "Metallic",
-  "hex": "#d9cbb0",
-  "degrade": true
+  "hex": "#9b854b"
  },
  {
   "code": "69.061",
@@ -6755,8 +6729,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "Metallic",
-  "hex": "#d8bba8",
-  "degrade": true
+  "hex": "#9e6752"
  },
  {
   "code": "69.062",
@@ -6764,8 +6737,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "Metallic",
-  "hex": "#d0c1a4",
-  "degrade": true
+  "hex": "#7d6b43"
  },
  {
   "code": "69.063",
@@ -6773,8 +6745,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "Metallic",
-  "hex": "#ccc8c6",
-  "degrade": true
+  "hex": "#8d8b8c"
  },
  {
   "code": "69.064",
@@ -6782,8 +6753,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "Metallic",
-  "hex": "#dedee0",
-  "degrade": true
+  "hex": "#a5a8ad"
  },
  {
   "code": "69.065",
@@ -6791,8 +6761,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "Metallic",
-  "hex": "#bdbbbc",
-  "degrade": true
+  "hex": "#747273"
  },
  {
   "code": "69.066",
@@ -6800,8 +6769,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "Metallic",
-  "hex": "#e4bcb5",
-  "degrade": true
+  "hex": "#b95668"
  },
  {
   "code": "69.067",
@@ -6809,8 +6777,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "Metallic",
-  "hex": "#a9adbb",
-  "degrade": true
+  "hex": "#456385"
  },
  {
   "code": "69.068",
@@ -6818,8 +6785,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "Metallic",
-  "hex": "#b8d5c3",
-  "degrade": true
+  "hex": "#199384"
  },
  {
   "code": "69.505",
@@ -6827,7 +6793,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "Weathering",
-  "hex": "#eb7717"
+  "hex": "#ec7717"
  },
  {
   "code": "69.507",
@@ -6867,7 +6833,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "Weathering",
-  "hex": "#d8bd80"
+  "hex": "#d7bd80"
  },
  {
   "code": "69.813",
@@ -6875,7 +6841,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "Weathering",
-  "hex": "#755419"
+  "hex": "#745419"
  },
  {
   "code": "69.814",
@@ -6883,7 +6849,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "Weathering",
-  "hex": "#a06314"
+  "hex": "#a06313"
  },
  {
   "code": "69.817",
@@ -6891,7 +6857,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "Weathering",
-  "hex": "#1a1d1f"
+  "hex": "#191d20"
  },
  {
   "code": "69.818",
@@ -6899,7 +6865,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "Weathering",
-  "hex": "#60361d"
+  "hex": "#61371e"
  },
  {
   "code": "69.821",
@@ -6907,7 +6873,7 @@
   "nombre": "",
   "line": "Mecha Color",
   "series": "Weathering",
-  "hex": "#6a3329"
+  "hex": "#693327"
  },
  {
   "code": "62.001",

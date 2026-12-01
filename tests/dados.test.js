@@ -103,7 +103,21 @@ test('Vallejo: registros completos, códigos únicos e linhas esperadas', () => 
   const white = cores.find((c) => c.code === '70.951');
   assert.equal(white.hex, '#ffffff');
   assert.ok(!white.degrade);
-  assert.ok(cores.find((c) => c.code === '70.997').degrade, 'Silver (metálico) deve ser degradê');
+  // metálicas: no site, a da Model Color tem amostra chapada (a cor de base); as True Metallic Metal são degradê
+  const silver = cores.find((c) => c.code === '70.997');
+  assert.equal(silver.series, 'Metallic');
+  assert.ok(cores.filter((c) => c.line === 'True Metallic Metal').filter((c) => c.degrade).length >= 70);
+});
+
+test('Vallejo: cores do site oficial (Mecha Color clareada, metálicas na cor de base)', () => {
+  const cores = JSON.parse(readFileSync(fileURLToPath(new URL('../dados/vallejo-cores.json', import.meta.url)), 'utf8'));
+  const por = Object.fromEntries(cores.map((c) => [c.code, c]));
+  // antes vinham do PDF, onde a seção Mecha saiu escurecida e as metálicas em degradê claro
+  assert.equal(por['69.020'].hex, '#1a6eb4'); // Mecha Electric Blue
+  assert.equal(por['69.039'].hex, '#7c7d82'); // Mecha Grey Z
+  assert.equal(por['70.863'].hex, '#342b2e'); // Model Color Gunmetal
+  // linhas comuns quase não mudam
+  assert.equal(por['70.951'].hex, '#ffffff');
 });
 
 test('buildCatalogs inclui Vallejo e catalogLines lista as linhas', async () => {
@@ -121,7 +135,7 @@ test('buildCatalogs inclui Vallejo e catalogLines lista as linhas', async () => 
     am: ler('ammo-cores.json'),
     sc: ler('scale75-cores.json'),
     tc: ler('tomcolors-cores.json'),
-    px: ler('phoenix-cores.json'), tl: ler('talento-cores.json'), al: ler('acrilex-linhas-cores.json'), ar: ler('artesania-cores.json'), oc: ler('occre-cores.json'), cx: ler('createx-cores.json'),
+    px: ler('phoenix-cores.json'), tl: ler('talento-cores.json'), al: ler('acrilex-linhas-cores.json'), ar: ler('artesania-cores.json'), oc: ler('occre-cores.json'), cx: ler('createx-cores.json'), kl: ler('kaleido-cores.json'),
   });
   assert.equal(cat.vallejo.length, ler('vallejo-cores.json').length);
   assert.deepEqual(catalogLines(cat.vallejo).slice(0, 2), ['Model Color', 'Liquid Metal']);

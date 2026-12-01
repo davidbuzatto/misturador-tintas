@@ -63,6 +63,10 @@ export const INGREDIENT_SETS = [
   { id: 'artesania', marca: 'Artesanía Latina', rotulo: 'Acrylic', quimica: 'acrilica', tab: 'artesania' },
   // Createx: sem conjunto de mistura. As amostras da marca são aproximadas (degradê digital que não bate com os frascos;
   // gota renderizada nas Wicked), então a marca fica só no catálogo e nas cores-alvo.
+  // Kaleido: a linha básica (Primary, brilhante e fosca) e a combinação com Mecha e Auto (mesma tinta acrílica base água).
+  // Metálicas, perolizadas (Auto K3xx), translúcidas e Metal ficam só no catálogo.
+  { id: 'kaleido-primary', marca: 'Kaleido', rotulo: 'Primary', quimica: 'acrilica', tab: 'kaleido', line: 'Primary' },
+  { id: 'kaleido-todas', marca: 'Kaleido', rotulo: 'Primary + Mecha + Auto', quimica: 'acrilica', tab: 'kaleido', line: ['Primary', 'Mecha', 'Auto'] },
   { id: 'occre', marca: 'OcCre', rotulo: 'Acrylic', quimica: 'acrilica', tab: 'occre' },
   // Talento: a Acrylic Color (cores de modelismo, sem branco nem primárias foscos), a Artes (branco, preto e primárias) e a
   // Game (cores saturadas, acetinadas) são a mesma tinta acrílica base água, então formam uma linha só. Metálicas, Clear,

@@ -55,6 +55,7 @@ const ARQUIVOS = [
   'dados/createx-cores.json',
   'dados/fs595-cores.json',
   'dados/humbrol-cores.json',
+  'dados/kaleido-cores.json',
   'dados/mrcolor-cores.json',
   'dados/occre-cores.json',
   'dados/phoenix-cores.json',

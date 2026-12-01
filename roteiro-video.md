@@ -1,0 +1,149 @@
+# Roteiro do vídeo: Misturador de Tintas
+
+Vídeo de apresentação completa, de cerca de 15 minutos. Cada bloco traz **o que mostrar na tela** e uma **fala sugerida**
+(é só um ponto de partida; fale do seu jeito). Os tempos são aproximados.
+
+**Antes de gravar**
+- Abra o app numa janela limpa: use "Restaurar configurações" no topo, para começar como um usuário novo.
+- Deixe à mão uma foto de um modelo real, ou de uma pintura de referência, para usar com o conta-gotas no bloco 3.
+- Se for mostrar o celular no bloco 9, já tenha o app instalado nele.
+- Use o tema claro ou o escuro do sistema; o app acompanha. Se quiser, mostre os dois rapidamente no fim.
+
+---
+
+## 1. Abertura (0:00–1:00)
+
+**Mostrar:** a página inteira, rolando devagar pelos cinco cards.
+
+**Fala:** "Este é o Misturador de Tintas, uma ferramenta gratuita para plastimodelismo. Você escolhe a linha de tintas que
+tem, a cor que quer alcançar, e o app calcula a mistura. A diferença para uma simples média de cores é que a tinta é
+tratada como pigmento: o app usa um modelo de mistura espectral, o de Kubelka-Munk, que se comporta como tinta na
+bancada, e não como luz na tela. São 18 catálogos de marcas, mais de 5.000 cores, em português e em inglês, e funciona
+no navegador ou instalado no celular. Vou mostrar tudo, do começo ao fim."
+
+## 2. Card 1: a linha de tintas que você tem (1:00–3:30)
+
+**Mostrar:**
+1. O seletor **Tintas**: abra a lista e mostre as marcas. Destaque os conjuntos combinados (por exemplo, "Acrilex Fosca
+   + Brilhante + Chalk", "Tom Colors Acrylic Colors + UP", "Kaleido Primary + Mecha + Auto").
+2. O texto ao lado ("95 tintas · acrílica · N ocultas") e o que são as ocultas: metálicas, translúcidas e cores
+   aproximadas não entram na mistura.
+3. **+ Adicionar tinta**: a janela com a grade, a busca e o filtro **Só as que tenho**.
+4. O botão **?** da janela e a marcação **"tenho"**: botão direito (ou toque longo no celular) deixa a borda verde.
+   Mostre **Marcar as visíveis** depois de filtrar pela busca.
+5. Adicione duas ou três tintas e mostre os controles: o **controle deslizante**, o número da proporção, a **Força** de
+   tingimento e o **×** para remover.
+6. **Total** em ml: os mililitros de cada tinta embaixo do campo. **Normalizar 100%** e **Limpar**.
+7. Abra **Modelo de mistura e força de tingimento** e mostre as opções (pigmento com espalhamento estimado ou igual,
+   RGB linear, RGB direto), dizendo que o padrão é o mais realista.
+
+**Fala:** "Primeiro, a linha de tintas que você tem. Cada receita usa uma linha só, porque tintas de químicas
+diferentes não se misturam na bancada; mas quando duas linhas são compatíveis, como a fosca e a brilhante da Acrilex,
+existe um conjunto combinado. Marque as tintas que você tem com o botão direito: elas ganham a borda verde, e essa
+marca vale no app inteiro. A força de tingimento serve para tintas mais pigmentadas, que dominam a mistura com pouca
+quantidade."
+
+## 3. Card 2: a cor-alvo (3:30–6:00)
+
+**Mostrar:**
+1. As abas por marca e o seletor de **linha** (por exemplo, Vallejo: Model Color, Model Air, Mecha…).
+2. A **busca** por código ou nome (digite "XF-18" na Tamiya, por exemplo).
+3. **Mostrar acabamento**: as etiquetas Fosca, Brilhante, Metálica etc. As metálicas têm a amostra com brilho, e as
+   cores aproximadas aparecem com "≈ aprox." (passe o mouse para ver o motivo).
+4. FS 595 e RAL: são cartelas de norma, úteis como alvo para cores militares e industriais.
+5. O **?** do card e a marcação "tenho" direto nas cores-alvo, com a borda verde.
+6. A aba **Livre**: o quadrado de saturação e brilho, a barra de matiz, os campos **hex** e **R G B**, e o
+   **Conta-gotas** pegando uma cor da foto de referência.
+
+**Fala:** "No card 2 você escolhe a cor que quer reproduzir, em qualquer catálogo, de qualquer marca, inclusive normas
+como FS 595 e RAL. Se a cor que você quer não está em catálogo nenhum, use a cor livre: dá para escolher no quadrado,
+digitar o código hex ou os valores RGB, ou, no Chrome e no Edge do computador, pegar a cor de uma foto com o
+conta-gotas."
+
+## 4. Card 3: o resultado e a sugestão automática (6:00–8:30)
+
+**Mostrar:**
+1. As amostras grandes **Alvo** e **Mistura**, lado a lado, e o **ΔE00** com a escala (abaixo de 1 é imperceptível;
+   até 2, só se nota lado a lado).
+2. **Sugerir mistura automática**: o número máximo de tintas (**Até 3 tintas**), o filtro **Só as que tenho**, e a
+   lista de receitas da mais próxima para a mais distante.
+3. **Usar** numa receita: as tintas e as proporções entram no card 1.
+4. Ajuste fino: mexa num controle e veja o ΔE mudar.
+5. O aviso sobre tinta úmida e acabamento.
+
+**Fala:** "O card 3 compara o alvo com a mistura calculada. O ΔE00 é a medida de diferença de cor usada na
+indústria: quanto menor, mais parecido. Não sabe por onde começar? Sugerir mistura automática testa as combinações e
+mostra as melhores; marque 'só as que tenho' para usar apenas o que está na sua bancada."
+
+## 5. Card 4: equivalentes em outras marcas (8:30–9:30)
+
+**Mostrar:**
+1. A lista de tintas prontas mais parecidas, por marca, com o ΔE de cada uma.
+2. O seletor **A partir da** cor-alvo ou da mistura calculada.
+3. Os selos AMMO e AK, de equivalência declarada pelo fabricante.
+4. Clique numa cor para usá-la como alvo.
+
+**Fala:** "Às vezes não vale a pena misturar: pode existir uma tinta pronta, de outra marca, muito parecida. O card 4
+mostra as mais próximas em cada marca, e os selos indicam quando o próprio fabricante declara a equivalência."
+
+## 6. Card 5: receitas salvas e backup (9:30–11:00)
+
+**Mostrar:**
+1. **Salvar receita** no card 3, e a receita aparecendo no card 5.
+2. **Cor obtida**: registre a cor que saiu na bancada e mostre o erro real do modelo. Anotação, **Carregar** e
+   **Excluir**.
+3. **Exportar backup** e **Importar backup**: as receitas e as tintas marcadas como "tenho" vão juntas; ao importar,
+   as bordas verdes aparecem na hora.
+
+**Fala:** "Depois de misturar de verdade, registre a cor que você obteve: o app mostra o erro real e ajuda a calibrar
+a força das tintas. Tudo fica guardado só no seu navegador; use o backup para levar suas receitas e suas tintas para
+outro aparelho."
+
+## 7. Catálogos completos (11:00–12:30)
+
+**Mostrar:**
+1. O botão **Catálogos completos**, no topo.
+2. Os filtros por marca, linha e acabamento, e a busca.
+3. Clique numa tinta: o painel de detalhes, com acabamento, as **parecidas em outras marcas** e o botão
+   **Marcar "tenho esta tinta"**.
+4. Clique numa parecida para ir até ela (consulta encadeada).
+
+**Fala:** "Os catálogos completos servem para consulta: todas as tintas de cada marca, inclusive metálicas,
+transparentes e efeitos que não entram nas misturas. Clicando numa tinta, você vê as parecidas em outras marcas e
+pode navegar de uma para outra. Dá para marcar daqui também as tintas que você tem."
+
+## 8. Passo a passo e exemplo automático (12:30–13:15)
+
+**Mostrar:** abra **Como usar, passo a passo** e clique em **Fazer o exemplo para mim** (Tamiya XF-18 Medium Blue com a
+Acrilex).
+
+**Fala:** "Se for a primeira vez, abra o passo a passo: o botão 'Fazer o exemplo para mim' executa tudo sozinho, para
+você ver o fluxo completo."
+
+## 9. Idioma, instalação no celular e dados (13:15–14:30)
+
+**Mostrar:**
+1. O seletor **Idioma** (português e inglês).
+2. No celular: instalar pelo menu do navegador ("Adicionar à tela inicial" ou "Instalar app"), o ícone "Misturador
+   de Tintas", e o app funcionando sem internet depois da primeira visita.
+3. O toque longo marcando "tenho" no celular.
+4. **Restaurar configurações**, no topo (apaga tudo o que o app guardou; lembre de exportar o backup antes).
+
+**Fala:** "O app pode ser instalado no celular como um aplicativo: fica com ícone próprio e funciona até sem internet.
+Seus dados ficam só no aparelho; nada é enviado a servidor algum."
+
+## 10. Encerramento (14:30–15:00)
+
+**Mostrar:** a seção **Sobre** e o link do repositório.
+
+**Fala:** "Um lembrete importante: as cores dos catálogos são aproximações de tela, e cada aparelho mostra as cores de
+um jeito. Trate o resultado como ponto de partida e teste sempre antes de pintar. O código é aberto, e sugestões e
+correções de cores são muito bem-vindas. Bons modelos!"
+
+---
+
+**Ideias de cortes curtos para redes sociais**
+- A cor livre com o conta-gotas pegando a cor de uma foto (30 s).
+- A sugestão automática encontrando uma receita com ΔE abaixo de 1 (30 s).
+- Marcar as tintas que você tem e filtrar "só as que tenho" (30 s).
+- Instalar no celular e usar sem internet (30 s).

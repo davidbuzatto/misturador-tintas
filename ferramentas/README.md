@@ -7,7 +7,8 @@ necessários para usar o aplicativo**: os JSONs já estão no repositório. Serv
 |---|---|---|---|
 | `extrair-fs595.mjs` | site <https://ams-std-595-color.com/> | rede | `dados/fs595-cores.json` |
 | `extrair-ral.mjs` | 9 páginas de <https://www.ralcolorchart.com/ral-classic/> | rede | `dados/ral-cores.json` |
-| `extrair-vallejo.mjs "arquivo.pdf"` | *Catalogue 2026* (PDF) | poppler | `dados/vallejo-cores.json` |
+| `extrair-vallejo.mjs "arquivo.pdf"` | *Catalogue 2026* (PDF) | poppler | `dados/vallejo-cores.json` (lista, nomes e séries) |
+| `extrair-vallejo-site.py` | site oficial da Vallejo (API da loja e a primeira imagem de cada tinta) | Python com Pillow | atualiza as cores de `dados/vallejo-cores.json` (rodar depois do anterior) |
 | `extrair-mrcolor.mjs "arquivo.pdf"` | *Mr.Hobby Catalogue 2024-2025* (PDF) | poppler | `dados/mrcolor-cores.json` |
 | `extrair-ak.mjs "arquivo.pdf"` | catálogo AK Real Colors (PDF) | poppler | `dados/ak-cores.json` |
 | `extrair-ammo.mjs "arquivo.pdf"` | *AMMO Catalogue 2024* (PDF) | poppler | `dados/ammo-cores.json` |
@@ -17,6 +18,7 @@ necessários para usar o aplicativo**: os JSONs já estão no repositório. Serv
 | `extrair-acrilex-linhas.py` | Catálogo Manualidades 2025 da Acrilex (PDF), mais `acrilex-nomes.json` (códigos e nomes das linhas Brilhante, Neon, Metal Colors, Chalk e Acrylic Colors) | Python com pdfplumber, Pillow e `pdftoppm` (poppler) | `dados/acrilex-linhas-cores.json` |
 | `extrair-artesania.py` | loja oficial da Artesanía Latina (primeira imagem de cada tinta), a partir de `artesania-lista.json` | Python com Pillow (baixa as imagens) | `dados/artesania-cores.json` |
 | `extrair-createx.py` | loja oficial da Createx (`products.json` das coleções e as imagens de amostra) | Python com Pillow (baixa as imagens; aceita `--pasta` com os JSON já baixados) | `dados/createx-cores.json` |
+| `extrair-kaleido.py` | loja oficial da Gaahleri (`products.json` da coleção de 20 ml e a primeira imagem de cada tinta) | Python com Pillow | `dados/kaleido-cores.json` |
 | `extrair-occre.py` | loja oficial da OcCre (`products.json` da coleção e a primeira imagem de cada tinta); a lista de tintas segue a tabela de referências da marca | Python com Pillow (baixa as imagens; aceita `--produtos` com o JSON já baixado) | `dados/occre-cores.json` |
 | `extrair-talento.py` | catálogo de modelismo em PDF da Talento (V23-4), mais `talento-nomes.json` | Python com pdfplumber, Pillow e `pdftoppm` (poppler) | `dados/talento-cores.json` |
 | `extrair-phoenix.mjs` | site da loja <https://phoenix-special-colors.com.br/products> | rede (Node puro) | `dados/phoenix-cores.json` |

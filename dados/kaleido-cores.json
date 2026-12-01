@@ -1,0 +1,1229 @@
+[
+ {
+  "code": "K001",
+  "name": "White",
+  "line": "Primary",
+  "hex": "#ffffff",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K002",
+  "name": "Black",
+  "line": "Primary",
+  "hex": "#000000",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K003",
+  "name": "Red",
+  "line": "Primary",
+  "hex": "#ad0101",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K004",
+  "name": "Orange",
+  "line": "Primary",
+  "hex": "#ff6501",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K005",
+  "name": "Yellow",
+  "line": "Primary",
+  "hex": "#ffdb34",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K006",
+  "name": "Green",
+  "line": "Primary",
+  "hex": "#013300",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K007",
+  "name": "Blue",
+  "line": "Primary",
+  "hex": "#000070",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K008",
+  "name": "Purple",
+  "line": "Primary",
+  "hex": "#682abd",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K009",
+  "name": "Off White",
+  "line": "Primary",
+  "hex": "#f7f3ea",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K010",
+  "name": "Gray",
+  "line": "Primary",
+  "hex": "#808080",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K011",
+  "name": "Shine Red",
+  "line": "Primary",
+  "hex": "#e02e2c",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K012",
+  "name": "Orange Yellow",
+  "line": "Primary",
+  "hex": "#de7f2f",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K013",
+  "name": "Emerald Green",
+  "line": "Primary",
+  "hex": "#00a874",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K014",
+  "name": "Cobalt Blue",
+  "line": "Primary",
+  "hex": "#2d2683",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K015",
+  "name": "Violet",
+  "line": "Primary",
+  "hex": "#6878b4",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K016",
+  "name": "Pink",
+  "line": "Primary",
+  "hex": "#de7d9c",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K017",
+  "name": "Russet",
+  "line": "Primary",
+  "hex": "#881518",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K018",
+  "name": "Brown",
+  "line": "Primary",
+  "hex": "#783031",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K019",
+  "name": "Salmon Pink",
+  "line": "Primary",
+  "hex": "#e33f3e",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K020",
+  "name": "Cream Yellow",
+  "line": "Primary",
+  "hex": "#deb865",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K021",
+  "name": "Lime Green",
+  "line": "Primary",
+  "hex": "#91b671",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K022",
+  "name": "Dark Green",
+  "line": "Primary",
+  "hex": "#364639",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K023",
+  "name": "Sky Blue",
+  "line": "Primary",
+  "hex": "#008cd7",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K024",
+  "name": "Blue Gray",
+  "line": "Primary",
+  "hex": "#4a5760",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K025",
+  "name": "Purple Red",
+  "line": "Primary",
+  "hex": "#9c2336",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K026",
+  "name": "Magenta",
+  "line": "Primary",
+  "hex": "#e5007e",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K027",
+  "name": "Ocher",
+  "line": "Primary",
+  "hex": "#e47033",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K028",
+  "name": "Ivory",
+  "line": "Primary",
+  "hex": "#eae9cb",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K029",
+  "name": "Yellow Green",
+  "line": "Primary",
+  "hex": "#6ec856",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K030",
+  "name": "Teal",
+  "line": "Primary",
+  "hex": "#54cee6",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K031",
+  "name": "Ultramarine",
+  "line": "Primary",
+  "hex": "#18569f",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K032",
+  "name": "Cobalt Violet",
+  "line": "Primary",
+  "hex": "#325fb4",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K033",
+  "name": "Flesh",
+  "line": "Primary",
+  "hex": "#e0d4c4",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K034",
+  "name": "Flesh White",
+  "line": "Primary",
+  "hex": "#e8e9e3",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K035",
+  "name": "Flesh Pink",
+  "line": "Primary",
+  "hex": "#f2d5c5",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K036",
+  "name": "Flesh Orange",
+  "line": "Primary",
+  "hex": "#f6dab5",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K037",
+  "name": "Matt White",
+  "line": "Primary",
+  "hex": "#e9e9e9",
+  "finish": "Matte"
+ },
+ {
+  "code": "K038",
+  "name": "Matt Black",
+  "line": "Primary",
+  "hex": "#040000",
+  "finish": "Matte"
+ },
+ {
+  "code": "K039",
+  "name": "Matt Red",
+  "line": "Primary",
+  "hex": "#d90a14",
+  "finish": "Matte"
+ },
+ {
+  "code": "K040",
+  "name": "Matt Orange",
+  "line": "Primary",
+  "hex": "#e76d2c",
+  "finish": "Matte"
+ },
+ {
+  "code": "K041",
+  "name": "Matt Yellow",
+  "line": "Primary",
+  "hex": "#ffd507",
+  "finish": "Matte"
+ },
+ {
+  "code": "K042",
+  "name": "Matt Green",
+  "line": "Primary",
+  "hex": "#2d7752",
+  "finish": "Matte"
+ },
+ {
+  "code": "K043",
+  "name": "Matt Blue",
+  "line": "Primary",
+  "hex": "#0062bb",
+  "finish": "Matte"
+ },
+ {
+  "code": "K044",
+  "name": "Matt Purple",
+  "line": "Primary",
+  "hex": "#6952a4",
+  "finish": "Matte"
+ },
+ {
+  "code": "K045",
+  "name": "Buff",
+  "line": "Primary",
+  "hex": "#ecd2b1",
+  "finish": "Matte"
+ },
+ {
+  "code": "K046",
+  "name": "Wood",
+  "line": "Primary",
+  "hex": "#ecd2b1",
+  "finish": "Matte"
+ },
+ {
+  "code": "K047",
+  "name": "Wood Brown",
+  "line": "Primary",
+  "hex": "#b79069",
+  "finish": "Matte"
+ },
+ {
+  "code": "K048",
+  "name": "Rubber Black",
+  "line": "Primary",
+  "hex": "#5a6c70",
+  "finish": "Matte"
+ },
+ {
+  "code": "K101",
+  "name": "Cool White",
+  "line": "Mecha",
+  "hex": "#f2f7fb",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K102",
+  "name": "Bright Red",
+  "line": "Mecha",
+  "hex": "#d90504",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K103",
+  "name": "Bright Yellow",
+  "line": "Mecha",
+  "hex": "#fde054",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K104",
+  "name": "Bright Blue",
+  "line": "Mecha",
+  "hex": "#0b43d8",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K105",
+  "name": "Olive Green",
+  "line": "Mecha",
+  "hex": "#90b08b",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K106",
+  "name": "Deep Olive Green",
+  "line": "Mecha",
+  "hex": "#426a4f",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K107",
+  "name": "Hibiscus Purple",
+  "line": "Mecha",
+  "hex": "#a688bc",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K108",
+  "name": "Titanium Slate",
+  "line": "Mecha",
+  "hex": "#585b6a",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K109",
+  "name": "Phantom Gray",
+  "line": "Mecha",
+  "hex": "#404040",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K110",
+  "name": "Forge Red",
+  "line": "Mecha",
+  "hex": "#d30f01",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K111",
+  "name": "Rose Taupe",
+  "line": "Mecha",
+  "hex": "#de6c6b",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K112",
+  "name": "Chestnut Red",
+  "line": "Mecha",
+  "hex": "#781a2c",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K113",
+  "name": "Azure blue",
+  "line": "Mecha",
+  "hex": "#4e87e1",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K114",
+  "name": "Dark Azure",
+  "line": "Mecha",
+  "hex": "#114fa6",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K115",
+  "name": "Space Blue",
+  "line": "Mecha",
+  "hex": "#1a213e",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K116",
+  "name": "Dark Space Blue",
+  "line": "Mecha",
+  "hex": "#4b4e5d",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K117",
+  "name": "Freedom Blue",
+  "line": "Mecha",
+  "hex": "#1659ca",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K118",
+  "name": "Desert Rose",
+  "line": "Mecha",
+  "hex": "#c78090",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K119",
+  "name": "Armor White",
+  "line": "Mecha",
+  "hex": "#f2f2f2",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K120",
+  "name": "Armor Gray",
+  "line": "Mecha",
+  "hex": "#cecdd2",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K121",
+  "name": "Armor Carbon",
+  "line": "Mecha",
+  "hex": "#242424",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K122",
+  "name": "Dark Coral",
+  "line": "Mecha",
+  "hex": "#d6113f",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K123",
+  "name": "Sunset Orange",
+  "line": "Mecha",
+  "hex": "#feb83e",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K124",
+  "name": "Artillery Green",
+  "line": "Mecha",
+  "hex": "#326031",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K125",
+  "name": "Vanguard White",
+  "line": "Mecha",
+  "hex": "#d4dfe1",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K126",
+  "name": "Vanguard Red",
+  "line": "Mecha",
+  "hex": "#a13c40",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K127",
+  "name": "Vanguard Yellow",
+  "line": "Mecha",
+  "hex": "#d99157",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K128",
+  "name": "Vanguard Blue",
+  "line": "Mecha",
+  "hex": "#4d7692",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K129",
+  "name": "Vanguard Dark Grey",
+  "line": "Mecha",
+  "hex": "#4d4c51",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K130",
+  "name": "Aerial Core White",
+  "line": "Mecha",
+  "hex": "#d9dde0",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K131",
+  "name": "Specter Magenta",
+  "line": "Mecha",
+  "hex": "#c55a84",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K132",
+  "name": "Aerial Control Blue",
+  "line": "Mecha",
+  "hex": "#5892d2",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K133",
+  "name": "Aerial Frame Grey",
+  "line": "Mecha",
+  "hex": "#5e6166",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K134",
+  "name": "Specter Ash Grey",
+  "line": "Mecha",
+  "hex": "#696c7b",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K135",
+  "name": "Bio Signal Purple",
+  "line": "Mecha",
+  "hex": "#8c7aae",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K136",
+  "name": "Bio Signal Yellow",
+  "line": "Mecha",
+  "hex": "#f29b4b",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K137",
+  "name": "Bio Signal Green",
+  "line": "Mecha",
+  "hex": "#60a757",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K138",
+  "name": "Strike Red",
+  "line": "Mecha",
+  "hex": "#90627c",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K139",
+  "name": "Fighter Blue",
+  "line": "Mecha",
+  "hex": "#4460b3",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K140",
+  "name": "Fighter Blue Grey",
+  "line": "Mecha",
+  "hex": "#54607a",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K141",
+  "name": "Fighter Light Green",
+  "line": "Mecha",
+  "hex": "#63bcb8",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K142",
+  "name": "Fighter Green",
+  "line": "Mecha",
+  "hex": "#379aa0",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K143",
+  "name": "Justice Variant Pink",
+  "line": "Mecha",
+  "hex": "#c3495e",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K144",
+  "name": "Core Pink",
+  "line": "Mecha",
+  "hex": "#d2c1d1",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K145",
+  "name": "Storm Blue",
+  "line": "Mecha",
+  "hex": "#5987c2",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K146",
+  "name": "Blade Blue",
+  "line": "Mecha",
+  "hex": "#84a6d4",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K147",
+  "name": "Strike Green",
+  "line": "Mecha",
+  "hex": "#606859",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K148",
+  "name": "Ultimate Navy",
+  "line": "Mecha",
+  "hex": "#3a3f43",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K201",
+  "name": "Italian Racing Red",
+  "line": "Auto",
+  "hex": "#cc0001",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K202",
+  "name": "Flame Orange",
+  "line": "Auto",
+  "hex": "#c95500",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K203",
+  "name": "Modena Yellow",
+  "line": "Auto",
+  "hex": "#feb72b",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K204",
+  "name": "Mint Green",
+  "line": "Auto",
+  "hex": "#76ceb5",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K205",
+  "name": "Racing Emerald",
+  "line": "Auto",
+  "hex": "#015249",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K206",
+  "name": "Baby Blue",
+  "line": "Auto",
+  "hex": "#b2cee6",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K207",
+  "name": "Scotia Blue",
+  "line": "Auto",
+  "hex": "#00375e",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K208",
+  "name": "Track Gray",
+  "line": "Auto",
+  "hex": "#818181",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K209",
+  "name": "Ruby Star Red",
+  "line": "Auto",
+  "hex": "#8f2846",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K210",
+  "name": "Signal Yellow",
+  "line": "Auto",
+  "hex": "#dd9d31",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K211",
+  "name": "Acid Green",
+  "line": "Auto",
+  "hex": "#d0d533",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K212",
+  "name": "Abu Dhabi Blue",
+  "line": "Auto",
+  "hex": "#607a9f",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K213",
+  "name": "Racing Deep Emerald",
+  "line": "Auto",
+  "hex": "#435b67",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K214",
+  "name": "Stealth Grey",
+  "line": "Auto",
+  "hex": "#557397",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K215",
+  "name": "Oxide Blood Red",
+  "line": "Auto",
+  "hex": "#7a343f",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K216",
+  "name": "Heritage Orange",
+  "line": "Auto",
+  "hex": "#ee741f",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K217",
+  "name": "Classic Sand Beige",
+  "line": "Auto",
+  "hex": "#e7a865",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K218",
+  "name": "Ivory Cream",
+  "line": "Auto",
+  "hex": "#d3c7ad",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K219",
+  "name": "Mist Blue Grey",
+  "line": "Auto",
+  "hex": "#c2cece",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K220",
+  "name": "Leather Brown",
+  "line": "Auto",
+  "hex": "#c8a77a",
+  "finish": "Gloss"
+ },
+ {
+  "code": "K301",
+  "name": "Diamond White",
+  "line": "Auto",
+  "hex": "#f7f7f7",
+  "finish": "Metallic",
+  "degrade": true
+ },
+ {
+  "code": "K302",
+  "name": "Cosmic Black",
+  "line": "Auto",
+  "hex": "#3b4041",
+  "finish": "Metallic",
+  "degrade": true
+ },
+ {
+  "code": "K303",
+  "name": "Metallic Racing red",
+  "line": "Auto",
+  "hex": "#ba4741",
+  "finish": "Metallic",
+  "degrade": true
+ },
+ {
+  "code": "K304",
+  "name": "Magma Orange",
+  "line": "Auto",
+  "hex": "#a93422",
+  "finish": "Metallic",
+  "degrade": true
+ },
+ {
+  "code": "K305",
+  "name": "Lustrous Orange",
+  "line": "Auto",
+  "hex": "#c86325",
+  "finish": "Metallic",
+  "degrade": true
+ },
+ {
+  "code": "K306",
+  "name": "Verde Green",
+  "line": "Auto",
+  "hex": "#84a029",
+  "finish": "Metallic",
+  "degrade": true
+ },
+ {
+  "code": "K307",
+  "name": "Turquoise",
+  "line": "Auto",
+  "hex": "#08664b",
+  "finish": "Metallic",
+  "degrade": true
+ },
+ {
+  "code": "K308",
+  "name": "Metallic Oak Green",
+  "line": "Auto",
+  "hex": "#656e59",
+  "finish": "Metallic",
+  "degrade": true
+ },
+ {
+  "code": "K309",
+  "name": "Almond Green",
+  "line": "Auto",
+  "hex": "#305647",
+  "finish": "Metallic",
+  "degrade": true
+ },
+ {
+  "code": "K310",
+  "name": "Inferno Green",
+  "line": "Auto",
+  "hex": "#6a8b51",
+  "finish": "Metallic",
+  "degrade": true
+ },
+ {
+  "code": "K311",
+  "name": "Rally Spirit Blue",
+  "line": "Auto",
+  "hex": "#215392",
+  "finish": "Metallic",
+  "degrade": true
+ },
+ {
+  "code": "K312",
+  "name": "Liquid Blue",
+  "line": "Auto",
+  "hex": "#465373",
+  "finish": "Metallic",
+  "degrade": true
+ },
+ {
+  "code": "K313",
+  "name": "Metallic Blue Gray",
+  "line": "Auto",
+  "hex": "#647c8d",
+  "finish": "Metallic",
+  "degrade": true
+ },
+ {
+  "code": "K314",
+  "name": "Metallic Purple Red",
+  "line": "Auto",
+  "hex": "#5a4148",
+  "finish": "Metallic",
+  "degrade": true
+ },
+ {
+  "code": "K315",
+  "name": "Twilight Purple",
+  "line": "Auto",
+  "hex": "#765781",
+  "finish": "Metallic",
+  "degrade": true
+ },
+ {
+  "code": "K316",
+  "name": "Graphite Gray",
+  "line": "Auto",
+  "hex": "#505263",
+  "finish": "Metallic",
+  "degrade": true
+ },
+ {
+  "code": "K317",
+  "name": "Racing White",
+  "line": "Auto",
+  "hex": "#baad92",
+  "finish": "Metallic",
+  "degrade": true
+ },
+ {
+  "code": "K318",
+  "name": "Motor Racing Green",
+  "line": "Auto",
+  "hex": "#5e9444",
+  "finish": "Metallic",
+  "degrade": true
+ },
+ {
+  "code": "K319",
+  "name": "Motor Racing Blue",
+  "line": "Auto",
+  "hex": "#194a72",
+  "finish": "Metallic",
+  "degrade": true
+ },
+ {
+  "code": "K320",
+  "name": "Acapulco Blue",
+  "line": "Auto",
+  "hex": "#6694ac",
+  "finish": "Metallic",
+  "degrade": true
+ },
+ {
+  "code": "K321",
+  "name": "Metallic Speed Gold",
+  "line": "Auto",
+  "hex": "#6e4f30",
+  "finish": "Metallic",
+  "degrade": true
+ },
+ {
+  "code": "K322",
+  "name": "Metallic Coupe Gold",
+  "line": "Auto",
+  "hex": "#8b6a3a",
+  "finish": "Metallic",
+  "degrade": true
+ },
+ {
+  "code": "K323",
+  "name": "Metallic Jade Grey",
+  "line": "Auto",
+  "hex": "#506153",
+  "finish": "Metallic",
+  "degrade": true
+ },
+ {
+  "code": "K324",
+  "name": "Carbon Grey",
+  "line": "Auto",
+  "hex": "#515253",
+  "finish": "Metallic",
+  "degrade": true
+ },
+ {
+  "code": "K325",
+  "name": "Carbon Ceramic Grey",
+  "line": "Auto",
+  "hex": "#3f4649",
+  "finish": "Metallic",
+  "degrade": true
+ },
+ {
+  "code": "K326",
+  "name": "Midnight Purple I",
+  "line": "Auto",
+  "hex": "#804e4b",
+  "finish": "Metallic",
+  "degrade": true
+ },
+ {
+  "code": "K327",
+  "name": "Midnight Purple II",
+  "line": "Auto",
+  "hex": "#462a51",
+  "finish": "Metallic",
+  "degrade": true
+ },
+ {
+  "code": "K328",
+  "name": "Midnight Purple III",
+  "line": "Auto",
+  "hex": "#343268",
+  "finish": "Metallic",
+  "degrade": true
+ },
+ {
+  "code": "KC001",
+  "name": "Translucent White",
+  "line": "Translucent",
+  "hex": "#f3f4f4",
+  "finish": "Clear"
+ },
+ {
+  "code": "KC002",
+  "name": "Translucent Black",
+  "line": "Translucent",
+  "hex": "#c3c3c3",
+  "finish": "Clear",
+  "degrade": true
+ },
+ {
+  "code": "KC003",
+  "name": "Translucent Red",
+  "line": "Translucent",
+  "hex": "#d29385",
+  "finish": "Clear",
+  "degrade": true
+ },
+ {
+  "code": "KC004",
+  "name": "Translucent Orange",
+  "line": "Translucent",
+  "hex": "#e4c5ad",
+  "finish": "Clear",
+  "degrade": true
+ },
+ {
+  "code": "KC005",
+  "name": "Translucent Yellow",
+  "line": "Translucent",
+  "hex": "#f3ecc6",
+  "finish": "Clear",
+  "degrade": true
+ },
+ {
+  "code": "KC006",
+  "name": "Translucent Green",
+  "line": "Translucent",
+  "hex": "#bfcfb7",
+  "finish": "Clear",
+  "degrade": true
+ },
+ {
+  "code": "KC007",
+  "name": "Translucent Teal",
+  "line": "Translucent",
+  "hex": "#c6d0d0",
+  "finish": "Clear",
+  "degrade": true
+ },
+ {
+  "code": "KC008",
+  "name": "Translucent Blue",
+  "line": "Translucent",
+  "hex": "#bec2dc",
+  "finish": "Clear",
+  "degrade": true
+ },
+ {
+  "code": "KC009",
+  "name": "Translucent Purple",
+  "line": "Translucent",
+  "hex": "#bfc1dc",
+  "finish": "Clear",
+  "degrade": true
+ },
+ {
+  "code": "KC010",
+  "name": "Translucent Pink",
+  "line": "Translucent",
+  "hex": "#e8d5d9",
+  "finish": "Clear",
+  "degrade": true
+ },
+ {
+  "code": "KC011",
+  "name": "Translucent Brown",
+  "line": "Translucent",
+  "hex": "#baada5",
+  "finish": "Clear",
+  "degrade": true
+ },
+ {
+  "code": "KC012",
+  "name": "Translucent Amber",
+  "line": "Translucent",
+  "hex": "#ded1c0",
+  "finish": "Clear",
+  "degrade": true
+ },
+ {
+  "code": "KM001",
+  "name": "Zirconium Black",
+  "line": "Metal",
+  "hex": "#32373a",
+  "finish": "Metallic",
+  "degrade": true
+ },
+ {
+  "code": "KM002",
+  "name": "Gun Metall",
+  "line": "Metal",
+  "hex": "#7b7a75",
+  "finish": "Metallic",
+  "degrade": true
+ },
+ {
+  "code": "KM003",
+  "name": "Tungsten Steel",
+  "line": "Metal",
+  "hex": "#8f908b",
+  "finish": "Metallic",
+  "degrade": true
+ },
+ {
+  "code": "KM004",
+  "name": "Titanium Alloy",
+  "line": "Metal",
+  "hex": "#b3b1ad",
+  "finish": "Metallic",
+  "degrade": true
+ },
+ {
+  "code": "KM005",
+  "name": "Stainless Steel",
+  "line": "Metal",
+  "hex": "#b1b1af",
+  "finish": "Metallic",
+  "degrade": true
+ },
+ {
+  "code": "KM006",
+  "name": "Silver",
+  "line": "Metal",
+  "hex": "#b8b8b8",
+  "finish": "Metallic",
+  "degrade": true
+ },
+ {
+  "code": "KM007",
+  "name": "Aluminium",
+  "line": "Metal",
+  "hex": "#f7f6f7",
+  "finish": "Metallic",
+  "degrade": true
+ },
+ {
+  "code": "KM008",
+  "name": "Red Copper",
+  "line": "Metal",
+  "hex": "#bc8f89",
+  "finish": "Metallic",
+  "degrade": true
+ },
+ {
+  "code": "KM009",
+  "name": "Copper",
+  "line": "Metal",
+  "hex": "#ba963e",
+  "finish": "Metallic",
+  "degrade": true
+ },
+ {
+  "code": "KM010",
+  "name": "Scorched Gold",
+  "line": "Metal",
+  "hex": "#9f8a79",
+  "finish": "Metallic",
+  "degrade": true
+ },
+ {
+  "code": "KM011",
+  "name": "Champagne Gold",
+  "line": "Metal",
+  "hex": "#d2b66f",
+  "finish": "Metallic",
+  "degrade": true
+ },
+ {
+  "code": "KM012",
+  "name": "Flashy Gold",
+  "line": "Metal",
+  "hex": "#e5c24c",
+  "finish": "Metallic",
+  "degrade": true
+ }
+]
