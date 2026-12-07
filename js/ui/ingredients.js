@@ -105,7 +105,9 @@ export function createIngredients(ctx) {
     sel.innerHTML = '';
     let grupo = null;
     let marca = '';
-    ctx.sets.list.forEach((s) => {
+    // marcas em ordem alfabética (a ordem das linhas dentro de cada marca é a de `data/sets.js`)
+    const ordenadas = [...ctx.sets.list].sort((a, b) => a.marca.localeCompare(b.marca, 'pt', { sensitivity: 'base' }));
+    ordenadas.forEach((s) => {
       if (s.marca !== marca) {
         marca = s.marca;
         grupo = document.createElement('optgroup');

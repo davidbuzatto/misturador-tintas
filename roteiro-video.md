@@ -1,19 +1,24 @@
 # Roteiro do vídeo: Misturador de Tintas
 
-Vídeo de apresentação completa, de cerca de 15 minutos. Cada bloco traz **o que mostrar na tela** e uma **fala sugerida**
-(é só um ponto de partida; fale do seu jeito). Os tempos são aproximados.
+Vídeo de apresentação completa, de cerca de 18 minutos, cobrindo o app como está hoje: **sete cards**, catálogos completos,
+projetos, backup e instalação no celular. Cada bloco traz **o que mostrar na tela** e uma **fala sugerida** (é só um ponto
+de partida; fale do seu jeito). Os tempos são aproximados; se quiser um vídeo mais curto, veja as sugestões no fim.
 
 **Antes de gravar**
-- Abra o app numa janela limpa: use "Restaurar configurações" no topo, para começar como um usuário novo.
-- Deixe à mão uma foto de um modelo real, ou de uma pintura de referência, para usar com o conta-gotas no bloco 3.
-- Se for mostrar o celular no bloco 9, já tenha o app instalado nele.
+- Abra o app numa janela limpa: use **Restaurar configurações**, no topo, para começar como um usuário novo.
+- Tenha à mão: uma foto de um modelo real, ou de uma pintura de referência, para o conta-gotas (bloco 3); e um **backup
+  antigo** (por exemplo, o do F-14D) para mostrar a importação (blocos 7 e 8).
+- Se for mostrar o celular (bloco 11), já tenha o app instalado nele.
 - Use o tema claro ou o escuro do sistema; o app acompanha. Se quiser, mostre os dois rapidamente no fim.
+- Para as demonstrações de projetos e de backup, deixe pronto: 2 ou 3 receitas salvas (faça no bloco 4 mesmo) e nenhum
+  projeto criado ainda.
 
 ---
 
 ## 1. Abertura (0:00–1:00)
 
-**Mostrar:** a página inteira, rolando devagar pelos cinco cards.
+**Mostrar:** a página inteira, rolando devagar pelos sete cards: Mistura, Cor-alvo, Resultado, Equivalentes, Receitas salvas,
+Projetos e Backup.
 
 **Fala:** "Este é o Misturador de Tintas, uma ferramenta gratuita para plastimodelismo. Você escolhe a linha de tintas que
 tem, a cor que quer alcançar, e o app calcula a mistura. A diferença para uma simples média de cores é que a tinta é
@@ -29,11 +34,12 @@ no navegador ou instalado no celular. Vou mostrar tudo, do começo ao fim."
 2. O texto ao lado ("95 tintas · acrílica · N ocultas") e o que são as ocultas: metálicas, translúcidas e cores
    aproximadas não entram na mistura.
 3. **+ Adicionar tinta**: a janela com a grade, a busca e o filtro **Só as que tenho**.
-4. O botão **?** da janela e a marcação **"tenho"**: botão direito (ou toque longo no celular) deixa a borda verde.
-   Mostre **Marcar as visíveis** depois de filtrar pela busca.
+4. O botão **?** da janela: a dica de como marcar as tintas. Mostre a marcação **"tenho"** com o botão direito (ou toque
+   longo, no celular): a borda fica verde. Depois, filtre pela busca e use **Marcar as visíveis**.
 5. Adicione duas ou três tintas e mostre os controles: o **controle deslizante**, o número da proporção, a **Força** de
    tingimento e o **×** para remover.
-6. **Total** em ml: os mililitros de cada tinta embaixo do campo. **Normalizar 100%** e **Limpar**.
+6. **Total** em ml: os mililitros de cada tinta aparecem embaixo do campo. **Normalizar 100%** e **Limpar** (que pede
+   confirmação quando há tintas na mistura).
 7. Abra **Modelo de mistura e força de tingimento** e mostre as opções (pigmento com espalhamento estimado ou igual,
    RGB linear, RGB direto), dizendo que o padrão é o mais realista.
 
@@ -51,7 +57,8 @@ quantidade."
 3. **Mostrar acabamento**: as etiquetas Fosca, Brilhante, Metálica etc. As metálicas têm a amostra com brilho, e as
    cores aproximadas aparecem com "≈ aprox." (passe o mouse para ver o motivo).
 4. FS 595 e RAL: são cartelas de norma, úteis como alvo para cores militares e industriais.
-5. O **?** do card e a marcação "tenho" direto nas cores-alvo, com a borda verde.
+5. O **?** do card e a marcação "tenho" direto nas cores-alvo, com a borda verde (nas cartelas FS 595 e RAL não há
+   marca, porque não são tintas que se compram).
 6. A aba **Livre**: o quadrado de saturação e brilho, a barra de matiz, os campos **hex** e **R G B**, e o
    **Conta-gotas** pegando uma cor da foto de referência.
 
@@ -69,80 +76,88 @@ conta-gotas."
    lista de receitas da mais próxima para a mais distante.
 3. **Usar** numa receita: as tintas e as proporções entram no card 1.
 4. Ajuste fino: mexa num controle e veja o ΔE mudar.
-5. O aviso sobre tinta úmida e acabamento.
+5. **Salvar receita** (o app pede um nome): faça isso duas ou três vezes, com cores diferentes; elas vão aparecer no card 5.
+6. O aviso sobre tinta úmida e acabamento.
 
 **Fala:** "O card 3 compara o alvo com a mistura calculada. O ΔE00 é a medida de diferença de cor usada na
 indústria: quanto menor, mais parecido. Não sabe por onde começar? Sugerir mistura automática testa as combinações e
 mostra as melhores; marque 'só as que tenho' para usar apenas o que está na sua bancada."
 
-## 5. Card 4: equivalentes em outras marcas (8:30–9:30)
+## 5. Card 4: equivalentes em outras marcas (8:30–9:45)
 
 **Mostrar:**
 1. A lista de tintas prontas mais parecidas, por marca, com o ΔE de cada uma.
 2. O seletor **A partir da** cor-alvo ou da mistura calculada.
 3. Os selos AMMO e AK, de equivalência declarada pelo fabricante.
 4. Clique numa cor para usá-la como alvo.
+5. **Contraia o card**: o título vira um resumo ("Mais parecida: Tamiya … · ΔE …"), e o app lembra se você deixou aberto
+   ou fechado. Vale para os cards 4, 5 e 6.
 
 **Fala:** "Às vezes não vale a pena misturar: pode existir uma tinta pronta, de outra marca, muito parecida. O card 4
-mostra as mais próximas em cada marca, e os selos indicam quando o próprio fabricante declara a equivalência."
+mostra as mais próximas em cada marca, e os selos indicam quando o próprio fabricante declara a equivalência. Se você não
+precisa dele, é só fechar: o app guarda a sua escolha."
 
-## 6. Card 5: receitas salvas e backup (9:30–11:00)
+## 6. Card 5: receitas salvas (9:45–11:00)
 
 **Mostrar:**
-1. **Salvar receita** no card 3, e a receita aparecendo no card 5.
-2. **Cor obtida**: registre a cor que saiu na bancada e mostre o erro real do modelo. Anotação, **Carregar** e
-   **Excluir**.
-3. Reordenar as receitas salvas com as setas ↑ ↓ ou arrastando pela alça ⠿.
+1. As receitas salvas no bloco 4, aparecendo no card 5.
+2. **Cor obtida**: registre a cor que saiu na bancada e mostre o erro real do modelo. Anotação e **Carregar** (leva a
+   receita de volta para o card 1).
+3. **Reordenar**: as setas ↑ ↓ ou arrastar pela alça ⠿.
+4. **Excluir**: o app pede confirmação antes de apagar.
+5. Contraia o card e mostre o resumo ("3 receitas").
 
 **Fala:** "Depois de misturar de verdade, registre a cor que você obteve: o app mostra o erro real e ajuda a calibrar
-a força das tintas. Tudo fica guardado só no seu navegador; use o backup para levar suas receitas e suas tintas para
-outro aparelho."
+a força das tintas. Você pode reordenar as receitas do jeito que fizer sentido para você, e nada é apagado sem
+confirmação."
 
-## 6b. Card 6: projetos (11:00–12:30)
+## 7. Card 6: projetos (11:00–13:15)
 
 **Mostrar:**
-1. **+ Novo projeto**: o formulário com **nome** (o único campo obrigatório), escala, marca do kit, assunto, datas de início e de fim, e notas.
-   Tente salvar sem nome para mostrar o aviso.
-2. Numa receita salva, **Copiar para…**: escolha o projeto (ou "Novo projeto…"). Mostre que a cópia é independente.
-3. **Salvar receita** com projetos criados: a janelinha que pergunta se a receita deve ser copiada também para um projeto.
-4. **Reordenar** as receitas, nas salvas e no projeto, e os próprios projetos: as setas ↑ ↓ e arrastar pela alça ⠿.
-5. **Editar**, **Exportar projeto** e **Excluir projeto** (com confirmação).
-6. **Importar backup** (card 5) com um backup antigo (por exemplo, o do projeto anterior): o app pergunta se as receitas vão
-   para as receitas salvas ou para um **projeto novo**. Lembre que a importação sempre soma ao que já existe e nunca apaga.
+1. **+ Novo projeto**: o formulário com **nome** (o único campo obrigatório), escala, marca do kit, assunto, datas de início
+   e de fim, e notas. Tente salvar sem nome para mostrar o aviso; depois, preencha tudo.
+2. O projeto na lista: a linha de resumo (assunto · escala · marca · período · número de receitas). Abra e feche o bloco.
+3. Numa receita salva, **Copiar para…**: escolha o projeto (ou "Novo projeto…"). Mostre que a cópia é independente: ajuste
+   uma e veja que a outra não muda.
+4. **Salvar receita** (card 3) com projetos criados: a janelinha pergunta se a receita deve ser copiada também para um projeto.
+5. **Reordenar**, no projeto e nos próprios projetos: as setas ↑ ↓ (que ficam no título, com o projeto fechado) e a alça ⠿.
+6. **Editar**, **Exportar projeto** (um arquivo só daquele projeto) e **Excluir projeto** (com confirmação, dizendo quantas
+   receitas serão perdidas).
+7. Contraia o card e mostre o resumo ("2 projetos · 5 receitas").
 
 **Fala:** "Se você trabalha em vários modelos, use os projetos: cada um guarda as receitas daquele modelo, com escala,
-marca e notas. As receitas do projeto são cópias, então você pode ajustá-las sem mexer nas salvas. E se você já tem um
-backup de um modelo antigo, ao importá-lo o app pergunta se você quer as receitas num projeto novo."
+marca, datas e notas. As receitas do projeto são cópias, então você pode ajustá-las sem mexer nas salvas. Dá para
+reordenar tanto as receitas quanto os projetos, e exportar um projeto sozinho."
 
----
-
-## 6c. Card 7: backup (antes de seguir, 1:00)
+## 8. Card 7: backup (13:15–14:30)
 
 **Mostrar:**
 1. **Exportar backup**: o arquivo leva as receitas salvas, os projetos (com as receitas deles) e as tintas "tenho".
 2. **Importar backup**: sempre **soma** ao que já existe, nunca apaga nem substitui; importar o mesmo arquivo duas vezes
    não duplica nada, e as bordas verdes das tintas aparecem na hora.
-3. Um backup **antigo**: o app pergunta se as receitas vão para as receitas salvas ou para um projeto novo.
+3. Um backup **antigo** (por exemplo, o do F-14D): o app pergunta se as receitas vão para as **receitas salvas** ou para um
+   **projeto novo**, e sugere o nome do projeto a partir do nome do arquivo.
+4. O arquivo de um projeto, vindo de "Exportar projeto", volta pelo mesmo botão.
 
 **Fala:** "O backup fica no card 7. Ele guarda as suas receitas, os seus projetos e as tintas que você marcou. Importar
-nunca apaga nada: só soma ao que você já tem."
+nunca apaga nada: só soma ao que você já tem. Se você tem backups de modelos antigos, importe-os e escolha 'projeto novo':
+cada modelo vira um projeto com as suas receitas."
 
----
-
-## 7. Catálogos completos (12:30–14:00)
+## 9. Catálogos completos (14:30–16:00)
 
 **Mostrar:**
 1. O botão **Catálogos completos**, no topo.
 2. Os filtros por marca, linha e acabamento, e a busca.
-3. Clique numa tinta: o painel de detalhes, com acabamento, as **parecidas em outras marcas** e o botão
+3. O **?** da janela e a marcação "tenho" por aqui também.
+4. Clique numa tinta: o painel de detalhes, com acabamento, as **parecidas em outras marcas** e o botão
    **Marcar "tenho esta tinta"**.
-4. Clique numa parecida para ir até ela (consulta encadeada).
+5. Clique numa parecida para ir até ela (consulta encadeada).
 
 **Fala:** "Os catálogos completos servem para consulta: todas as tintas de cada marca, inclusive metálicas,
 transparentes e efeitos que não entram nas misturas. Clicando numa tinta, você vê as parecidas em outras marcas e
 pode navegar de uma para outra. Dá para marcar daqui também as tintas que você tem."
 
-## 8. Passo a passo e exemplo automático (12:30–13:15)
+## 10. Passo a passo e exemplo automático (16:00–16:45)
 
 **Mostrar:** abra **Como usar, passo a passo** e clique em **Fazer o exemplo para mim** (Tamiya XF-18 Medium Blue com a
 Acrilex).
@@ -150,19 +165,20 @@ Acrilex).
 **Fala:** "Se for a primeira vez, abra o passo a passo: o botão 'Fazer o exemplo para mim' executa tudo sozinho, para
 você ver o fluxo completo."
 
-## 9. Idioma, instalação no celular e dados (13:15–14:30)
+## 11. Idioma, instalação no celular e dados (16:45–18:00)
 
 **Mostrar:**
 1. O seletor **Idioma** (português e inglês).
 2. No celular: instalar pelo menu do navegador ("Adicionar à tela inicial" ou "Instalar app"), o ícone "Misturador
    de Tintas", e o app funcionando sem internet depois da primeira visita.
 3. O toque longo marcando "tenho" no celular.
-4. **Restaurar configurações**, no topo (apaga tudo o que o app guardou; lembre de exportar o backup antes).
+4. **Restaurar configurações**, no topo: apaga tudo o que o app guardou (receitas, projetos, tintas "tenho" e
+   preferências). Lembre de exportar o backup antes.
 
 **Fala:** "O app pode ser instalado no celular como um aplicativo: fica com ícone próprio e funciona até sem internet.
-Seus dados ficam só no aparelho; nada é enviado a servidor algum."
+Seus dados ficam só no aparelho; nada é enviado a servidor algum. Por isso, exporte o backup de vez em quando."
 
-## 10. Encerramento (14:30–15:00)
+## 12. Encerramento (18:00–18:30)
 
 **Mostrar:** a seção **Sobre** e o link do repositório.
 
@@ -172,8 +188,12 @@ correções de cores são muito bem-vindas. Bons modelos!"
 
 ---
 
+**Para encurtar (versão de uns 10 minutos):** faça os blocos 1, 2, 3, 4, 7 e 12, e diga em uma frase cada um dos blocos 5, 6,
+8, 9 e 11.
+
 **Ideias de cortes curtos para redes sociais**
 - A cor livre com o conta-gotas pegando a cor de uma foto (30 s).
 - A sugestão automática encontrando uma receita com ΔE abaixo de 1 (30 s).
 - Marcar as tintas que você tem e filtrar "só as que tenho" (30 s).
+- Importar um backup antigo e transformá-lo num projeto (30 s).
 - Instalar no celular e usar sem internet (30 s).

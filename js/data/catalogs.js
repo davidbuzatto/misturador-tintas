@@ -30,10 +30,14 @@ import { lineName, t } from '../i18n/index.js';
  */
 
 /**
- * Catálogos disponíveis como cor-alvo, na ordem em que as abas aparecem.
- * `free` não é um catálogo: é a aba de cor livre (seletor de cor).
+ * Catálogos disponíveis como cor-alvo, na ordem em que as abas aparecem: **alfabética pelo nome de exibição** (ao incluir um
+ * catálogo, ponha-o no lugar certo; `tests/catalogs-ordem.test.js` confere). `free` não é um catálogo: é a aba de cor livre
+ * (seletor de cor), sempre por último.
  */
-export const TARGET_TABS = ['tamiya', 'revell', 'fs595', 'vallejo', 'mrhobby', 'humbrol', 'ral', 'ak', 'ammo', 'scale75', 'tomcolors', 'phoenix', 'talento', 'artesania', 'occre', 'createx', 'kaleido', 'acrilex', 'free'];
+export const TARGET_TABS = [
+  'acrilex', 'ak', 'ammo', 'artesania', 'createx', 'fs595', 'humbrol', 'kaleido', 'mrhobby', 'occre', 'phoenix', 'ral',
+  'revell', 'scale75', 'talento', 'tamiya', 'tomcolors', 'vallejo', 'free',
+];
 
 /** Cartelas de cor de norma (não são tintas que se compram): não têm marca "tenho". */
 export const CARTELAS = ['fs595', 'ral'];
@@ -59,7 +63,7 @@ const LEGACY_TABS = { tamiyaA: 'tamiya', tamiyaL: 'tamiya', revellA: 'revell', r
  */
 export function normalizeTab(tab) {
   if (TARGET_TABS.includes(tab)) return tab;
-  return LEGACY_TABS[tab] || TARGET_TABS[0];
+  return LEGACY_TABS[tab] || 'tamiya'; // aba desconhecida: a Tamiya (a lista é alfabética, então a primeira não serve de padrão)
 }
 
 /** Nome de exibição de cada catálogo (e da aba de cor livre). */
