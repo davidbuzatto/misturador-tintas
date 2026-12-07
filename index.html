@@ -116,8 +116,8 @@ if ('serviceWorker' in navigator && window.isSecureContext) addEventListener('lo
     </div>
   </section>
 
-  <section class="card full" id="eqSec" aria-labelledby="h-eq">
-    <h2 id="h-eq" data-i18n="card.equiv">4 · Equivalentes em outras marcas</h2>
+  <details class="card full" id="eqSec" open>
+    <summary class="cardsum"><h2 id="h-eq" data-i18n="card.equiv">4 · Equivalentes em outras marcas</h2><span class="eqres" id="eqRes"></span></summary>
     <div class="row" style="margin-bottom:8px">
       <label class="muted"><span data-i18n="eq.from">A partir da</span>
         <select id="eqFrom"><option value="target" data-i18n="eq.from.target"></option><option value="mix" data-i18n="eq.from.mix"></option></select>
@@ -127,7 +127,7 @@ if ('serviceWorker' in navigator && window.isSecureContext) addEventListener('lo
     </div>
     <p class="muted help" data-i18n="eq.help"></p>
     <div class="eqgrid" id="eqGrid"></div>
-  </section>
+  </details>
 
   <section class="card full" aria-labelledby="h-rec">
     <h2 id="h-rec" data-i18n="card.recipes">5 · Receitas salvas</h2>

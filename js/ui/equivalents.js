@@ -1,6 +1,6 @@
 /**
  * @module ui/equivalents
- * Seção "4 · Equivalentes em outras marcas": para a cor-alvo (ou para a mistura calculada),
+ * Seção "4 · Equivalentes em outras marcas" (contraível; fechada, mostra só a tinta mais parecida): para a cor-alvo (ou para a mistura calculada),
  * mostra em cada catálogo as tintas mais parecidas (menor ΔE00) e, quando o fabricante declara
  * uma equivalência (hoje, as tabelas de conversão da AMMO), marca a linha com um selo.
  */
@@ -83,13 +83,16 @@ export function createEquivalents(ctx) {
     grade.innerHTML = '';
     const o = partida();
     const info = $('eqInfo');
+    const resumo = $('eqRes');
     if (!o) {
       info.textContent = '';
+      resumo.textContent = '';
       grade.innerHTML = `<p class="muted">${esc(t('eq.empty'))}</p>`;
       return;
     }
     info.innerHTML = `<span class="chip" style="background:${o.hex}"></span> ${o.hex}`;
 
+    let melhor = null; // a tinta mais parecida de todos os catálogos, para o resumo do card fechado
     for (const aba of ABAS) {
       const excluir = o.ref && o.ref.tab === aba ? (p) => p.code === o.ref.code : () => false;
       const itens = nearest(catalogs[aba], o.hex, POR_CATALOGO, excluir).map(({ paint, de }) => ({ paint, de, fontes: [] }));
@@ -107,9 +110,15 @@ export function createEquivalents(ctx) {
       titulo.className = 'eqh';
       titulo.textContent = catalogName(aba);
       card.appendChild(titulo);
-      itens.forEach((i) => card.appendChild(linha(aba, i.paint, i.de, i.fontes)));
+      itens.forEach((i) => {
+        card.appendChild(linha(aba, i.paint, i.de, i.fontes));
+        if (!melhor || i.de < melhor.de) melhor = { aba, paint: i.paint, de: i.de };
+      });
       grade.appendChild(card);
     }
+    resumo.textContent = melhor
+      ? t('eq.best', { marca: catalogName(melhor.aba), nome: displayName(melhor.paint), x: melhor.de.toFixed(1) })
+      : '';
   }
 
   /** Agenda um redesenho (várias chamadas seguidas, como ao arrastar um controle, viram uma só). */
@@ -120,8 +129,14 @@ export function createEquivalents(ctx) {
     setTimeout(render, 16);
   }
 
-  /** Liga o seletor de origem. */
+  /** Liga o seletor de origem e o abrir/fechar do card (a escolha fica guardada). */
   function bind() {
+    const card = $('eqSec');
+    card.open = state.eqAberto !== false;
+    card.addEventListener('toggle', () => {
+      state.eqAberto = card.open;
+      save();
+    });
     $('eqFrom').value = state.eqFrom;
     $('eqFrom').onchange = function () {
       state.eqFrom = this.value;

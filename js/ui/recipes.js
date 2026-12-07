@@ -61,7 +61,13 @@ export function createRecipes(ctx) {
         ctx.update();
         window.scrollTo({ top: 0, behavior: 'smooth' });
       };
-      btnDel.onclick = () => { state.hist.splice(idx, 1); save(); render(); };
+      btnDel.onclick = () => {
+        // a exclusão não tem volta (só o backup guarda a receita): pede confirmação, citando o nome
+        if (!confirm(t('rec.delete.confirm', { nome: r.name || t('rec.default') }))) return;
+        state.hist.splice(idx, 1);
+        save();
+        render();
+      };
       h.appendChild(div);
     });
   }

@@ -11,6 +11,16 @@ main{max-width:1280px;margin:0 auto;padding:12px 24px 40px;display:grid;grid-tem
 .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
 .card h2{margin:0 0 10px;font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--dim)}
 .full{grid-column:1/-1}
+/* card contraível (4 · Equivalentes): o título vira o cabeçalho clicável, com uma seta e, fechado, um resumo */
+.card > summary.cardsum{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;cursor:pointer;list-style:none;color:inherit;font-size:inherit}
+.card > summary.cardsum::-webkit-details-marker{display:none}
+.card > summary.cardsum::before{content:"▸";color:var(--dim);font-size:13px;width:12px}
+.card[open] > summary.cardsum::before{content:"▾"}
+.card > summary.cardsum h2{margin:0}
+.card[open] > summary.cardsum h2{margin-bottom:10px}
+.card > summary.cardsum:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:6px}
+.eqres{font-size:12.5px;color:var(--ink)}
+.card[open] .eqres{display:none}
 button{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 11px;cursor:pointer}
 button:hover{border-color:var(--acc)}
 button.pri{background:var(--acc);border-color:var(--acc);color:var(--on-acc)}

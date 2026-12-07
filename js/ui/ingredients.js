@@ -5,7 +5,7 @@
  * linha de tintas (marca e linha) usada como ingrediente.
  */
 
-import { t } from '../i18n/index.js';
+import { t, tn } from '../i18n/index.js';
 import { $, esc, setRotulo } from './dom.js';
 
 /**
@@ -166,6 +166,8 @@ export function createIngredients(ctx) {
       ctx.update();
     };
     $('btnClear').onclick = () => {
+      // mistura vazia: não há o que perder; senão, confirma (a receita só se recupera se tiver sido salva)
+      if (state.ing.length && !confirm(tn('mix.clear.confirm', state.ing.length))) return;
       state.ing = [];
       save();
       ctx.update();
