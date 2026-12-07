@@ -92,14 +92,44 @@ mostra as mais próximas em cada marca, e os selos indicam quando o próprio fab
 1. **Salvar receita** no card 3, e a receita aparecendo no card 5.
 2. **Cor obtida**: registre a cor que saiu na bancada e mostre o erro real do modelo. Anotação, **Carregar** e
    **Excluir**.
-3. **Exportar backup** e **Importar backup**: as receitas e as tintas marcadas como "tenho" vão juntas; ao importar,
-   as bordas verdes aparecem na hora.
+3. Reordenar as receitas salvas com as setas ↑ ↓ ou arrastando pela alça ⠿.
 
 **Fala:** "Depois de misturar de verdade, registre a cor que você obteve: o app mostra o erro real e ajuda a calibrar
 a força das tintas. Tudo fica guardado só no seu navegador; use o backup para levar suas receitas e suas tintas para
 outro aparelho."
 
-## 7. Catálogos completos (11:00–12:30)
+## 6b. Card 6: projetos (11:00–12:30)
+
+**Mostrar:**
+1. **+ Novo projeto**: o formulário com **nome** (o único campo obrigatório), escala, marca do kit, assunto, datas de início e de fim, e notas.
+   Tente salvar sem nome para mostrar o aviso.
+2. Numa receita salva, **Copiar para…**: escolha o projeto (ou "Novo projeto…"). Mostre que a cópia é independente.
+3. **Salvar receita** com projetos criados: a janelinha que pergunta se a receita deve ser copiada também para um projeto.
+4. **Reordenar** as receitas, nas salvas e no projeto: as setas ↑ ↓ e arrastar pela alça ⠿.
+5. **Editar**, **Exportar projeto** e **Excluir projeto** (com confirmação).
+6. **Importar backup** (card 5) com um backup antigo (por exemplo, o do projeto anterior): o app pergunta se as receitas vão
+   para as receitas salvas ou para um **projeto novo**. Lembre que a importação sempre soma ao que já existe e nunca apaga.
+
+**Fala:** "Se você trabalha em vários modelos, use os projetos: cada um guarda as receitas daquele modelo, com escala,
+marca e notas. As receitas do projeto são cópias, então você pode ajustá-las sem mexer nas salvas. E se você já tem um
+backup de um modelo antigo, ao importá-lo o app pergunta se você quer as receitas num projeto novo."
+
+---
+
+## 6c. Card 7: backup (antes de seguir, 1:00)
+
+**Mostrar:**
+1. **Exportar backup**: o arquivo leva as receitas salvas, os projetos (com as receitas deles) e as tintas "tenho".
+2. **Importar backup**: sempre **soma** ao que já existe, nunca apaga nem substitui; importar o mesmo arquivo duas vezes
+   não duplica nada, e as bordas verdes das tintas aparecem na hora.
+3. Um backup **antigo**: o app pergunta se as receitas vão para as receitas salvas ou para um projeto novo.
+
+**Fala:** "O backup fica no card 7. Ele guarda as suas receitas, os seus projetos e as tintas que você marcou. Importar
+nunca apaga nada: só soma ao que você já tem."
+
+---
+
+## 7. Catálogos completos (12:30–14:00)
 
 **Mostrar:**
 1. O botão **Catálogos completos**, no topo.

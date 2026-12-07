@@ -19,7 +19,8 @@ faz a previsão chegar perto do que acontece na bancada. JavaScript puro, módul
 - **Catálogos completos:** botão no topo da página que abre todas as tintas de cada marca, inclusive as metálicas,
   transparentes e de efeito que não entram nas misturas. Filtros por marca, linha, acabamento e busca; ao clicar numa tinta,
   detalhes e as parecidas em outras marcas (para uma metálica, comparam-se só metálicas). Não altera nada no app.
-- **Receitas salvas:** guarde receitas, registre a cor realmente obtida para medir o erro do modelo. O **backup** (JSON) guarda receitas e as tintas que você tem, e a importação soma ao que já existe, sem duplicar.
+- **Receitas salvas:** guarde receitas, registre a cor realmente obtida para medir o erro do modelo e reordene a lista (setas ou arrastando pela alça ⠿). O **backup** (JSON) guarda receitas, projetos e as tintas que você tem, e a importação soma ao que já existe, sem duplicar.
+- **Projetos:** um projeto por modelo (por exemplo, um F-14D 1/48), com nome (o único campo obrigatório), escala, marca do kit, assunto, datas de início e de fim, e notas. As receitas de um projeto são cópias das salvas ("Copiar para…", ou a escolha do projeto ao salvar uma receita nova) e também se reordenam. Cada projeto pode ser exportado sozinho, e um backup antigo pode ser trazido como projeto novo: ao importá-lo no card 5, o app pergunta se as receitas vão para as receitas salvas ou para um projeto novo.
 - **Português e inglês**, tema claro/escuro automático, uso por teclado e em tela de celular.
 
 ## Como usar
@@ -33,7 +34,7 @@ No topo da página há o guia **"Como usar, passo a passo"**, com um exemplo com
 4. Em **4 · Equivalentes**, veja as tintas mais parecidas em outras marcas.
 5. Salve a receita e, depois de misturar de verdade, registre a "cor obtida".
 
-Na primeira visita o app abre limpo (sem mistura nem receitas, com a Tamiya X-2 White como cor-alvo) e o guia começa fechado. Os dados ficam só no seu navegador (nada é enviado a servidor algum); o botão **"Restaurar configurações"**, no topo, apaga receitas, "tenho" e preferências e volta ao estado inicial. Atalhos: nos seletores de cor, **Enter** escolhe;
+Na primeira visita o app abre limpo (sem mistura nem receitas, com a Tamiya X-2 White como cor-alvo) e o guia começa fechado. Os dados ficam só no seu navegador (nada é enviado a servidor algum); o botão **"Restaurar configurações"**, no topo, apaga receitas, projetos, "tenho" e preferências e volta ao estado inicial. Atalhos: nos seletores de cor, **Enter** escolhe;
 na janela de tintas, nos catálogos completos e nas cores-alvo, o botão direito (ou toque longo, no celular) marca "tenho esta tinta" (a borda fica verde e a marca vale em todo o app), **Marcar as visíveis** marca de uma vez as tintas filtradas pela busca e **Esc** fecha.
 
 ## Instalar no celular ou no computador
@@ -138,7 +139,7 @@ js/
     sets.js           linhas de tintas que podem ser ingredientes (filtros e âncoras)
     equivalences.js   equivalências declaradas pelos fabricantes
   data/acabamento.js  acabamento normalizado (fosca, acetinada, brilhante, metálica, transparente, efeito) e filtros
-  state/              store.js (estado e localStorage), backup.js (exportar/importar), tenho.js ("tenho" por catálogo e marcação em lote)
+  state/              store.js (estado e localStorage), backup.js (exportar/importar), projetos.js (projetos e reordenação), tenho.js ("tenho" por catálogo e marcação em lote)
   ui/                 um módulo por seção da tela (help.js: guia passo a passo e exemplo)
 tests/                testes (node --test)
 tools/servidor.mjs    servidor estático para desenvolvimento

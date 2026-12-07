@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { criarBackup, lerBackup, mesclarBackup, tenhoLimpo, APP_ID, VERSAO_BACKUP } from '../js/state/backup.js';
+import { criarBackup, criarBackupDeProjeto, lerBackup, mesclarBackup, projetoDeBackup, tenhoLimpo, APP_ID, VERSAO_BACKUP } from '../js/state/backup.js';
 import { marcarEmLote, contarMarcadas } from '../js/state/tenho.js';
 
 const rec = (name, v = 5) => ({ date: '2026-01-01', name, mix: '#112233', target: { hex: '#aabbcc' }, ing: [{ code: 'A', v }] });
@@ -36,12 +36,12 @@ test('mesclarBackup: soma sem duplicar, une "tenho" e ignora tintas desconhecida
   const dados = lerBackup(JSON.stringify({ receitas: [rec('velha'), rec('nova')], tenho: { l1: { A: true, B: true }, l9: { Q: true } } }));
   const existe = (linha) => linha !== 'l9';
   const r1 = mesclarBackup(state, dados, existe);
-  assert.deepEqual(r1, { receitasNovas: 1, tintasNovas: 1, linhas: 1, tintasIgnoradas: 1 });
+  assert.deepEqual(r1, { receitasNovas: 1, projetosNovos: 0, receitasEmProjetos: 0, tintasNovas: 1, linhas: 1, tintasIgnoradas: 1 });
   assert.equal(state.hist.length, 2);
   assert.equal(state.hist[0].name, 'nova');
   assert.deepEqual(state.own, { l1: { A: true, B: true } });
   const r2 = mesclarBackup(state, dados, existe);
-  assert.deepEqual(r2, { receitasNovas: 0, tintasNovas: 0, linhas: 0, tintasIgnoradas: 1 });
+  assert.deepEqual(r2, { receitasNovas: 0, projetosNovos: 0, receitasEmProjetos: 0, tintasNovas: 0, linhas: 0, tintasIgnoradas: 1 });
   assert.equal(state.hist.length, 2);
 });
 
@@ -87,5 +87,5 @@ test('backup versão 2 ("tenho" por conjunto) é convertido para catálogo na im
   assert.deepEqual(v2.tenho, { vallejo: { '71.001': true } });
   const v3 = lerBackup(JSON.stringify({ app: APP_ID, versao: 3, receitas: [], tenho: { vallejo: { '71.001': true } } }));
   assert.deepEqual(v3.tenho, { vallejo: { '71.001': true } });
-  assert.equal(VERSAO_BACKUP, 3);
+  assert.equal(VERSAO_BACKUP, 4);
 });

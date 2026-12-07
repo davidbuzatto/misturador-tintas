@@ -37,6 +37,7 @@ export const STORAGE_KEY = 'misturador-tintas-v1';
  *                                     o `main.js` define o alvo padrão quando os catálogos estão carregados).
  * @property {string} model            modelo de mistura selecionado.
  * @property {number} total            volume total, em ml.
+ * @property {object[]} projetos  projetos com as suas receitas (ver `state/projetos.js`).
  * @property {boolean} eqAberto  o card "4 · Equivalentes" está aberto (a escolha é lembrada).
  * @property {Object<string,Object<string,boolean>>} own  tintas marcadas como "tenho", por catálogo (`own[aba][codigo]`).
  * @property {boolean} [tenhoPorCatalogo]  `true` depois que o "tenho" antigo (por conjunto de mistura) foi convertido.
@@ -58,6 +59,7 @@ function defaultState() {
     model: 'km',
     total: 10,
     own: {},
+    projetos: [],
     eqAberto: true,
     hist: [],
     tab: 'tamiya',

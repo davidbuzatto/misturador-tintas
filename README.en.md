@@ -21,7 +21,8 @@ The interface is available in Brazilian Portuguese and English (switch it at the
 - **Full catalogs:** a button at the top of the page opens every paint of each brand, including the metallic,
   clear and effect paints that are left out of mixes. Filters by brand, line, finish and search; clicking a paint shows
   its details and the closest ones in other brands (for a metallic, only metallics are compared). It changes nothing in the app.
-- **Saved recipes:** keep recipes, record the color you actually got to measure the model error. The **backup** (JSON) keeps recipes and the paints you own, and importing adds to what you already have, without duplicating.
+- **Saved recipes:** keep recipes, record the color you actually got to measure the model error, and reorder the list (arrows or by dragging the ⠿ handle). The **backup** (JSON) keeps recipes, projects and the paints you own, and importing adds to what you already have, without duplicating.
+- **Projects:** one project per model (for example, an F-14D 1/48), with a name (the only required field), scale, kit brand, subject, start and end dates, and notes. A project's recipes are copies of the saved ones ("Copy to…", or picking the project when saving a new recipe) and can be reordered too. Each project can be exported on its own, and an old backup can be brought in as a new project: when importing it in card 5, the app asks whether the recipes go into the saved recipes or a new project.
 - Light/dark theme, keyboard use and phone-sized screens.
 
 ## How to use
@@ -35,7 +36,7 @@ At the top of the page there is a **"How to use it, step by step"** guide, with 
 4. In **4 · Equivalents**, see the closest paints in other brands.
 5. Save the recipe and, after really mixing, record the "color obtained".
 
-On the first visit the app opens clean (no mix or recipes, with Tamiya X-2 White as the target color) and the guide starts closed. Data stays in your browser (nothing is sent to any server); the **"Reset settings"** button at the top deletes recipes, "owned" paints and preferences and returns to the initial state. Shortcuts: in the color pickers, **Enter** chooses; in the
+On the first visit the app opens clean (no mix or recipes, with Tamiya X-2 White as the target color) and the guide starts closed. Data stays in your browser (nothing is sent to any server); the **"Reset settings"** button at the top deletes recipes, projects, "owned" paints and preferences and returns to the initial state. Shortcuts: in the color pickers, **Enter** chooses; in the
 paint dialog, the full catalogs and the target colors, right-click (or long press, on a phone) marks "I own this paint" (the border turns green and the mark applies across the app), **Mark the visible** marks every paint filtered by the search box at once, and **Esc** closes.
 
 ## Installing on a phone or computer
@@ -139,7 +140,7 @@ js/
     sets.js           paint lines that can be ingredients (filters and anchors)
     equivalences.js   equivalences declared by manufacturers
   data/acabamento.js  normalized finish (matte, satin, gloss, metallic, clear, effect) and filters
-  state/              store.js (state and localStorage), backup.js (export/import), tenho.js ("owned" per catalog and bulk marking)
+  state/              store.js (state and localStorage), backup.js (export/import), projetos.js (projects and reordering), tenho.js ("owned" per catalog and bulk marking)
   ui/                 one module per screen section (help.js: step-by-step guide and example)
 tests/                tests (node --test)
 tools/servidor.mjs    static server for development

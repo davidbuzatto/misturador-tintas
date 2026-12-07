@@ -133,7 +133,20 @@ if ('serviceWorker' in navigator && window.isSecureContext) addEventListener('lo
     <h2 id="h-rec" data-i18n="card.recipes">5 · Receitas salvas</h2>
     <p class="muted help" data-i18n="rec.help"></p>
     <div id="hist"></div>
-    <div class="row" style="margin-top:8px"><button id="btnExp" data-i18n="rec.export" data-i18n-title="rec.export.title">exportar backup</button><button id="btnImp" data-i18n="rec.import" data-i18n-title="rec.import.title">importar backup</button><input type="file" id="fileImp" accept=".json" style="display:none" data-i18n-aria-label="rec.import"><span class="muted" id="bkMsg" aria-live="polite"></span></div>
+    <p class="muted" id="recMsg" aria-live="polite" style="margin:8px 0 0"></p>
+  </section>
+
+  <section class="card full" aria-labelledby="h-proj">
+    <h2 id="h-proj" data-i18n="card.projects">6 · Projetos</h2>
+    <p class="muted help" data-i18n="proj.help"></p>
+    <div class="row" style="margin-bottom:8px"><button class="pri" id="btnProjNovo" data-i18n="proj.new">+ Novo projeto</button><span class="muted" id="projMsg" aria-live="polite"></span></div>
+    <div id="projetos"></div>
+  </section>
+
+  <section class="card full" aria-labelledby="h-bk">
+    <h2 id="h-bk" data-i18n="card.backup">7 · Backup</h2>
+    <p class="muted help" data-i18n="bk.help"></p>
+    <div class="row"><button id="btnExp" data-i18n="rec.export" data-i18n-title="rec.export.title">Exportar backup</button><button id="btnImp" data-i18n="rec.import" data-i18n-title="rec.import.title">Importar backup</button><input type="file" id="fileImp" accept=".json" style="display:none" data-i18n-aria-label="rec.import"><span class="muted" id="bkMsg" aria-live="polite"></span></div>
   </section>
 
   <section class="card full about" id="about" aria-labelledby="h-about">
@@ -154,6 +167,26 @@ if ('serviceWorker' in navigator && window.isSecureContext) addEventListener('lo
   <p class="dica" id="pHelp" hidden data-i18n="picker.help"></p>
   <div class="row" style="margin:0 0 8px"><button class="sm" id="pMarkAll"></button><button class="sm" id="pUnmarkAll"></button><span class="muted" id="pOwnCount" aria-live="polite"></span></div>
   <div class="grid" id="pGrid" style="max-height:60vh"></div>
+</div></div>
+
+<div class="modal" id="projModal" role="dialog" aria-modal="true" aria-labelledby="projTitulo"><div class="box" style="max-width:520px">
+  <b id="projTitulo"></b>
+  <form id="projForm" class="projform" novalidate>
+    <label><span data-i18n="proj.f.nome">Nome</span> <input type="text" id="projNome" maxlength="80" required aria-describedby="projErro"></label>
+    <div class="row dois"><label><span data-i18n="proj.f.escala">Escala</span> <input type="text" id="projEscala" maxlength="20"></label><label><span data-i18n="proj.f.marca">Marca do kit</span> <input type="text" id="projMarca" maxlength="40"></label></div>
+    <label><span data-i18n="proj.f.assunto">Assunto</span> <input type="text" id="projAssunto" maxlength="80"></label>
+    <div class="row dois"><label><span data-i18n="proj.f.inicio">Início</span> <input type="date" id="projInicio"></label><label><span data-i18n="proj.f.fim">Fim</span> <input type="date" id="projFim"></label></div>
+    <label><span data-i18n="proj.f.notas">Notas</span> <textarea id="projNotas" rows="3" maxlength="2000"></textarea></label>
+    <p id="projErro" role="alert" hidden></p>
+    <div class="row fim"><button type="button" id="projCancelar" data-i18n="common.cancel">Cancelar</button><button type="submit" class="pri" id="projOk" data-i18n="proj.f.salvar">Salvar</button></div>
+  </form>
+</div></div>
+
+<div class="modal" id="escModal" role="dialog" aria-modal="true" aria-labelledby="escTitulo"><div class="box" style="max-width:460px">
+  <b id="escTitulo"></b>
+  <p class="muted" id="escAjuda" hidden></p>
+  <select id="escSelect" style="width:100%;margin-top:8px"></select>
+  <div class="row fim" style="margin-top:12px"><button type="button" id="escCancelar" data-i18n="common.cancel">Cancelar</button><button type="button" class="pri" id="escOk"></button></div>
 </div></div>
 
 <div class="modal" id="catModal" role="dialog" aria-modal="true" aria-labelledby="catTitle"><div class="box wide">

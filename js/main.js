@@ -19,6 +19,7 @@ import { createHelp } from './ui/help.js';
 import { createSettings } from './ui/settings.js';
 import { createIngredients } from './ui/ingredients.js';
 import { createPicker } from './ui/picker.js';
+import { createProjetos } from './ui/projetos.js';
 import { createRecipes } from './ui/recipes.js';
 import { createResult } from './ui/result.js';
 import { createSuggestions } from './ui/suggestions.js';
@@ -79,6 +80,7 @@ async function init() {
   ctx.ui.picker = createPicker(ctx);
   ctx.ui.suggestions = createSuggestions(ctx);
   ctx.ui.recipes = createRecipes(ctx);
+  ctx.ui.projetos = createProjetos(ctx);
   ctx.ui.equivalents = createEquivalents(ctx);
   ctx.ui.about = createAbout(ctx);
   ctx.ui.help = createHelp(ctx);
@@ -114,6 +116,7 @@ async function init() {
   Object.values(ctx.ui).forEach((m) => m.bind && m.bind());
   ctx.update();
   ctx.ui.recipes.render();
+  ctx.ui.projetos.render();
 }
 
 init().catch((err) => {
