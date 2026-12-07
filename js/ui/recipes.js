@@ -6,8 +6,8 @@
 
 import { criarBackup, lerBackup, mesclarBackup, projetoDeBackup } from '../state/backup.js';
 import { clonar, nomeDoArquivo } from '../state/projetos.js';
-import { t } from '../i18n/index.js';
-import { $ } from './dom.js';
+import { t, tn } from '../i18n/index.js';
+import { $, cardContraivel } from './dom.js';
 import { desenharListaReceitas } from './receitaLinha.js';
 
 /**
@@ -21,6 +21,7 @@ export function createRecipes(ctx) {
    * @param {{idx: number, acao: string}} [foco] receita movida, para devolver o foco à seta dela.
    */
   function render(foco) {
+    $('recRes').textContent = tn('rec.count', state.hist.length); // o resumo que aparece com o card fechado
     desenharListaReceitas(ctx, $('hist'), state.hist, t('rec.empty'), {
       aoMudar: render,
       copiar: (r) => ctx.ui.projetos.copiarPara(r, state.hist),
@@ -119,6 +120,7 @@ export function createRecipes(ctx) {
 
   /** Liga os botões da seção. */
   function bind() {
+    cardContraivel(ctx, 'recSec', 'recAberto');
     $('btnSave').onclick = saveCurrent;
     $('btnExp').onclick = exportBackup;
     $('btnImp').onclick = () => $('fileImp').click();

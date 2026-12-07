@@ -98,6 +98,22 @@ export function ligarAjuda(botaoId, painelId) {
   };
 }
 
+/**
+ * Liga um card contraível (`<details>`): abre ou fecha conforme o estado guardado (aberto por padrão) e guarda a escolha
+ * a cada clique no título.
+ * @param {{state: object, save: () => void}} ctx contexto da aplicação.
+ * @param {string} id id do `<details>`.
+ * @param {string} chave campo do estado que guarda se o card está aberto (por exemplo, `eqAberto`).
+ */
+export function cardContraivel(ctx, id, chave) {
+  const card = $(id);
+  card.open = ctx.state[chave] !== false;
+  card.addEventListener('toggle', () => {
+    ctx.state[chave] = card.open;
+    ctx.save();
+  });
+}
+
 /** Duração do toque longo que marca "tenho", em ms. */
 const TOQUE_LONGO_MS = 600;
 

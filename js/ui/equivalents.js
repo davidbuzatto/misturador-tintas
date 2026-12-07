@@ -10,7 +10,7 @@ import { lineName, t } from '../i18n/index.js';
 import { buildLinks } from '../data/equivalences.js';
 import { deToPaint, nearest } from '../color/nearest.js';
 import { acabamentoDe } from '../data/acabamento.js';
-import { $, ativavel, deText, dicaAprox, eAprox, esc } from './dom.js';
+import { $, ativavel, cardContraivel, deText, dicaAprox, eAprox, esc } from './dom.js';
 
 /** Quantas tintas parecidas mostrar por catálogo. */
 const POR_CATALOGO = 3;
@@ -131,12 +131,7 @@ export function createEquivalents(ctx) {
 
   /** Liga o seletor de origem e o abrir/fechar do card (a escolha fica guardada). */
   function bind() {
-    const card = $('eqSec');
-    card.open = state.eqAberto !== false;
-    card.addEventListener('toggle', () => {
-      state.eqAberto = card.open;
-      save();
-    });
+    cardContraivel(ctx, 'eqSec', 'eqAberto');
     $('eqFrom').value = state.eqFrom;
     $('eqFrom').onchange = function () {
       state.eqFrom = this.value;

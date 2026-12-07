@@ -19,8 +19,8 @@ main{max-width:1280px;margin:0 auto;padding:12px 24px 40px;display:grid;grid-tem
 .card > summary.cardsum h2{margin:0}
 .card[open] > summary.cardsum h2{margin-bottom:10px}
 .card > summary.cardsum:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:6px}
-.eqres{font-size:12.5px;color:var(--ink)}
-.card[open] .eqres{display:none}
+.cardres{font-size:12.5px;color:var(--ink)}
+.card[open] .cardres{display:none}
 button{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 11px;cursor:pointer}
 button:hover{border-color:var(--acc)}
 button.pri{background:var(--acc);border-color:var(--acc);color:var(--on-acc)}
@@ -97,7 +97,15 @@ tr.sel td{background:var(--acc2)}
 .mover button:disabled{opacity:.35;cursor:default}
 /* projetos */
 .proj{border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin-bottom:8px}
-.proj > summary{cursor:pointer;color:var(--ink);font-size:14px}
+.proj.sobre{box-shadow:inset 0 3px 0 var(--acc)}
+.proj.arrastada{opacity:.5}
+.proj > summary .alca{margin-right:6px}
+.proj > summary{display:flex;align-items:center;flex-wrap:wrap;gap:4px 0;cursor:pointer;color:var(--ink);font-size:14px;list-style:none}
+.proj > summary::-webkit-details-marker{display:none}
+.proj > summary::before{content:"▸";color:var(--dim);width:14px;flex:none}
+.proj[open] > summary::before{content:"▾"}
+.proj > summary .mover{margin-left:auto;padding-left:8px}
+.proj > summary b{margin-right:6px}
 .proj[open] > summary{margin-bottom:6px}
 .proj .notas{margin:4px 0 8px;white-space:pre-wrap;font-size:12.5px;color:var(--dim)}
 .proj .acoes{justify-content:flex-start;margin-bottom:4px}

@@ -105,7 +105,7 @@ outro aparelho."
    Tente salvar sem nome para mostrar o aviso.
 2. Numa receita salva, **Copiar para…**: escolha o projeto (ou "Novo projeto…"). Mostre que a cópia é independente.
 3. **Salvar receita** com projetos criados: a janelinha que pergunta se a receita deve ser copiada também para um projeto.
-4. **Reordenar** as receitas, nas salvas e no projeto: as setas ↑ ↓ e arrastar pela alça ⠿.
+4. **Reordenar** as receitas, nas salvas e no projeto, e os próprios projetos: as setas ↑ ↓ e arrastar pela alça ⠿.
 5. **Editar**, **Exportar projeto** e **Excluir projeto** (com confirmação).
 6. **Importar backup** (card 5) com um backup antigo (por exemplo, o do projeto anterior): o app pergunta se as receitas vão
    para as receitas salvas ou para um **projeto novo**. Lembre que a importação sempre soma ao que já existe e nunca apaga.

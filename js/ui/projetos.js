@@ -3,16 +3,19 @@
  * Seção "6 · Projetos": um projeto por modelo (por exemplo, um F-14D 1/48), com nome (obrigatório), escala, marca do kit,
  * assunto e notas (opcionais) e uma lista de receitas que funciona como as "Receitas salvas". As receitas de um projeto são
  * cópias: nascem de "Copiar para…" numa receita (salva ou de outro projeto) ou do "Salvar receita" do card 3, e podem
- * ser reordenadas. Cada projeto se exporta sozinho; a importação (de backups e de projetos) é a do card 5, que também
+ * ser reordenadas, assim como os próprios projetos (setas ou alça ⠿). Cada projeto se exporta sozinho; a importação (de backups e de projetos) é a do card 5, que também
  * pode transformar um backup antigo num projeto.
  */
 
 import { getLang, t, tn } from '../i18n/index.js';
 import { criarBackupDeProjeto } from '../state/backup.js';
-import { aplicarCampos, arquivoDoProjeto, copiarReceita, criarProjeto, periodoValido, resumoProjeto } from '../state/projetos.js';
-import { $, esc } from './dom.js';
+import { aplicarCampos, arquivoDoProjeto, copiarReceita, criarProjeto, moverItem, periodoValido, resumoProjeto } from '../state/projetos.js';
+import { $, cardContraivel, esc } from './dom.js';
 import { criarEscolha } from './escolha.js';
 import { desenharListaReceitas } from './receitaLinha.js';
+
+/** Posição do projeto que está sendo arrastado (`null` quando nenhum). Receitas e projetos se arrastam separadamente. */
+let arrastandoProj = null;
 
 /** Valores especiais das opções da janela "Copiar para…". */
 const SALVAS = '__salvas__';
@@ -227,24 +230,87 @@ export function createProjetos(ctx) {
   // ---- desenho ----
 
   /**
+   * Reordenar projetos: setas ↑ ↓ (teclado e celular) e arrastar pela alça ⠿ do título.
+   * @param {HTMLDetailsElement} d bloco do projeto.
+   * @param {object} p projeto.
+   * @param {number} i posição atual do projeto na lista.
+   */
+  function ligarOrdem(d, p, i) {
+    const mover = (para, acao) => {
+      if (!moverItem(state.projetos, i, para)) return;
+      save();
+      render({ projeto: p.id, acao });
+    };
+    // os botões ficam dentro do título (<summary>): sem isto, o clique também abriria ou fecharia o projeto
+    const seta = (acao, para) => {
+      d.querySelector(`[data-acao="${acao}"]`).onclick = (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        mover(para, acao);
+      };
+    };
+    seta('subir-proj', i - 1);
+    seta('descer-proj', i + 1);
+
+    const alca = d.querySelector('.alca');
+    alca.addEventListener('click', (e) => { e.preventDefault(); e.stopPropagation(); }); // clicar na alça não abre/fecha o projeto
+    alca.addEventListener('dragstart', (e) => {
+      arrastandoProj = i;
+      e.dataTransfer.effectAllowed = 'move';
+      e.dataTransfer.setData('text/plain', String(i));
+      if (e.dataTransfer.setDragImage) e.dataTransfer.setDragImage(d.querySelector('summary'), 12, 12);
+      d.classList.add('arrastada');
+    });
+    alca.addEventListener('dragend', () => {
+      arrastandoProj = null;
+      document.querySelectorAll('.proj.sobre, .proj.arrastada').forEach((el) => el.classList.remove('sobre', 'arrastada'));
+    });
+    d.addEventListener('dragover', (e) => {
+      if (arrastandoProj === null) return;
+      e.preventDefault();
+      e.dataTransfer.dropEffect = 'move';
+      d.classList.add('sobre');
+    });
+    d.addEventListener('dragleave', (e) => { if (e.target === d) d.classList.remove('sobre'); });
+    d.addEventListener('drop', (e) => {
+      if (arrastandoProj === null) return;
+      e.preventDefault();
+      d.classList.remove('sobre');
+      const de = arrastandoProj;
+      arrastandoProj = null;
+      if (moverItem(state.projetos, de, i)) {
+        save();
+        render();
+      }
+    });
+  }
+
+  /**
    * Redesenha o card.
-   * @param {{projId: string, idx: number, acao: string}} [foco] receita movida, para devolver o foco à seta dela.
+   * @param {{projId: string, idx: number, acao: string}|{projeto: string, acao: string}} [foco] item movido, para devolver o
+   *   foco à seta dele: uma receita de um projeto (`projId`, `idx`, `acao`) ou o próprio projeto (`projeto`, `acao`).
    */
   function render(foco) {
     const raiz = $('projetos');
     raiz.innerHTML = '';
+    // o resumo que aparece com o card fechado: quantos projetos e quantas receitas ao todo
+    $('projRes').textContent = state.projetos.length
+      ? `${tn('proj.total', state.projetos.length)} · ${tn('proj.count', state.projetos.reduce((n, p) => n + p.receitas.length, 0))}`
+      : tn('proj.total', 0);
     if (!state.projetos.length) {
       raiz.innerHTML = `<p class="muted">${esc(t('proj.empty'))}</p>`;
       return;
     }
-    state.projetos.forEach((p) => {
+    state.projetos.forEach((p, i) => {
       const d = document.createElement('details');
       d.className = 'proj';
       d.dataset.proj = p.id;
       d.open = !!p.aberto;
       const resumo = [resumoProjeto(p), periodoTexto(p)].filter(Boolean).join(' · ');
       d.innerHTML =
-        `<summary><b>${esc(p.nome)}</b> <span class="muted">${resumo ? esc(resumo) + ' · ' : ''}${esc(tn('proj.count', p.receitas.length))}</span></summary>` +
+        `<summary><span class="alca" draggable="true" role="img" aria-label="${esc(t('proj.drag'))}" title="${esc(t('proj.drag'))}">⠿</span><b>${esc(p.nome)}</b> <span class="muted">${resumo ? esc(resumo) + ' · ' : ''}${esc(tn('proj.count', p.receitas.length))}</span>` +
+        `<span class="mover"><button class="sm" data-acao="subir-proj" title="${esc(t('proj.up'))}" aria-label="${esc(t('proj.up'))}"${i === 0 ? ' disabled' : ''}>↑</button>` +
+        `<button class="sm" data-acao="descer-proj" title="${esc(t('proj.down'))}" aria-label="${esc(t('proj.down'))}"${i === state.projetos.length - 1 ? ' disabled' : ''}>↓</button></span></summary>` +
         (p.notas ? `<p class="notas">${esc(p.notas)}</p>` : '') +
         `<div class="row acoes"><button class="sm" data-acao="editar">${esc(t('proj.edit'))}</button>` +
         `<button class="sm" data-acao="exportar">${esc(t('proj.export'))}</button>` +
@@ -258,16 +324,24 @@ export function createProjetos(ctx) {
       d.querySelector('[data-acao="editar"]').onclick = () => editar(p);
       d.querySelector('[data-acao="exportar"]').onclick = () => exportar(p);
       d.querySelector('[data-acao="excluir"]').onclick = () => excluir(p);
+      ligarOrdem(d, p, i);
       desenharListaReceitas(ctx, d.querySelector('.listaRec'), p.receitas, t('proj.semReceitas'), {
         aoMudar: (f) => render(f ? { ...f, projId: p.id } : undefined),
         copiar: (r) => copiarPara(r, p.receitas),
       }, foco && foco.projId === p.id ? foco : undefined);
       raiz.appendChild(d);
     });
+    if (foco && foco.projeto) {
+      const d = raiz.querySelector(`[data-proj="${foco.projeto}"]`);
+      const alvo = d && (d.querySelector(`[data-acao="${foco.acao}"]:not([disabled])`) ||
+        d.querySelector('[data-acao="subir-proj"]:not([disabled]), [data-acao="descer-proj"]:not([disabled])'));
+      if (alvo) alvo.focus();
+    }
   }
 
   /** Liga os botões, o formulário e a janela de escolha. */
   function bind() {
+    cardContraivel(ctx, 'projSec', 'projAberto');
     escolha.bind();
     $('btnProjNovo').onclick = novoProjeto;
     $('projForm').onsubmit = enviarForm;

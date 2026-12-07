@@ -39,6 +39,8 @@ export const STORAGE_KEY = 'misturador-tintas-v1';
  * @property {number} total            volume total, em ml.
  * @property {object[]} projetos  projetos com as suas receitas (ver `state/projetos.js`).
  * @property {boolean} eqAberto  o card "4 · Equivalentes" está aberto (a escolha é lembrada).
+ * @property {boolean} recAberto  o card "5 · Receitas salvas" está aberto (idem).
+ * @property {boolean} projAberto  o card "6 · Projetos" está aberto (idem).
  * @property {Object<string,Object<string,boolean>>} own  tintas marcadas como "tenho", por catálogo (`own[aba][codigo]`).
  * @property {boolean} [tenhoPorCatalogo]  `true` depois que o "tenho" antigo (por conjunto de mistura) foi convertido.
  * @property {Recipe[]} hist           receitas salvas.
@@ -61,6 +63,8 @@ function defaultState() {
     own: {},
     projetos: [],
     eqAberto: true,
+    recAberto: true,
+    projAberto: true,
     hist: [],
     tab: 'tamiya',
     lines: {},
