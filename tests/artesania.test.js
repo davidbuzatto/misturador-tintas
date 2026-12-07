@@ -11,7 +11,7 @@ const catalogos = buildCatalogs({
   fs: ler('fs595-cores.json'), vl: ler('vallejo-cores.json'), mr: ler('mrcolor-cores.json'), hb: ler('humbrol-cores.json'),
   ral: ler('ral-cores.json'), ak: ler('ak-cores.json'), am: ler('ammo-cores.json'), sc: ler('scale75-cores.json'),
   tc: ler('tomcolors-cores.json'), px: ler('phoenix-cores.json'), tl: ler('talento-cores.json'), al: ler('acrilex-linhas-cores.json'),
-  ar: ler('artesania-cores.json'), oc: ler('occre-cores.json'), cx: ler('createx-cores.json'), kl: ler('kaleido-cores.json'),
+  ar: ler('artesania-cores.json'), oc: ler('occre-cores.json'), cx: ler('createx-cores.json'), kl: ler('kaleido-cores.json'), bs: ler('bs381c-cores.json'), rlm: ler('rlm-cores.json'),
 });
 const ar = catalogos.artesania;
 const por = Object.fromEntries(ar.map((p) => [p.code, p]));

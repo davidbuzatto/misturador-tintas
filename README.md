@@ -3,7 +3,7 @@
 **Português** · [English](README.en.md)
 
 Aplicativo web para **plastimodelismo**: você escolhe a linha de tintas que tem (Acrilex, Tamiya, Vallejo, Mr. Hobby,
-Humbrol, AK, AMMO, Scale75, Tom Colors, Phoenix, Talento, Artesanía Latina, OcCre, Createx, Kaleido…), a cor que quer alcançar (de qualquer um de 18 catálogos, inclusive FS 595 e RAL) e o app calcula a
+Humbrol, AK, AMMO, Scale75, Tom Colors, Phoenix, Talento, Artesanía Latina, OcCre, Createx, Kaleido…), a cor que quer alcançar (de qualquer um de 20 catálogos, inclusive as normas FS 595, RAL, BS 381C e RLM) e o app calcula a
 mistura. A tinta é tratada como **pigmento** (modelo espectral de Kubelka-Munk), não como uma média de RGB, e é isso que
 faz a previsão chegar perto do que acontece na bancada. JavaScript puro, módulos ES, **sem build e sem dependências**.
 
@@ -13,7 +13,7 @@ faz a previsão chegar perto do que acontece na bancada. JavaScript puro, módul
   (diferença de cor percebida) até o alvo e quatro modelos de mistura lado a lado (pigmento × RGB).
 - **Sugere receitas:** a busca automática encontra misturas de 1 a 4 tintas que se aproximam do alvo, opcionalmente só com
   as tintas que você tem.
-- **Cor-alvo de qualquer catálogo:** mais de 5.000 cores em 18 catálogos, ou uma cor livre, escolhida num seletor próprio (quadrado de saturação e brilho, barra de matiz, código hex e, no Chrome e no Edge do computador, conta-gotas para pegar uma cor da tela) (a opção "Mostrar acabamento" exibe fosca, brilhante, metálica etc. nas amostras).
+- **Cor-alvo de qualquer catálogo:** mais de 5.000 cores em 20 catálogos, ou uma cor livre, escolhida num seletor próprio (quadrado de saturação e brilho, barra de matiz, código hex e, no Chrome e no Edge do computador, conta-gotas para pegar uma cor da tela) (a opção "Mostrar acabamento" exibe fosca, brilhante, metálica etc. nas amostras).
 - **Equivalentes em outras marcas:** para o alvo (ou para a mistura calculada), as tintas mais parecidas em cada marca
   (por ΔE00) e, quando o fabricante declara a equivalência, um selo **AMMO** ou **AK**.
 - **Catálogos completos:** botão no topo da página que abre todas as tintas de cada marca, inclusive as metálicas,
@@ -67,11 +67,13 @@ amostra diluída): servem para consulta, mas não entram como ingredientes das m
 |---|---:|---|---|
 | Tamiya | 181 | Acrílica, Lacquer | imagens do site oficial (cor dominante da região central) |
 | Revell | 171 | Aqua Color, Email Color | site oficial (mediana da esfera de cor) |
+| BS 381C (British Standard) | 122 | — | [Scalemates](https://www.scalemates.com/colors/palette.php?id=4) (cores de tela, com nomes em inglês) |
 | FS 595 (AMS-STD-595) | 653 | — | <https://ams-std-595-color.com/> |
 | Vallejo | 892 | Model Color, Model Air, Game Color, Game Air, Xpress, Mecha, True Metallic, Liquid Metal, Premium | lista e nomes do *Catalogue 2026* (PDF); as cores vêm do site oficial (o trapézio pintado na foto de cada tinta), que corrige a Mecha Color (escurecida no PDF) e as metálicas. As amostras em degradê no site (metálicas True Metallic e Liquid Metal, washes, efeitos, a maior parte da Xpress) ficam como aproximadas. A Premium Color, que não está nas páginas do site, segue com a cor do PDF |
 | Mr. Hobby (Gunze) | 443 | Mr. Color, Aqueous Hobby Color, Acrysion | *Catalogue 2024-2025* (PDF) |
 | Humbrol | 147 | Acrílicas | imagens do site <https://uk.humbrol.com/catalogue> |
 | RAL Classic | 216 | — | <https://www.ralcolorchart.com/ral-classic/> |
+| RLM (Luftwaffe) | 42 | — | [Scalemates](https://www.scalemates.com/colors/palette.php?id=2) (cores de tela; o Scalemates só dá o número, então o nome é o código, "RLM 02") |
 | AK | 177 | Standard, Civil, Military | catálogo Real Colors (PDF) |
 | AMMO by Mig | 417 | Acrylic Colors, ATOM | *Catalogue 2024* (PDF) |
 | Scale75 | 549 | Scalecolor (com Metal n' Alchemy e Inktense), Fantasy & Games, Warfront, Instant Colors, FX Fluor, Scalecolor Artist, Flow (óleo), Drop & Paint, Scalecolor Games | site oficial <https://scale75.com> (amostras de pincel; a Drop & Paint e a Scalecolor Games só têm a foto do frasco, e a cor é aproximada) |

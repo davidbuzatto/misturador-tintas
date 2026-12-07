@@ -8,7 +8,7 @@ export default {
   'app.title': 'Misturador de Tintas',
   'app.subtitle':
     'Calcule misturas de tinta para plastimodelismo: escolha a linha de tintas que você tem, a cor que quer alcançar ' +
-    '(de qualquer catálogo, inclusive FS 595 e RAL) e veja a receita. A tinta é tratada como <b>pigmento</b> ' +
+    '(de qualquer catálogo, inclusive as normas FS 595, RAL, BS 381C e RLM) e veja a receita. A tinta é tratada como <b>pigmento</b> ' +
     '(modelo espectral de Kubelka-Munk), não como média de RGB.',
   'app.error':
     'Não foi possível iniciar o aplicativo: {erro}. Se você abriu o arquivo direto do disco (file://), sirva a pasta por HTTP (veja o README).',
@@ -200,7 +200,7 @@ export default {
   'target.help':
     'Escolha a cor que você quer reproduzir, em qualquer catálogo; “Livre” permite escolher qualquer cor. Digite para filtrar por código ou nome. Pelo teclado, use Tab para navegar e Enter para escolher.',
   'own.tag': 'tenho',
-  'own.help': 'Tintas que você tem: botão direito (no computador) ou toque longo (no celular) sobre uma tinta marcam “tenho esta tinta”, e a borda fica verde. Repita para desmarcar. A marca vale em todo o app: na janela de adicionar tinta, nos catálogos completos e nas cores-alvo (FS 595 e RAL são cartelas de norma e não têm marca).',
+  'own.help': 'Tintas que você tem: botão direito (no computador) ou toque longo (no celular) sobre uma tinta marcam “tenho esta tinta”, e a borda fica verde. Repita para desmarcar. A marca vale em todo o app: na janela de adicionar tinta, nos catálogos completos e nas cores-alvo (FS 595, RAL, BS 381C e RLM são cartelas de norma e não têm marca).',
   'own.yes': '✓ tenho esta tinta',
   'own.no': 'Marcar “tenho esta tinta”',
   'target.search': 'Buscar código ou nome…',

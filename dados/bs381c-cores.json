@@ -1,0 +1,612 @@
+[
+ {
+  "code": "101",
+  "name": "Sky Blue",
+  "hex": "#94bfac"
+ },
+ {
+  "code": "102",
+  "name": "Turquoise Blue",
+  "hex": "#5b9291"
+ },
+ {
+  "code": "103",
+  "name": "Peacock Blue",
+  "hex": "#3b6879"
+ },
+ {
+  "code": "104",
+  "name": "Azure Blue",
+  "hex": "#264d7e"
+ },
+ {
+  "code": "105",
+  "name": "Oxford blue",
+  "hex": "#1f3057"
+ },
+ {
+  "code": "106",
+  "name": "Royal Blue",
+  "hex": "#2a283d"
+ },
+ {
+  "code": "107",
+  "name": "Strong Blue / Pacific Blue",
+  "hex": "#3a73a9"
+ },
+ {
+  "code": "108",
+  "name": "Aircraft Blue",
+  "hex": "#173679"
+ },
+ {
+  "code": "109",
+  "name": "Middle Blue / Anchusa",
+  "hex": "#1c5680"
+ },
+ {
+  "code": "110",
+  "name": "Roundel Blue",
+  "hex": "#2c3e75"
+ },
+ {
+  "code": "111",
+  "name": "Sky Blue",
+  "hex": "#8cc5bb"
+ },
+ {
+  "code": "112",
+  "name": "Arctic Blue / Fiesta Blue",
+  "hex": "#78adc2"
+ },
+ {
+  "code": "113",
+  "name": "Deep Saxe Blue",
+  "hex": "#3f687d"
+ },
+ {
+  "code": "114",
+  "name": "Rail Blue",
+  "hex": "#1f4b61"
+ },
+ {
+  "code": "115",
+  "name": "Cobalt Blue",
+  "hex": "#5f88c1"
+ },
+ {
+  "code": "166",
+  "name": "French Blue",
+  "hex": "#2458af"
+ },
+ {
+  "code": "172",
+  "name": "Pale Rundel Blue",
+  "hex": "#a7c6eb"
+ },
+ {
+  "code": "174",
+  "name": "Orient Blue",
+  "hex": "#64a0aa"
+ },
+ {
+  "code": "175",
+  "name": "Light French Blue",
+  "hex": "#4f81c5"
+ },
+ {
+  "code": "210",
+  "name": "Sky",
+  "hex": "#bbc9a5"
+ },
+ {
+  "code": "216",
+  "name": "Eau De Nil",
+  "hex": "#bcd890"
+ },
+ {
+  "code": "217",
+  "name": "Sea Green",
+  "hex": "#96bf65"
+ },
+ {
+  "code": "218",
+  "name": "Grass Green",
+  "hex": "#698b47"
+ },
+ {
+  "code": "220",
+  "name": "Olive Green",
+  "hex": "#4b5729"
+ },
+ {
+  "code": "221",
+  "name": "Brilliant Green",
+  "hex": "#507d3a"
+ },
+ {
+  "code": "222",
+  "name": "LightBbronze Green",
+  "hex": "#6a7031"
+ },
+ {
+  "code": "223",
+  "name": "Middle Bronze Green",
+  "hex": "#49523a"
+ },
+ {
+  "code": "224",
+  "name": "Deep Bronze Green",
+  "hex": "#3e4630"
+ },
+ {
+  "code": "225",
+  "name": "Light Brunswick Green",
+  "hex": "#406a28"
+ },
+ {
+  "code": "226",
+  "name": "Mid Brunswick Green",
+  "hex": "#33533b"
+ },
+ {
+  "code": "227",
+  "name": "Deep Brunswick Green",
+  "hex": "#254432"
+ },
+ {
+  "code": "228",
+  "name": "Emerald green / Viridian",
+  "hex": "#428b64"
+ },
+ {
+  "code": "241",
+  "name": "Dark Green",
+  "hex": "#4f5241"
+ },
+ {
+  "code": "262",
+  "name": "Bold Green",
+  "hex": "#44945e"
+ },
+ {
+  "code": "267",
+  "name": "Deep Chrome Green / Traffic Green",
+  "hex": "#476a4c"
+ },
+ {
+  "code": "275",
+  "name": "Opaline Green",
+  "hex": "#8fc693"
+ },
+ {
+  "code": "278",
+  "name": "Light Olive Green",
+  "hex": "#87965a"
+ },
+ {
+  "code": "280",
+  "name": "Verdigris Green",
+  "hex": "#68ab77"
+ },
+ {
+  "code": "282",
+  "name": "Forest Green",
+  "hex": "#506b52"
+ },
+ {
+  "code": "283",
+  "name": "Aircraft Grey Green",
+  "hex": "#7e8f6e"
+ },
+ {
+  "code": "284",
+  "name": "Spruce Green",
+  "hex": "#6b6f5a"
+ },
+ {
+  "code": "285",
+  "name": "NATO Green",
+  "hex": "#5f5c4b"
+ },
+ {
+  "code": "298",
+  "name": "Olive Drab",
+  "hex": "#4f5138"
+ },
+ {
+  "code": "309",
+  "name": "Canary Yellow",
+  "hex": "#feec04"
+ },
+ {
+  "code": "310",
+  "name": "Primrose",
+  "hex": "#fef963"
+ },
+ {
+  "code": "315",
+  "name": "Grapefruit",
+  "hex": "#fef96a"
+ },
+ {
+  "code": "320",
+  "name": "Light Brown",
+  "hex": "#9e7339"
+ },
+ {
+  "code": "337",
+  "name": "Very Dark Drab",
+  "hex": "#4c4a3c"
+ },
+ {
+  "code": "350",
+  "name": "Dark Earth",
+  "hex": "#7b6b4f"
+ },
+ {
+  "code": "352",
+  "name": "Pale Cream",
+  "hex": "#fced96"
+ },
+ {
+  "code": "353",
+  "name": "Deep Cream",
+  "hex": "#fdf07a"
+ },
+ {
+  "code": "355",
+  "name": "Lemon",
+  "hex": "#fdd906"
+ },
+ {
+  "code": "356",
+  "name": "Golden Yellow",
+  "hex": "#fcc808"
+ },
+ {
+  "code": "358",
+  "name": "Light Buff",
+  "hex": "#f6c870"
+ },
+ {
+  "code": "359",
+  "name": "Middle Buff",
+  "hex": "#dbac50"
+ },
+ {
+  "code": "361",
+  "name": "Light Stone",
+  "hex": "#d4b97d"
+ },
+ {
+  "code": "362",
+  "name": "Middle Stone",
+  "hex": "#ac7c42"
+ },
+ {
+  "code": "363",
+  "name": "Bold Yellow",
+  "hex": "#eec200"
+ },
+ {
+  "code": "365",
+  "name": "Vellum",
+  "hex": "#f4f0bd"
+ },
+ {
+  "code": "366",
+  "name": "Light Beige",
+  "hex": "#f5e7a1"
+ },
+ {
+  "code": "367",
+  "name": "Manilla",
+  "hex": "#fef6bf"
+ },
+ {
+  "code": "369",
+  "name": "Biscuit",
+  "hex": "#feeba8"
+ },
+ {
+  "code": "380",
+  "name": "Camouflage Desert Sand",
+  "hex": "#bba38a"
+ },
+ {
+  "code": "384",
+  "name": "Light Straw",
+  "hex": "#eedfa5"
+ },
+ {
+  "code": "388",
+  "name": "Beige",
+  "hex": "#e4cf93"
+ },
+ {
+  "code": "389",
+  "name": "Camouflage Beige",
+  "hex": "#b2a788"
+ },
+ {
+  "code": "411",
+  "name": "Middle Brown",
+  "hex": "#74542f"
+ },
+ {
+  "code": "412",
+  "name": "Dark Brown",
+  "hex": "#5c422e"
+ },
+ {
+  "code": "414",
+  "name": "Golden Brown",
+  "hex": "#a86c29"
+ },
+ {
+  "code": "420",
+  "name": "Dark Camouflage Desert Sand",
+  "hex": "#a89177"
+ },
+ {
+  "code": "435",
+  "name": "Camouflage Red",
+  "hex": "#845b4d"
+ },
+ {
+  "code": "436",
+  "name": "Dark Camouflage Brown",
+  "hex": "#564b47"
+ },
+ {
+  "code": "444",
+  "name": "Terracotta",
+  "hex": "#a65341"
+ },
+ {
+  "code": "445",
+  "name": "Venetian Red",
+  "hex": "#83422b"
+ },
+ {
+  "code": "446",
+  "name": "Red Oxide",
+  "hex": "#774430"
+ },
+ {
+  "code": "447",
+  "name": "Salmon Pink",
+  "hex": "#f3b28b"
+ },
+ {
+  "code": "448",
+  "name": "Deep Indian Red",
+  "hex": "#67403a"
+ },
+ {
+  "code": "449",
+  "name": "Light Purple Brown",
+  "hex": "#693b3f"
+ },
+ {
+  "code": "450",
+  "name": "Dark Earth",
+  "hex": "#745f46"
+ },
+ {
+  "code": "452",
+  "name": "Dark Crimson",
+  "hex": "#613339"
+ },
+ {
+  "code": "453",
+  "name": "Shell Pink",
+  "hex": "#fbded6"
+ },
+ {
+  "code": "454",
+  "name": "Pale Roundel Red",
+  "hex": "#e8a1a2"
+ },
+ {
+  "code": "460",
+  "name": "Deep Buff",
+  "hex": "#bd8f56"
+ },
+ {
+  "code": "473",
+  "name": "Gulf Red",
+  "hex": "#793932"
+ },
+ {
+  "code": "489",
+  "name": "Leaf Brown",
+  "hex": "#8d5b41"
+ },
+ {
+  "code": "499",
+  "name": "Service Brown",
+  "hex": "#59493e"
+ },
+ {
+  "code": "537",
+  "name": "Signal Red",
+  "hex": "#dd3420"
+ },
+ {
+  "code": "538",
+  "name": "Post Office Red / Cherry",
+  "hex": "#c41c22"
+ },
+ {
+  "code": "539",
+  "name": "Currant Red",
+  "hex": "#d21e2b"
+ },
+ {
+  "code": "540",
+  "name": "Crimson",
+  "hex": "#8b1a32"
+ },
+ {
+  "code": "541",
+  "name": "Maroon",
+  "hex": "#471b21"
+ },
+ {
+  "code": "542",
+  "name": "Ruby",
+  "hex": "#982d57"
+ },
+ {
+  "code": "557",
+  "name": "Light Orange",
+  "hex": "#ef841e"
+ },
+ {
+  "code": "564",
+  "name": "Bold Red",
+  "hex": "#dd3524"
+ },
+ {
+  "code": "568",
+  "name": "Apricot",
+  "hex": "#fb9c06"
+ },
+ {
+  "code": "592",
+  "name": "International Orange",
+  "hex": "#e45523"
+ },
+ {
+  "code": "593",
+  "name": "Rail red / Azo Orange",
+  "hex": "#f24816"
+ },
+ {
+  "code": "626",
+  "name": "Camouflage Grey",
+  "hex": "#a0a9aa"
+ },
+ {
+  "code": "627",
+  "name": "Light AIrcraft Grey",
+  "hex": "#bec0b8"
+ },
+ {
+  "code": "629",
+  "name": "Dark Camouflage Grey /",
+  "hex": "#7a838b"
+ },
+ {
+  "code": "630",
+  "name": "French Grey",
+  "hex": "#a5ad98"
+ },
+ {
+  "code": "631",
+  "name": "Light Grey",
+  "hex": "#9aaa9f"
+ },
+ {
+  "code": "632",
+  "name": "Dark Admiralty Grey",
+  "hex": "#6b7477"
+ },
+ {
+  "code": "633",
+  "name": "RAF Blue Grey",
+  "hex": "#424c53"
+ },
+ {
+  "code": "634",
+  "name": "Slate",
+  "hex": "#6f7264"
+ },
+ {
+  "code": "635",
+  "name": "Lead",
+  "hex": "#525b55"
+ },
+ {
+  "code": "636",
+  "name": "Pru Blue",
+  "hex": "#5f7682"
+ },
+ {
+  "code": "637",
+  "name": "Medium Sea Grey",
+  "hex": "#8e9b9c"
+ },
+ {
+  "code": "638",
+  "name": "Dark Sea Grey",
+  "hex": "#6c7377"
+ },
+ {
+  "code": "639",
+  "name": "Light Slate Grey",
+  "hex": "#667563"
+ },
+ {
+  "code": "640",
+  "name": "Extra Dark Sea Grey",
+  "hex": "#566164"
+ },
+ {
+  "code": "641",
+  "name": "Dark Green",
+  "hex": "#484838"
+ },
+ {
+  "code": "642",
+  "name": "Night",
+  "hex": "#282b2f"
+ },
+ {
+  "code": "671",
+  "name": "Middle Graphite",
+  "hex": "#4e5355"
+ },
+ {
+  "code": "676",
+  "name": "Light Weatherwork Grey",
+  "hex": "#a9b7b9"
+ },
+ {
+  "code": "677",
+  "name": "Dark Weatherwork Grey",
+  "hex": "#676f76"
+ },
+ {
+  "code": "692",
+  "name": "Smoke Grey",
+  "hex": "#7b93a3"
+ },
+ {
+  "code": "693",
+  "name": "Aircraft Grey",
+  "hex": "#88918d"
+ },
+ {
+  "code": "694",
+  "name": "Dove Grey",
+  "hex": "#909a92"
+ },
+ {
+  "code": "697",
+  "name": "Light Admiralty Grey",
+  "hex": "#b6d3cc"
+ },
+ {
+  "code": "796",
+  "name": "Dark Violet",
+  "hex": "#6e4a75"
+ },
+ {
+  "code": "797",
+  "name": "Light Violet",
+  "hex": "#c9a8ce"
+ }
+]

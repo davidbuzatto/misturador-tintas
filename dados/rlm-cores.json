@@ -1,0 +1,212 @@
+[
+ {
+  "code": "00",
+  "name": "RLM 00",
+  "hex": "#faf7f1"
+ },
+ {
+  "code": "01",
+  "name": "RLM 01",
+  "hex": "#9b9d9f"
+ },
+ {
+  "code": "02",
+  "name": "RLM 02",
+  "hex": "#767465"
+ },
+ {
+  "code": "03",
+  "name": "RLM 03",
+  "hex": "#a09f9f"
+ },
+ {
+  "code": "04",
+  "name": "RLM 04",
+  "hex": "#e4a400"
+ },
+ {
+  "code": "05",
+  "name": "RLM 05",
+  "hex": "#cfb268"
+ },
+ {
+  "code": "11",
+  "name": "RLM 11",
+  "hex": "#55564f"
+ },
+ {
+  "code": "21",
+  "name": "RLM 21",
+  "hex": "#ede3d3"
+ },
+ {
+  "code": "22",
+  "name": "RLM 22",
+  "hex": "#262627"
+ },
+ {
+  "code": "23",
+  "name": "RLM 23",
+  "hex": "#9e1519"
+ },
+ {
+  "code": "24",
+  "name": "RLM 24",
+  "hex": "#2d4a6e"
+ },
+ {
+  "code": "25",
+  "name": "RLM 25",
+  "hex": "#33735f"
+ },
+ {
+  "code": "26",
+  "name": "RLM 26",
+  "hex": "#8c4832"
+ },
+ {
+  "code": "27",
+  "name": "RLM 27",
+  "hex": "#f3bc00"
+ },
+ {
+  "code": "28",
+  "name": "RLM 28",
+  "hex": "#3a1108"
+ },
+ {
+  "code": "41",
+  "name": "RLM 41",
+  "hex": "#51585b"
+ },
+ {
+  "code": "42",
+  "name": "RLM 42",
+  "hex": "#575d5e"
+ },
+ {
+  "code": "61",
+  "name": "RLM 61",
+  "hex": "#3b3332"
+ },
+ {
+  "code": "62",
+  "name": "RLM 62",
+  "hex": "#4e533a"
+ },
+ {
+  "code": "63",
+  "name": "RLM 63",
+  "hex": "#979799"
+ },
+ {
+  "code": "64",
+  "name": "RLM 64",
+  "hex": "#3c3727"
+ },
+ {
+  "code": "65",
+  "name": "RLM 65",
+  "hex": "#b7c6cd"
+ },
+ {
+  "code": "66",
+  "name": "RLM 66",
+  "hex": "#2f3335"
+ },
+ {
+  "code": "67",
+  "name": "RLM 67",
+  "hex": "#f1e9d2"
+ },
+ {
+  "code": "68",
+  "name": "RLM 68",
+  "hex": "#6c7454"
+ },
+ {
+  "code": "69",
+  "name": "RLM 69",
+  "hex": "#595c57"
+ },
+ {
+  "code": "70",
+  "name": "RLM 70",
+  "hex": "#282c25"
+ },
+ {
+  "code": "71",
+  "name": "RLM 71",
+  "hex": "#414539"
+ },
+ {
+  "code": "72",
+  "name": "RLM 72",
+  "hex": "#28322a"
+ },
+ {
+  "code": "73",
+  "name": "RLM 73",
+  "hex": "#3b3b31"
+ },
+ {
+  "code": "74",
+  "name": "RLM 74",
+  "hex": "#4e5157"
+ },
+ {
+  "code": "75",
+  "name": "RLM 75",
+  "hex": "#8d959b"
+ },
+ {
+  "code": "76",
+  "name": "RLM 76",
+  "hex": "#a0b2a1"
+ },
+ {
+  "code": "77",
+  "name": "RLM 77",
+  "hex": "#c1c5c0"
+ },
+ {
+  "code": "78",
+  "name": "RLM 78",
+  "hex": "#718a84"
+ },
+ {
+  "code": "79",
+  "name": "RLM 79",
+  "hex": "#f1c98e"
+ },
+ {
+  "code": "80",
+  "name": "RLM 80",
+  "hex": "#282b1a"
+ },
+ {
+  "code": "81",
+  "name": "RLM 81",
+  "hex": "#37241e"
+ },
+ {
+  "code": "82",
+  "name": "RLM 82",
+  "hex": "#383b32"
+ },
+ {
+  "code": "83",
+  "name": "RLM 83",
+  "hex": "#3b3b31"
+ },
+ {
+  "code": "84",
+  "name": "RLM 84",
+  "hex": "#a3b8ad"
+ },
+ {
+  "code": "99",
+  "name": "RLM 99",
+  "hex": "#87966a"
+ }
+]

@@ -71,8 +71,8 @@ export function acabamentoDe(aba, p) {
 /** Cálculo de {@link acabamentoDe}, sem cache. */
 function calcular(aba, p) {
   const declarado = p.finish ? DECLARADO[p.finish.toLowerCase()] || null : null;
-  // FS 595 e RAL são cartelas de cor de norma (nomes como "Steel Blue" ou "Gold" não indicam tinta metálica)
-  if (aba === 'fs595' || aba === 'ral') return { tipo: declarado, inferido: false };
+  // FS 595, RAL, BS 381C e RLM são cartelas de cor de norma (nomes como "Steel Blue" ou "Gold" não indicam tinta metálica)
+  if (aba === 'fs595' || aba === 'ral' || aba === 'bs' || aba === 'rlm') return { tipo: declarado, inferido: false };
   const nome = p.name || '';
 
   if (NOME_METAL.test(nome) && !NOME_NAO_METAL.test(nome)) return { tipo: 'metallic', inferido: declarado !== 'metallic' };

@@ -9,7 +9,7 @@
  * - Só mexe em pedidos GET da própria origem; o resto (por exemplo, as páginas em `catalogos/`) segue pela rede.
  */
 
-const VERSAO = 'misturador-v1.0.8';
+const VERSAO = 'misturador-v2.0.0';
 
 const ARQUIVOS = [
   './',
@@ -55,6 +55,7 @@ const ARQUIVOS = [
   'dados/acrilex-linhas-cores.json',
   'dados/ak-cores.json',
   'dados/ammo-cores.json',
+  'dados/bs381c-cores.json',
   'dados/artesania-cores.json',
   'dados/createx-cores.json',
   'dados/fs595-cores.json',
@@ -65,6 +66,7 @@ const ARQUIVOS = [
   'dados/phoenix-cores.json',
   'dados/ral-cores.json',
   'dados/revell-cores-oficial.json',
+  'dados/rlm-cores.json',
   'dados/scale75-cores.json',
   'dados/talento-cores.json',
   'dados/tamiya-cores-oficial.json',

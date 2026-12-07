@@ -35,12 +35,12 @@ import { lineName, t } from '../i18n/index.js';
  * (seletor de cor), sempre por último.
  */
 export const TARGET_TABS = [
-  'acrilex', 'ak', 'ammo', 'artesania', 'createx', 'fs595', 'humbrol', 'kaleido', 'mrhobby', 'occre', 'phoenix', 'ral',
-  'revell', 'scale75', 'talento', 'tamiya', 'tomcolors', 'vallejo', 'free',
+  'acrilex', 'ak', 'ammo', 'artesania', 'bs', 'createx', 'fs595', 'humbrol', 'kaleido', 'mrhobby', 'occre', 'phoenix', 'ral',
+  'revell', 'rlm', 'scale75', 'talento', 'tamiya', 'tomcolors', 'vallejo', 'free',
 ];
 
 /** Cartelas de cor de norma (não são tintas que se compram): não têm marca "tenho". */
-export const CARTELAS = ['fs595', 'ral'];
+export const CARTELAS = ['fs595', 'ral', 'rlm', 'bs'];
 
 /**
  * A aba é o catálogo de uma marca de tintas (e não uma cartela de norma nem a cor livre)?
@@ -84,6 +84,8 @@ export const CATALOG_NAMES = {
   artesania: 'Artesanía Latina',
   occre: 'OcCre',
   createx: 'Createx',
+  bs: 'BS 381C',
+  rlm: 'RLM',
   kaleido: 'Kaleido',
   acrilex: 'Acrilex',
 };
@@ -117,15 +119,15 @@ function revellLabel(d) {
 
 /**
  * Monta os catálogos normalizados a partir dos JSONs brutos (função pura, sem rede).
- * @param {{ac: object[], tm: object[], rv: object[], fs: object[], vl: object[], mr: object[], hb: object[], ral: object[], ak: object[], am: object[], sc?: object[], tc?: object[], px?: object[], tl?: object[], al?: object[], ar?: object[], oc?: object[], cx?: object[], kl?: object[]}} raw conteúdo de
+ * @param {{ac: object[], tm: object[], rv: object[], fs: object[], vl: object[], mr: object[], hb: object[], ral: object[], ak: object[], am: object[], sc?: object[], tc?: object[], px?: object[], tl?: object[], al?: object[], ar?: object[], oc?: object[], cx?: object[], kl?: object[], bs?: object[], rlm?: object[]}} raw conteúdo de
  *        `acrilex-cores-oficial`, `tamiya-cores-oficial`, `revell-cores-oficial`,
  *        `fs595-cores`, `vallejo-cores`, `mrcolor-cores`, `humbrol-cores`, `ral-cores`, `ak-cores`, `ammo-cores`, `scale75-cores`, `tomcolors-cores`, `phoenix-cores` e `talento-cores`.
  * @returns {Object<string, CatalogPaint[]>} catálogos por chave
- *          (`acrilex`, `tamiya`, `revell`, `fs595`, `vallejo`, `mrhobby`, `humbrol`, `ral`, `ak`, `ammo`, `scale75`, `tomcolors`, `phoenix`, `talento`, `artesania`, `occre`, `createx`, `kaleido`).
+ *          (`acrilex`, `tamiya`, `revell`, `fs595`, `vallejo`, `mrhobby`, `humbrol`, `ral`, `ak`, `ammo`, `scale75`, `tomcolors`, `phoenix`, `talento`, `artesania`, `occre`, `createx`, `kaleido`, `bs`, `rlm`).
  *          Os catálogos com várias linhas (`tamiya`, `revell`, `vallejo`, `mrhobby`, `ak`, `ammo`, `scale75`, `tomcolors`, `phoenix`, `talento`)
  *          marcam cada tinta com `line`.
  */
-export function buildCatalogs({ ac, tm, rv, fs, vl, mr, hb, ral, ak, am, sc = [], tc = [], px = [], tl = [], al = [], ar = [], oc = [], cx = [], kl = [] }) {
+export function buildCatalogs({ ac, tm, rv, fs, vl, mr, hb, ral, ak, am, sc = [], tc = [], px = [], tl = [], al = [], ar = [], oc = [], cx = [], kl = [], bs = [], rlm = [] }) {
   // Tamiya: aditivos (sem cor) ficam de fora; linhas por base química (acrílica primeiro)
   const tamiya = (base, line) =>
     tm.filter((d) => d.hex && !d.aditivo && d.base === base).map((d) => ({ code: d.code, name: d.name, hex: d.hex, line }));
@@ -172,6 +174,10 @@ export function buildCatalogs({ ac, tm, rv, fs, vl, mr, hb, ral, ak, am, sc = []
     })),
     // RAL Classic: o código é o número RAL (ex.: "7016"); o nome é o oficial em inglês
     ral: ral.map((d) => ({ code: d.code, name: d.name, hex: d.hex })),
+    // Cartelas de norma do Scalemates (cores de tela, não valores oficiais): British Standard BS 381C (com nomes) e RLM
+    // (a Luftwaffe; o Scalemates só dá o número, e o nome é o próprio código)
+    bs: bs.map((d) => ({ code: d.code, name: d.name, hex: d.hex })),
+    rlm: rlm.map((d) => ({ code: d.code, name: d.name, hex: d.hex })),
     // AK Real Colors (lacquer): as seções Standard, Civil e Military viram "linhas" na interface
     ak: ak.map((d) => ({
       code: d.code,
@@ -265,7 +271,7 @@ export function buildCatalogs({ ac, tm, rv, fs, vl, mr, hb, ral, ak, am, sc = []
  * @returns {Promise<Object<string, CatalogPaint[]>>} catálogos por chave (ver {@link buildCatalogs}).
  */
 export async function loadCatalogs() {
-  const [ac, tm, rv, fs, vl, mr, hb, ral, ak, am, sc, tc, px, tl, al, ar, oc, cx, kl] = await Promise.all([
+  const [ac, tm, rv, fs, vl, mr, hb, ral, ak, am, sc, tc, px, tl, al, ar, oc, cx, kl, bs, rlm] = await Promise.all([
     // (a ordem segue a de `buildCatalogs`)
     loadJson('acrilex-cores-oficial.json'),
     loadJson('tamiya-cores-oficial.json'),
@@ -286,8 +292,10 @@ export async function loadCatalogs() {
     loadJson('occre-cores.json'),
     loadJson('createx-cores.json'),
     loadJson('kaleido-cores.json'),
+    loadJson('bs381c-cores.json'),
+    loadJson('rlm-cores.json'),
   ]);
-  return buildCatalogs({ ac, tm, rv, fs, vl, mr, hb, ral, ak, am, sc, tc, px, tl, al, ar, oc, cx, kl });
+  return buildCatalogs({ ac, tm, rv, fs, vl, mr, hb, ral, ak, am, sc, tc, px, tl, al, ar, oc, cx, kl, bs, rlm });
 }
 
 /**

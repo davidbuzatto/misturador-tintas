@@ -7,7 +7,7 @@ export default {
   'app.title': 'Paint Mixer',
   'app.subtitle':
     'Compute paint mixes for scale modeling: pick the paint line you own, the color you want to match ' +
-    '(from any catalog, including FS 595 and RAL) and get a recipe. Paint is treated as <b>pigment</b> ' +
+    '(from any catalog, including the FS 595, RAL, BS 381C and RLM standards) and get a recipe. Paint is treated as <b>pigment</b> ' +
     '(Kubelka-Munk spectral model), not as an RGB average.',
   'app.error':
     'The app could not start: {erro}. If you opened the file straight from disk (file://), serve the folder over HTTP (see the README).',
@@ -199,7 +199,7 @@ export default {
   'target.help':
     'Pick the color you want to reproduce, from any catalog; “Free” lets you choose any color. Type to filter by code or name. With the keyboard, use Tab to move around and Enter to choose.',
   'own.tag': 'owned',
-  'own.help': 'Paints you own: right-click (on a computer) or long press (on a phone) on a paint marks “I own this paint”, and the border turns green. Repeat to unmark. The mark applies across the app: in the add-paint window, the full catalogs and the target colors (FS 595 and RAL are standard charts and cannot be marked).',
+  'own.help': 'Paints you own: right-click (on a computer) or long press (on a phone) on a paint marks “I own this paint”, and the border turns green. Repeat to unmark. The mark applies across the app: in the add-paint window, the full catalogs and the target colors (FS 595, RAL, BS 381C and RLM are standard charts and cannot be marked).',
   'own.yes': '✓ I own this paint',
   'own.no': 'Mark “I own this paint”',
   'target.search': 'Search code or name…',

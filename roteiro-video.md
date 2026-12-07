@@ -23,7 +23,7 @@ Projetos e Backup.
 **Fala:** "Este é o Misturador de Tintas, uma ferramenta gratuita para plastimodelismo. Você escolhe a linha de tintas que
 tem, a cor que quer alcançar, e o app calcula a mistura. A diferença para uma simples média de cores é que a tinta é
 tratada como pigmento: o app usa um modelo de mistura espectral, o de Kubelka-Munk, que se comporta como tinta na
-bancada, e não como luz na tela. São 18 catálogos de marcas, mais de 5.000 cores, em português e em inglês, e funciona
+bancada, e não como luz na tela. São 20 catálogos de marcas, mais de 5.000 cores, em português e em inglês, e funciona
 no navegador ou instalado no celular. Vou mostrar tudo, do começo ao fim."
 
 ## 2. Card 1: a linha de tintas que você tem (1:00–3:30)
@@ -56,9 +56,10 @@ quantidade."
 2. A **busca** por código ou nome (digite "XF-18" na Tamiya, por exemplo).
 3. **Mostrar acabamento**: as etiquetas Fosca, Brilhante, Metálica etc. As metálicas têm a amostra com brilho, e as
    cores aproximadas aparecem com "≈ aprox." (passe o mouse para ver o motivo).
-4. FS 595 e RAL: são cartelas de norma, úteis como alvo para cores militares e industriais.
-5. O **?** do card e a marcação "tenho" direto nas cores-alvo, com a borda verde (nas cartelas FS 595 e RAL não há
-   marca, porque não são tintas que se compram).
+4. FS 595, RAL, BS 381C (britânica) e RLM (Luftwaffe): são cartelas de norma, úteis como alvo para cores militares e
+   industriais; por isso não têm a marca "tenho".
+5. O **?** do card e a marcação "tenho" direto nas cores-alvo, com a borda verde (nas cartelas de norma, FS 595, RAL,
+   BS 381C e RLM, não há marca, porque não são tintas que se compram).
 6. A aba **Livre**: o quadrado de saturação e brilho, a barra de matiz, os campos **hex** e **R G B**, e o
    **Conta-gotas** pegando uma cor da foto de referência.
 
@@ -188,8 +189,9 @@ correções de cores são muito bem-vindas. Bons modelos!"
 
 ---
 
-**Para encurtar (versão de uns 10 minutos):** faça os blocos 1, 2, 3, 4, 7 e 12, e diga em uma frase cada um dos blocos 5, 6,
-8, 9 e 11.
+**Para encurtar (versão de uns 10 minutos):** faça por inteiro os blocos 1, 2, 3, 4, 9 e 12, e diga em uma frase cada um
+dos blocos 5, 6, 7, 8, 10 e 11 (por exemplo: "tem também equivalentes em outras marcas, receitas salvas, projetos por modelo
+e backup, e dá para instalar no celular").
 
 **Ideias de cortes curtos para redes sociais**
 - A cor livre com o conta-gotas pegando a cor de uma foto (30 s).

@@ -7,6 +7,8 @@ necessários para usar o aplicativo**: os JSONs já estão no repositório. Serv
 |---|---|---|---|
 | `extrair-fs595.mjs` | site <https://ams-std-595-color.com/> | rede | `dados/fs595-cores.json` |
 | `extrair-ral.mjs` | 9 páginas de <https://www.ralcolorchart.com/ral-classic/> | rede | `dados/ral-cores.json` |
+| `coletar-scalemates.js` | paletas RLM, BS 381C, RAL e FS 595 do [Scalemates](https://www.scalemates.com/colors/) | navegador (cole no console numa aba do Scalemates, que barra scripts de fora) | `ferramentas/scalemates-paletas.json` |
+| `extrair-scalemates.mjs` | `scalemates-paletas.json` | node | `dados/rlm-cores.json`, `dados/bs381c-cores.json` e o relatório `ferramentas/scalemates-conferir.md` (FS 595 e RAL do app × Scalemates) |
 | `extrair-vallejo.mjs "arquivo.pdf"` | *Catalogue 2026* (PDF) | poppler | `dados/vallejo-cores.json` (lista, nomes e séries) |
 | `extrair-vallejo-site.py` | site oficial da Vallejo (API da loja e a primeira imagem de cada tinta) | Python com Pillow | atualiza as cores de `dados/vallejo-cores.json` (rodar depois do anterior) |
 | `extrair-mrcolor.mjs "arquivo.pdf"` | *Mr.Hobby Catalogue 2024-2025* (PDF) | poppler | `dados/mrcolor-cores.json` |

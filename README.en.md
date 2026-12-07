@@ -3,7 +3,7 @@
 [Português](README.md) · **English**
 
 A web app for **scale modeling**: pick the paint line you own (Acrilex, Tamiya, Vallejo, Mr. Hobby, Humbrol, AK,
-AMMO, Scale75, Tom Colors, Phoenix, Talento, Artesanía Latina, OcCre, Createx, Kaleido…), the color you want to match (from any of 18 catalogs, including FS 595 and RAL) and the app computes the mix.
+AMMO, Scale75, Tom Colors, Phoenix, Talento, Artesanía Latina, OcCre, Createx, Kaleido…), the color you want to match (from any of 20 catalogs, including the FS 595, RAL, BS 381C and RLM standards) and the app computes the mix.
 Paint is treated as **pigment** (Kubelka-Munk spectral model), not as an RGB average, which is what makes the prediction
 land close to what happens on the bench. Plain JavaScript, ES modules, **no build step and no dependencies**.
 
@@ -15,7 +15,7 @@ The interface is available in Brazilian Portuguese and English (switch it at the
   (perceived color difference) to the target, and four mixing models side by side (pigment vs. RGB).
 - **Suggests recipes:** the automatic search finds mixes of 1 to 4 paints that approach the target, optionally using only
   the paints you own.
-- **Target color from any catalog:** more than 5,000 colors in 18 catalogs, or a free color, picked in a built-in picker (saturation/brightness square, hue bar, hex code and, in desktop Chrome and Edge, an eyedropper to pick a color from the screen) (the "Show finish" option labels swatches as matte, gloss, metallic, etc.).
+- **Target color from any catalog:** more than 5,000 colors in 20 catalogs, or a free color, picked in a built-in picker (saturation/brightness square, hue bar, hex code and, in desktop Chrome and Edge, an eyedropper to pick a color from the screen) (the "Show finish" option labels swatches as matte, gloss, metallic, etc.).
 - **Equivalents in other brands:** for the target (or for the computed mix), the closest paints in each brand (by ΔE00)
   and, when the manufacturer declares the equivalence, an **AMMO** or **AK** badge.
 - **Full catalogs:** a button at the top of the page opens every paint of each brand, including the metallic,
@@ -68,11 +68,13 @@ photo or from a thin swatch): they are fine for browsing but are not used as mix
 |---|---:|---|---|
 | Tamiya | 181 | Acrylic, Lacquer | official website images (dominant color of the central region) |
 | Revell | 171 | Aqua Color, Email Color | official website (median of the color sphere) |
+| BS 381C (British Standard) | 122 | — | [Scalemates](https://www.scalemates.com/colors/palette.php?id=4) (on-screen colors, with English names) |
 | FS 595 (AMS-STD-595) | 653 | — | <https://ams-std-595-color.com/> |
 | Vallejo | 892 | Model Color, Model Air, Game Color, Game Air, Xpress, Mecha, True Metallic, Liquid Metal, Premium | list and names from the *Catalogue 2026* (PDF); colors from the official website (the painted trapezoid in each paint's photo), which fixes Mecha Color (darkened in the PDF) and the metallics. Swatches that are gradients on the site (True Metallic and Liquid Metal, washes, effects, most of Xpress) are flagged as approximate. Premium Color, not on the site pages, keeps the PDF color |
 | Mr. Hobby (Gunze) | 443 | Mr. Color, Aqueous Hobby Color, Acrysion | *Catalogue 2024-2025* (PDF) |
 | Humbrol | 147 | Acrylics | images from <https://uk.humbrol.com/catalogue> |
 | RAL Classic | 216 | — | <https://www.ralcolorchart.com/ral-classic/> |
+| RLM (Luftwaffe) | 42 | — | [Scalemates](https://www.scalemates.com/colors/palette.php?id=2) (on-screen colors; Scalemates only gives the number, so the name is the code, "RLM 02") |
 | AK | 177 | Standard, Civil, Military | Real Colors catalog (PDF) |
 | AMMO by Mig | 417 | Acrylic Colors, ATOM | *Catalogue 2024* (PDF) |
 | Scale75 | 549 | Scalecolor (with Metal n' Alchemy and Inktense), Fantasy & Games, Warfront, Instant Colors, FX Fluor, Scalecolor Artist, Flow (oil), Drop & Paint, Scalecolor Games | official site <https://scale75.com> (brush swatches; Drop & Paint and Scalecolor Games only have the bottle photo, so their color is approximate) |
