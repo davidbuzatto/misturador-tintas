@@ -7,6 +7,7 @@
 
 import { t, tn } from '../i18n/index.js';
 import { $, esc, setRotulo } from './dom.js';
+import { confirmar } from './dialogo.js';
 
 /**
  * @param {import('../main.js').AppContext} ctx contexto da aplicação.
@@ -61,7 +62,11 @@ export function createIngredients(ctx) {
         save();
         ctx.update();
       });
-      d.querySelector('button').addEventListener('click', () => {
+      d.querySelector('button').addEventListener('click', async () => {
+        const ok = await confirmar({
+          titulo: t('ing.remove.title'), mensagem: t('ing.remove.confirm', { nome: p.name }), rotuloOk: t('ing.remove'), perigo: true,
+        });
+        if (!ok) return;
         state.ing.splice(idx, 1);
         save();
         ctx.update();
@@ -148,10 +153,10 @@ export function createIngredients(ctx) {
   function bind() {
     fillSets();
     setSet(state.ingSet);
-    $('ingSet').onchange = function () {
+    $('ingSet').onchange = async function () {
       const novo = this.value;
       // as tintas de uma linha não existem na outra: trocar limpa a mistura
-      if (state.ing.length && !confirm(t('mix.set.confirm'))) {
+      if (state.ing.length && !(await confirmar({ titulo: t('mix.set.confirm.title'), mensagem: t('mix.set.confirm'), rotuloOk: t('common.continue') }))) {
         this.value = state.ingSet;
         return;
       }
@@ -167,9 +172,9 @@ export function createIngredients(ctx) {
       save();
       ctx.update();
     };
-    $('btnClear').onclick = () => {
+    $('btnClear').onclick = async () => {
       // mistura vazia: não há o que perder; senão, confirma (a receita só se recupera se tiver sido salva)
-      if (state.ing.length && !confirm(tn('mix.clear.confirm', state.ing.length))) return;
+      if (state.ing.length && !(await confirmar({ titulo: t('mix.clear.title'), mensagem: tn('mix.clear.confirm', state.ing.length), rotuloOk: t('mix.clear.ok'), perigo: true }))) return;
       state.ing = [];
       save();
       ctx.update();

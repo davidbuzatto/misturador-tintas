@@ -7,6 +7,7 @@
 import { t } from '../i18n/index.js';
 import { contarMarcadas, marcarEmLote } from '../state/tenho.js';
 import { $, ativavel, esc, ligarAjuda, ligarTenho, setNome } from './dom.js';
+import { confirmar } from './dialogo.js';
 
 /** Acima desta quantidade de tintas visíveis, desmarcar em lote pede confirmação. */
 const LIMITE_CONFIRMAR = 10;
@@ -72,10 +73,13 @@ export function createPicker(ctx) {
    * Marca ou desmarca todas as tintas visíveis (as que passam pela busca e pelo filtro).
    * @param {boolean} marcar
    */
-  function marcarVisiveis(marcar) {
+  async function marcarVisiveis(marcar) {
     if (!visiveis.length) return;
-    if (!marcar && visiveis.length > LIMITE_CONFIRMAR && !confirm(t('picker.unmarkConfirm', { n: visiveis.length }))) return;
-    marcarEmLote(ctx.owned(), visiveis.map((p) => p.code), marcar);
+    const codigos = visiveis.map((p) => p.code);
+    if (!marcar && codigos.length > LIMITE_CONFIRMAR && !(await confirmar({
+      titulo: t('picker.unmarkTitle'), mensagem: t('picker.unmarkConfirm', { n: codigos.length }), rotuloOk: t('picker.unmarkOk'), perigo: true,
+    }))) return;
+    marcarEmLote(ctx.owned(), codigos, marcar);
     save();
     render();
   }

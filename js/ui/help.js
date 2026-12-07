@@ -7,6 +7,7 @@
 
 import { targetOf } from '../data/catalogs.js';
 import { t } from '../i18n/index.js';
+import { confirmar } from './dialogo.js';
 import { $ } from './dom.js';
 
 /** Cor-alvo do exemplo: Tamiya XF-18 (Medium Blue). */
@@ -25,10 +26,10 @@ export function createHelp(ctx) {
    * Executa o exemplo: escolhe a cor-alvo, limpa a mistura e calcula as receitas sugeridas. O passo de
    * "usar" uma receita fica para o usuário, para ele ver onde clicar.
    */
-  function runExample() {
+  async function runExample() {
     const paint = tintaDoExemplo();
     if (!paint) return;
-    if (state.ing.length && !confirm(t('help.try.confirm'))) return;
+    if (state.ing.length && !(await confirmar({ titulo: t('help.try.title'), mensagem: t('help.try.confirm'), rotuloOk: t('common.continue') }))) return;
     state.tab = EXEMPLO.tab;
     state.lines[EXEMPLO.tab] = paint.line;
     state.target = targetOf(EXEMPLO.tab, paint);

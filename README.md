@@ -20,7 +20,7 @@ faz a previsão chegar perto do que acontece na bancada. JavaScript puro, módul
   transparentes e de efeito que não entram nas misturas. Filtros por marca, linha, acabamento e busca; ao clicar numa tinta,
   detalhes e as parecidas em outras marcas (para uma metálica, comparam-se só metálicas). Não altera nada no app.
 - **Receitas salvas:** guarde receitas, registre a cor realmente obtida para medir o erro do modelo e reordene a lista (setas ou arrastando pela alça ⠿). O **backup** (JSON) guarda receitas, projetos e as tintas que você tem, e a importação soma ao que já existe, sem duplicar.
-- **Projetos:** um projeto por modelo (por exemplo, um F-14D 1/48), com nome (o único campo obrigatório), escala, marca do kit, assunto, datas de início e de fim, e notas. As receitas de um projeto são cópias das salvas ("Copiar para…", ou a escolha do projeto ao salvar uma receita nova) e também se reordenam (os projetos também). Cada projeto pode ser exportado sozinho, e um backup antigo pode ser trazido como projeto novo: ao importá-lo no card 5, o app pergunta se as receitas vão para as receitas salvas ou para um projeto novo.
+- **Projetos:** um projeto por modelo (por exemplo, um F-14D 1/48), com nome (o único campo obrigatório), escala, marca do kit, assunto, datas de início e de fim, e notas. As receitas de um projeto são cópias das salvas ("Copiar para…", ou a escolha do projeto ao salvar uma receita nova) e também se reordenam (os projetos também). Cada projeto pode ser exportado sozinho, e um backup antigo pode ser trazido como projeto novo: ao importá-lo no card 7, o app pergunta se as receitas vão para as receitas salvas ou para um projeto novo.
 - **Português e inglês**, tema claro/escuro automático, uso por teclado e em tela de celular.
 
 ## Como usar
@@ -43,7 +43,7 @@ na janela de tintas, nos catálogos completos e nas cores-alvo, o botão direito
 
 O app é instalável (PWA) e, depois da primeira visita, funciona sem internet (útil na bancada). No Chrome ou Edge, use
 "Instalar app" no menu (ou o ícone de instalar na barra de endereço); no Android, "Adicionar à tela inicial"; no iPhone
-(Safari), Compartilhar → "Adicionar à Tela de Início". As receitas e as tintas marcadas ficam no armazenamento do
+(Safari), Compartilhar → "Adicionar à Tela de Início". As receitas, os projetos e as tintas marcadas ficam no armazenamento do
 navegador daquele aparelho, então use "Exportar backup" para levá-las de um aparelho a outro. Uma versão nova do app
 aparece na abertura seguinte à publicação.
 

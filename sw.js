@@ -9,7 +9,7 @@
  * - Só mexe em pedidos GET da própria origem; o resto (por exemplo, as páginas em `catalogos/`) segue pela rede.
  */
 
-const VERSAO = 'misturador-v2.0.1';
+const VERSAO = 'misturador-v2.0.2';
 
 const ARQUIVOS = [
   './',
@@ -40,6 +40,7 @@ const ARQUIVOS = [
   'js/ui/dom.js',
   'js/ui/equivalents.js',
   'js/ui/help.js',
+  'js/ui/dialogo.js',
   'js/ui/escolha.js',
   'js/ui/ingredients.js',
   'js/ui/picker.js',

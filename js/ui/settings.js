@@ -1,11 +1,12 @@
 /**
  * @module ui/settings
- * Seletor de tema (sistema, claro ou escuro) e botão "Restaurar configurações": apaga o que o app guardou no navegador (receitas salvas, tintas "tenho",
+ * Seletor de tema (sistema, claro ou escuro) e botão "Restaurar configurações": apaga o que o app guardou no navegador (receitas salvas, projetos, tintas "tenho",
  * preferências) e recarrega a página, que volta ao estado inicial.
  */
 
 import { t } from '../i18n/index.js';
 import { resetStorage } from '../state/store.js';
+import { confirmar } from './dialogo.js';
 import { $ } from './dom.js';
 
 /**
@@ -13,8 +14,9 @@ import { $ } from './dom.js';
  */
 export function createSettings(ctx) {
   /** Pede confirmação, apaga o armazenamento e recarrega. */
-  function restaurar() {
-    if (!confirm(t('reset.confirm'))) return;
+  async function restaurar() {
+    const ok = await confirmar({ titulo: t('reset.confirm.title'), mensagem: t('reset.confirm'), rotuloOk: t('reset.ok'), perigo: true });
+    if (!ok) return;
     resetStorage();
     // recarrega sem passar por `save()`: o estado atual não pode ser gravado de volta
     location.reload();

@@ -3,7 +3,7 @@
  * Seção "6 · Projetos": um projeto por modelo (por exemplo, um F-14D 1/48), com nome (obrigatório), escala, marca do kit,
  * assunto e notas (opcionais) e uma lista de receitas que funciona como as "Receitas salvas". As receitas de um projeto são
  * cópias: nascem de "Copiar para…" numa receita (salva ou de outro projeto) ou do "Salvar receita" do card 3, e podem
- * ser reordenadas, assim como os próprios projetos (setas ou alça ⠿). Cada projeto se exporta sozinho; a importação (de backups e de projetos) é a do card 5, que também
+ * ser reordenadas, assim como os próprios projetos (setas ou alça ⠿). Cada projeto se exporta sozinho; a importação (de backups e de projetos) é a do card 7, que também
  * pode transformar um backup antigo num projeto.
  */
 
@@ -11,6 +11,7 @@ import { getLang, t, tn } from '../i18n/index.js';
 import { criarBackupDeProjeto } from '../state/backup.js';
 import { aplicarCampos, arquivoDoProjeto, copiarReceita, criarProjeto, moverItem, periodoValido, resumoProjeto } from '../state/projetos.js';
 import { $, cardContraivel, esc } from './dom.js';
+import { confirmar } from './dialogo.js';
 import { criarEscolha } from './escolha.js';
 import { desenharListaReceitas } from './receitaLinha.js';
 
@@ -150,8 +151,11 @@ export function createProjetos(ctx) {
   }
 
   /** Exclui um projeto (e as receitas dele) depois de confirmar. */
-  function excluir(p) {
-    if (!confirm(tn('proj.delete.confirm', p.receitas.length, { nome: p.nome }))) return;
+  async function excluir(p) {
+    const ok = await confirmar({
+      titulo: t('proj.delete'), mensagem: tn('proj.delete.confirm', p.receitas.length, { nome: p.nome }), rotuloOk: t('rec.delete'), perigo: true,
+    });
+    if (!ok) return;
     state.projetos.splice(state.projetos.indexOf(p), 1);
     save();
     render();

@@ -1,6 +1,6 @@
 {
   "name": "misturador-tintas",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "private": true,
   "type": "module",
   "description": "Misturador de tintas para plastimodelismo / Paint mixer for scale modeling (JavaScript puro, sem build).",

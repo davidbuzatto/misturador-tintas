@@ -7,6 +7,7 @@
 import { criarBackup, lerBackup, mesclarBackup, projetoDeBackup } from '../state/backup.js';
 import { clonar, nomeDoArquivo } from '../state/projetos.js';
 import { t, tn } from '../i18n/index.js';
+import { avisar, perguntar } from './dialogo.js';
 import { $, cardContraivel } from './dom.js';
 import { desenharListaReceitas } from './receitaLinha.js';
 
@@ -29,10 +30,10 @@ export function createRecipes(ctx) {
   }
 
   /** Salva a mistura atual como receita (pede um nome) e, se houver projetos, oferece copiá-la para um deles. */
-  function saveCurrent() {
+  async function saveCurrent() {
     const mh = ctx.ui.result.currentMix(state.model);
-    if (!mh) { alert(t('rec.needMix')); return; }
-    const name = prompt(t('rec.prompt'), state.target.label);
+    if (!mh) { avisar({ titulo: t('rec.save.title'), mensagem: t('rec.needMix') }); return; }
+    const name = await perguntar({ titulo: t('rec.save.title'), rotulo: t('rec.prompt'), valor: state.target.label, rotuloOk: t('rec.save.ok') });
     if (name === null) return;
     const receita = {
       name,
@@ -79,7 +80,7 @@ export function createRecipes(ctx) {
       try {
         dados = lerBackup(reader.result);
       } catch (e) {
-        alert(t('rec.badFile'));
+        avisar({ titulo: t('imp.erro.titulo'), mensagem: t('rec.badFile') });
         return;
       }
       if (dados.versao < 4 && dados.receitas.length) {
@@ -91,13 +92,11 @@ export function createRecipes(ctx) {
         });
         if (onde === null) return;
         if (onde === 'novo') {
-          const nome = prompt(t('imp.nome'), nomeDoArquivo(file.name));
+          const nome = await perguntar({
+            titulo: t('imp.nome.titulo'), rotulo: t('imp.nome'), valor: nomeDoArquivo(file.name), rotuloOk: t('imp.onde.ok'), obrigatorio: t('proj.required'),
+          });
           if (nome === null) return;
           const projeto = projetoDeBackup(dados, nome);
-          if (!projeto) {
-            alert(t('proj.required'));
-            return;
-          }
           projeto.aberto = true;
           dados = { ...dados, receitas: [], projetos: [...dados.projetos, projeto] };
         }

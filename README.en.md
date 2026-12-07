@@ -22,7 +22,7 @@ The interface is available in Brazilian Portuguese and English (switch it at the
   clear and effect paints that are left out of mixes. Filters by brand, line, finish and search; clicking a paint shows
   its details and the closest ones in other brands (for a metallic, only metallics are compared). It changes nothing in the app.
 - **Saved recipes:** keep recipes, record the color you actually got to measure the model error, and reorder the list (arrows or by dragging the ⠿ handle). The **backup** (JSON) keeps recipes, projects and the paints you own, and importing adds to what you already have, without duplicating.
-- **Projects:** one project per model (for example, an F-14D 1/48), with a name (the only required field), scale, kit brand, subject, start and end dates, and notes. A project's recipes are copies of the saved ones ("Copy to…", or picking the project when saving a new recipe) and can be reordered too (so can the projects). Each project can be exported on its own, and an old backup can be brought in as a new project: when importing it in card 5, the app asks whether the recipes go into the saved recipes or a new project.
+- **Projects:** one project per model (for example, an F-14D 1/48), with a name (the only required field), scale, kit brand, subject, start and end dates, and notes. A project's recipes are copies of the saved ones ("Copy to…", or picking the project when saving a new recipe) and can be reordered too (so can the projects). Each project can be exported on its own, and an old backup can be brought in as a new project: when importing it in card 7, the app asks whether the recipes go into the saved recipes or a new project.
 - Light/dark theme, keyboard use and phone-sized screens.
 
 ## How to use
@@ -45,7 +45,7 @@ paint dialog, the full catalogs and the target colors, right-click (or long pres
 
 The app is installable (PWA) and, after the first visit, works offline (handy at the workbench). In Chrome or Edge use
 "Install app" in the menu (or the install icon in the address bar); on Android, "Add to Home screen"; on iPhone
-(Safari), Share → "Add to Home Screen". Saved recipes and "I have it" marks live in that device's browser storage, so use
+(Safari), Share → "Add to Home Screen". Saved recipes, projects and "I have it" marks live in that device's browser storage, so use
 "Export backup" to move them between devices. A new version of the app shows up the next time it is opened after publishing.
 
 ## Running it

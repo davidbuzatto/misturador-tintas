@@ -8,6 +8,7 @@
 import { DEFAULT_SET } from '../data/sets.js';
 import { t } from '../i18n/index.js';
 import { clonar, moverItem } from '../state/projetos.js';
+import { confirmar } from './dialogo.js';
 import { deHex, esc, setNome } from './dom.js';
 
 /** Item que está sendo arrastado: a lista e a posição de onde saiu (arrastar só reordena dentro da mesma lista). */
@@ -67,9 +68,12 @@ export function criarLinhaReceita(ctx, r, idx, lista, op) {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
   botao('copiar').onclick = () => op.copiar(r);
-  botao('excluir').onclick = () => {
+  botao('excluir').onclick = async () => {
     // a exclusão não tem volta (só o backup guarda a receita): pede confirmação, citando o nome
-    if (!confirm(t('rec.delete.confirm', { nome: r.name || t('rec.default') }))) return;
+    const ok = await confirmar({
+      titulo: t('rec.delete.title'), mensagem: t('rec.delete.confirm', { nome: r.name || t('rec.default') }), rotuloOk: t('rec.delete'), perigo: true,
+    });
+    if (!ok) return;
     lista.splice(idx, 1);
     save();
     op.aoMudar();
