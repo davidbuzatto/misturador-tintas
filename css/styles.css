@@ -1,6 +1,8 @@
-/* Misturador de tintas — estilos. Tema claro/escuro via prefers-color-scheme. */
-:root{--bg:#f6f4f0;--card:#fff;--ink:#1f1d1a;--dim:#6f6a62;--line:#e1ddd5;--acc:#c2410c;--acc2:#fff3e8;--ok:#15803d;--on-acc:#fff}
-@media (prefers-color-scheme:dark){:root{--bg:#161513;--card:#201f1c;--ink:#ece8e1;--dim:#9b958b;--line:#35322d;--acc:#fb923c;--acc2:#2b2118;--ok:#4ade80;--on-acc:#1b1008}}
+/* Misturador de tintas — estilos. Tema claro/escuro: o do sistema, ou o escolhido no topo (atributo `data-theme`). */
+:root{--bg:#f6f4f0;--card:#fff;--ink:#1f1d1a;--dim:#6f6a62;--line:#e1ddd5;--acc:#c2410c;--acc2:#fff3e8;--ok:#15803d;--on-acc:#fff;color-scheme:light}
+/* escuro: pelo sistema (se a pessoa não escolheu "claro") ou pela escolha "escuro"; os dois blocos têm de ser iguais */
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#161513;--card:#201f1c;--ink:#ece8e1;--dim:#9b958b;--line:#35322d;--acc:#fb923c;--acc2:#2b2118;--ok:#4ade80;--on-acc:#1b1008;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#161513;--card:#201f1c;--ink:#ece8e1;--dim:#9b958b;--line:#35322d;--acc:#fb923c;--acc2:#2b2118;--ok:#4ade80;--on-acc:#1b1008;color-scheme:dark}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
 header{padding:22px 24px 6px;max-width:1280px;margin:0 auto}

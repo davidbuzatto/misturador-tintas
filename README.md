@@ -34,6 +34,8 @@ No topo da página há o guia **"Como usar, passo a passo"**, com um exemplo com
 4. Em **4 · Equivalentes**, veja as tintas mais parecidas em outras marcas.
 5. Salve a receita e, depois de misturar de verdade, registre a "cor obtida".
 
+No topo da página ficam o **idioma** e o **tema** (o do sistema, que é o padrão, claro ou escuro).
+
 Na primeira visita o app abre limpo (sem mistura nem receitas, com a Tamiya X-2 White como cor-alvo) e o guia começa fechado. Os dados ficam só no seu navegador (nada é enviado a servidor algum); o botão **"Restaurar configurações"**, no topo, apaga receitas, projetos, "tenho" e preferências e volta ao estado inicial. Atalhos: nos seletores de cor, **Enter** escolhe;
 na janela de tintas, nos catálogos completos e nas cores-alvo, o botão direito (ou toque longo, no celular) marca "tenho esta tinta" (a borda fica verde e a marca vale em todo o app), **Marcar as visíveis** marca de uma vez as tintas filtradas pela busca e **Esc** fecha.
 

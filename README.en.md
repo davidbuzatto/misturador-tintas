@@ -36,6 +36,8 @@ At the top of the page there is a **"How to use it, step by step"** guide, with 
 4. In **4 · Equivalents**, see the closest paints in other brands.
 5. Save the recipe and, after really mixing, record the "color obtained".
 
+At the top of the page are the **language** and the **theme** (the system's, which is the default, light or dark).
+
 On the first visit the app opens clean (no mix or recipes, with Tamiya X-2 White as the target color) and the guide starts closed. Data stays in your browser (nothing is sent to any server); the **"Reset settings"** button at the top deletes recipes, projects, "owned" paints and preferences and returns to the initial state. Shortcuts: in the color pickers, **Enter** chooses; in the
 paint dialog, the full catalogs and the target colors, right-click (or long press, on a phone) marks "I own this paint" (the border turns green and the mark applies across the app), **Mark the visible** marks every paint filtered by the search box at once, and **Esc** closes.
 

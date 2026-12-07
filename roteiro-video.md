@@ -9,7 +9,7 @@ de partida; fale do seu jeito). Os tempos são aproximados; se quiser um vídeo 
 - Tenha à mão: uma foto de um modelo real, ou de uma pintura de referência, para o conta-gotas (bloco 3); e um **backup
   antigo** (por exemplo, o do F-14D) para mostrar a importação (blocos 7 e 8).
 - Se for mostrar o celular (bloco 11), já tenha o app instalado nele.
-- Use o tema claro ou o escuro do sistema; o app acompanha. Se quiser, mostre os dois rapidamente no fim.
+- Escolha o tema da gravação no seletor **Tema**, no topo (por padrão o app segue o do sistema).
 - Para as demonstrações de projetos e de backup, deixe pronto: 2 ou 3 receitas salvas (faça no bloco 4 mesmo) e nenhum
   projeto criado ainda.
 
@@ -166,10 +166,10 @@ Acrilex).
 **Fala:** "Se for a primeira vez, abra o passo a passo: o botão 'Fazer o exemplo para mim' executa tudo sozinho, para
 você ver o fluxo completo."
 
-## 11. Idioma, instalação no celular e dados (16:45–18:00)
+## 11. Idioma, tema, instalação no celular e dados (16:45–18:00)
 
 **Mostrar:**
-1. O seletor **Idioma** (português e inglês).
+1. Os seletores **Idioma** (português e inglês) e **Tema** (sistema, claro ou escuro), no topo.
 2. No celular: instalar pelo menu do navegador ("Adicionar à tela inicial" ou "Instalar app"), o ícone "Misturador
    de Tintas", e o app funcionando sem internet depois da primeira visita.
 3. O toque longo marcando "tenho" no celular.

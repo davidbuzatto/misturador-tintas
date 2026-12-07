@@ -9,6 +9,13 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icones/apple-touch-icon.png">
 <meta name="theme-color" content="#c2410c">
+<script>
+// tema escolhido pela pessoa, aplicado antes de a página ser desenhada (sem escolha, vale o do sistema)
+try {
+  const tema = JSON.parse(localStorage.getItem('misturador-tintas-v1') || '{}').theme;
+  if (tema === 'light' || tema === 'dark') document.documentElement.dataset.theme = tema;
+} catch (e) { /* sem armazenamento: segue o sistema */ }
+</script>
 <link rel="stylesheet" href="css/styles.css">
 <script type="module" src="js/main.js"></script>
 <script>
@@ -25,6 +32,7 @@ if ('serviceWorker' in navigator && window.isSecureContext) addEventListener('lo
       <button class="sm" id="btnCatalog" data-i18n="cat.button" data-i18n-title="cat.button.title">Catálogos completos</button>
       <button class="sm" id="btnReset" data-i18n="reset.button" data-i18n-title="reset.title">Restaurar configurações</button>
       <label class="muted lang"><span data-i18n="lang.label">Idioma</span> <select id="lang"></select></label>
+      <label class="muted lang"><span data-i18n="theme.label">Tema</span> <select id="theme"><option value="" data-i18n="theme.system">Sistema</option><option value="light" data-i18n="theme.light">Claro</option><option value="dark" data-i18n="theme.dark">Escuro</option></select></label>
     </div>
   </div>
   <p class="sub" data-i18n-html="app.subtitle"></p>

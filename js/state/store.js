@@ -50,6 +50,7 @@ export const STORAGE_KEY = 'misturador-tintas-v1';
  * @property {string} free             última cor livre escolhida.
  * @property {boolean} showFinish      mostra o acabamento nas amostras da seção "2 · Cor-alvo".
  * @property {string} lang             idioma da interface ("pt-BR" ou "en"; vazio = o do navegador).
+ * @property {''|'light'|'dark'} theme  tema escolhido (vazio = o do sistema).
  */
 
 /** @returns {AppState} estado padrão. */
@@ -72,6 +73,7 @@ function defaultState() {
     free: '#808080',
     showFinish: false,
     lang: '',
+    theme: '',
   };
 }
 

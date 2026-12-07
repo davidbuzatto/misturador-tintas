@@ -1,6 +1,6 @@
 /**
  * @module ui/settings
- * Botão "Restaurar configurações": apaga o que o app guardou no navegador (receitas salvas, tintas "tenho",
+ * Seletor de tema (sistema, claro ou escuro) e botão "Restaurar configurações": apaga o que o app guardou no navegador (receitas salvas, tintas "tenho",
  * preferências) e recarrega a página, que volta ao estado inicial.
  */
 
@@ -20,9 +20,27 @@ export function createSettings(ctx) {
     location.reload();
   }
 
-  /** Liga o botão. */
+  /**
+   * Aplica o tema escolhido: "light" ou "dark" fixam o tema; vazio devolve a decisão ao sistema.
+   * @param {string} tema valor do seletor.
+   */
+  function aplicarTema(tema) {
+    const raiz = document.documentElement;
+    if (tema === 'light' || tema === 'dark') raiz.dataset.theme = tema;
+    else delete raiz.dataset.theme;
+  }
+
+  /** Liga o botão e o seletor de tema. */
   function bind() {
     $('btnReset').onclick = restaurar;
+    const sel = $('theme');
+    sel.value = ctx.state.theme || '';
+    aplicarTema(sel.value);
+    sel.onchange = () => {
+      ctx.state.theme = sel.value;
+      ctx.save();
+      aplicarTema(sel.value);
+    };
   }
 
   return { bind };
