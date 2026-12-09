@@ -9,7 +9,7 @@
  * - Só mexe em pedidos GET da própria origem; o resto (por exemplo, as páginas em `catalogos/`) segue pela rede.
  */
 
-const VERSAO = 'misturador-v2.0.2';
+const VERSAO = 'misturador-v2.0.3';
 
 const ARQUIVOS = [
   './',
@@ -26,6 +26,7 @@ const ARQUIVOS = [
   'js/data/acabamento.js',
   'js/data/catalogs.js',
   'js/data/equivalences.js',
+  'js/data/parceiros.js',
   'js/data/sets.js',
   'js/i18n/en.js',
   'js/i18n/index.js',
@@ -43,6 +44,7 @@ const ARQUIVOS = [
   'js/ui/dialogo.js',
   'js/ui/escolha.js',
   'js/ui/ingredients.js',
+  'js/ui/parceiros.js',
   'js/ui/picker.js',
   'js/ui/receitaLinha.js',
   'js/ui/recipes.js',
@@ -74,6 +76,7 @@ const ARQUIVOS = [
   'dados/tomcolors-cores.json',
   'dados/vallejo-cores.json',
   'icones/icone.svg',
+  'icones/parceiro-scalestash.svg',
   'icones/icone-192.png',
   'icones/icone-512.png',
   'icones/icone-maskable-512.png',

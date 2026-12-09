@@ -321,6 +321,9 @@ export default {
     'Clique (ou Enter) para adicionar. Botão direito ou toque longo marcam “tenho esta tinta” (borda verde; a marca vale em todo o app, também no catálogo e nas cores-alvo). Para marcar várias de uma vez, filtre com a busca e use “Marcar as visíveis”.',
 
   // ---- sobre ----
+  'partners.title': 'Projetos parceiros',
+  'partners.by': 'por {autor}',
+  'partners.open': 'Abrir o {nome}',
   'about.title': 'Sobre',
   'about.credits':
     'Ideia e direção: <a href="https://davidbuzatto.com.br/" target="_blank" rel="noopener">Prof. Dr. David Buzatto</a>. ' +

@@ -162,6 +162,9 @@ button.ajuda.on{border-color:var(--acc);color:var(--acc)}
 .cardhead{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}
 .dica{margin:6px 0 8px;padding:8px 10px;border:1px solid var(--acc);border-radius:8px;background:var(--acc2);color:var(--acc);font-size:12.5px;line-height:1.45}
 .dica[hidden]{display:none}
+.parceiro{display:flex;gap:14px;align-items:flex-start}
+.parceiro + .parceiro{margin-top:14px}
+.parceiro img{flex:none}
 .about p{margin:4px 0}
 .about a{color:var(--acc)}
 .about ul{margin:6px 0 0 18px;padding:0}

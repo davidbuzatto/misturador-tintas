@@ -320,6 +320,9 @@ export default {
     'Click (or Enter) to add. Right-click or long press marks “I own this paint” (green border; it applies across the app, also in the catalog and the target colors). To mark many at once, filter with the search box and use “Mark the visible”.',
 
   // ---- about ----
+  'partners.title': 'Partner projects',
+  'partners.by': 'by {autor}',
+  'partners.open': 'Open {nome}',
   'about.title': 'About',
   'about.credits':
     'Idea and direction: <a href="https://davidbuzatto.com.br/" target="_blank" rel="noopener">Prof. Dr. David Buzatto</a>. ' +

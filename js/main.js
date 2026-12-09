@@ -16,6 +16,7 @@ import { createCatalogo } from './ui/catalogo.js';
 import { $ } from './ui/dom.js';
 import { createEquivalents } from './ui/equivalents.js';
 import { createHelp } from './ui/help.js';
+import { createParceiros } from './ui/parceiros.js';
 import { createSettings } from './ui/settings.js';
 import { createIngredients } from './ui/ingredients.js';
 import { createPicker } from './ui/picker.js';
@@ -82,6 +83,7 @@ async function init() {
   ctx.ui.recipes = createRecipes(ctx);
   ctx.ui.projetos = createProjetos(ctx);
   ctx.ui.equivalents = createEquivalents(ctx);
+  ctx.ui.parceiros = createParceiros();
   ctx.ui.about = createAbout(ctx);
   ctx.ui.help = createHelp(ctx);
   ctx.ui.settings = createSettings(ctx);

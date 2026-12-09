@@ -20,6 +20,7 @@ faz a previsão chegar perto do que acontece na bancada. JavaScript puro, módul
   transparentes e de efeito que não entram nas misturas. Filtros por marca, linha, acabamento e busca; ao clicar numa tinta,
   detalhes e as parecidas em outras marcas (para uma metálica, comparam-se só metálicas). Não altera nada no app.
 - **Receitas salvas:** guarde receitas, registre a cor realmente obtida para medir o erro do modelo e reordene a lista (setas ou arrastando pela alça ⠿). O **backup** (JSON) guarda receitas, projetos e as tintas que você tem, e a importação soma ao que já existe, sem duplicar.
+- **Projetos parceiros:** um card antes do "Sobre" com outros projetos de plastimodelismo, como o [ScaleStash](https://erikprata.github.io/scalestash/), de Erik Prata, para controlar o acervo (a lista fica em `js/data/parceiros.js`).
 - **Projetos:** um projeto por modelo (por exemplo, um F-14D 1/48), com nome (o único campo obrigatório), escala, marca do kit, assunto, datas de início e de fim, e notas. As receitas de um projeto são cópias das salvas ("Copiar para…", ou a escolha do projeto ao salvar uma receita nova) e também se reordenam (os projetos também). Cada projeto pode ser exportado sozinho, e um backup antigo pode ser trazido como projeto novo: ao importá-lo no card 7, o app pergunta se as receitas vão para as receitas salvas ou para um projeto novo.
 - **Português e inglês**, tema claro/escuro automático, uso por teclado e em tela de celular.
 
