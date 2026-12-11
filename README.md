@@ -19,7 +19,7 @@ faz a previsão chegar perto do que acontece na bancada. JavaScript puro, módul
 - **Catálogos completos:** botão no topo da página que abre todas as tintas de cada marca, inclusive as metálicas,
   transparentes e de efeito que não entram nas misturas. Filtros por marca, linha, acabamento e busca; ao clicar numa tinta,
   detalhes e as parecidas em outras marcas (para uma metálica, comparam-se só metálicas). Não altera nada no app.
-- **Receitas salvas:** guarde receitas, registre a cor realmente obtida para medir o erro do modelo e reordene a lista (setas ou arrastando pela alça ⠿). O **backup** (JSON) guarda receitas, projetos e as tintas que você tem, e a importação soma ao que já existe, sem duplicar.
+- **Receitas salvas:** guarde receitas, renomeie, registre a cor realmente obtida para medir o erro do modelo e reordene a lista (setas ou arrastando pela alça ⠿). O **backup** (JSON) guarda receitas, projetos e as tintas que você tem, e a importação soma ao que já existe, sem duplicar.
 - **Projetos parceiros:** um card antes do "Sobre" com outros projetos de plastimodelismo, como o [ScaleStash](https://erikprata.github.io/scalestash/), de Erik Prata, para controlar o acervo (a lista fica em `js/data/parceiros.js`).
 - **Projetos:** um projeto por modelo (por exemplo, um F-14D 1/48), com nome (o único campo obrigatório), escala, marca do kit, assunto, datas de início e de fim, e notas. As receitas de um projeto são cópias das salvas ("Copiar para…", ou a escolha do projeto ao salvar uma receita nova) e também se reordenam (os projetos também). Cada projeto pode ser exportado sozinho, e um backup antigo pode ser trazido como projeto novo: ao importá-lo no card 7, o app pergunta se as receitas vão para as receitas salvas ou para um projeto novo.
 - **Português e inglês**, tema claro/escuro automático, uso por teclado e em tela de celular.
@@ -29,11 +29,11 @@ faz a previsão chegar perto do que acontece na bancada. JavaScript puro, módul
 No topo da página há o guia **"Como usar, passo a passo"**, com um exemplo completo (reproduzir a Tamiya XF-18) e o botão **"Fazer o exemplo para mim"**, que executa os primeiros passos na tela. Em resumo:
 
 1. Em **1 · Mistura**, escolha a marca e a linha das tintas que você tem (cada receita usa uma linha só) e adicione
-   tintas com "Adicionar tinta".
+   tintas com "Adicionar tinta". Ali mesmo se vê a cor da mistura ao lado do alvo, o ΔE e o botão "Salvar receita".
 2. Em **2 · Cor-alvo**, escolha a cor que quer reproduzir (abas por marca; "Livre" aceita qualquer cor).
-3. Em **3 · Resultado**, veja a cor calculada e o ΔE. Use "Sugerir mistura automática" para o app procurar a receita.
+3. Em **3 · Resultado**, compare as cores em tamanho grande e os modelos de mistura. Use "Sugerir mistura automática" para o app procurar a receita.
 4. Em **4 · Equivalentes**, veja as tintas mais parecidas em outras marcas.
-5. Salve a receita e, depois de misturar de verdade, registre a "cor obtida".
+5. Salve a receita (no card 1) e, depois de misturar de verdade, registre a "cor obtida".
 
 No topo da página ficam o **idioma** e o **tema** (o do sistema, que é o padrão, claro ou escuro).
 

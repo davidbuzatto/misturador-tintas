@@ -40,7 +40,9 @@ no navegador ou instalado no celular. Vou mostrar tudo, do começo ao fim."
    tingimento e o **×** para remover.
 6. **Total** em ml: os mililitros de cada tinta aparecem embaixo do campo. **Normalizar 100%** e **Limpar** (que pede
    confirmação quando há tintas na mistura).
-7. Abra **Modelo de mistura e força de tingimento** e mostre as opções (pigmento com espalhamento estimado ou igual,
+7. O **resumo do resultado**: as amostras alvo e mistura mudando enquanto se arrasta o controle, o **ΔE** e o botão
+   **Salvar receita**.
+8. Abra **Modelo de mistura e força de tingimento** e mostre as opções (pigmento com espalhamento estimado ou igual,
    RGB linear, RGB direto), dizendo que o padrão é o mais realista.
 
 **Fala:** "Primeiro, a linha de tintas que você tem. Cada receita usa uma linha só, porque tintas de químicas
@@ -75,9 +77,9 @@ conta-gotas."
    até 2, só se nota lado a lado).
 2. **Sugerir mistura automática**: o número máximo de tintas (**Até 3 tintas**), o filtro **Só as que tenho**, e a
    lista de receitas da mais próxima para a mais distante.
-3. **Usar** numa receita: as tintas e as proporções entram no card 1.
+3. **Usar** numa receita: a tela volta ao card 1, onde entram as tintas e as proporções.
 4. Ajuste fino: mexa num controle e veja o ΔE mudar.
-5. **Salvar receita** (o app pede um nome): faça isso duas ou três vezes, com cores diferentes; elas vão aparecer no card 5.
+5. **Salvar receita**, no card 1 (o app pede um nome): faça isso duas ou três vezes, com cores diferentes; elas vão aparecer no card 5.
 6. O aviso sobre tinta úmida e acabamento.
 
 **Fala:** "O card 3 compara o alvo com a mistura calculada. O ΔE00 é a medida de diferença de cor usada na
@@ -120,7 +122,7 @@ confirmação."
 2. O projeto na lista: a linha de resumo (assunto · escala · marca · período · número de receitas). Abra e feche o bloco.
 3. Numa receita salva, **Copiar para…**: escolha o projeto (ou "Novo projeto…"). Mostre que a cópia é independente: ajuste
    uma e veja que a outra não muda.
-4. **Salvar receita** (card 3) com projetos criados: a janelinha pergunta se a receita deve ser copiada também para um projeto.
+4. **Salvar receita** (card 1) com projetos criados: a janelinha pergunta se a receita deve ser copiada também para um projeto.
 5. **Reordenar**, no projeto e nos próprios projetos: as setas ↑ ↓ (que ficam no título, com o projeto fechado) e a alça ⠿.
 6. **Editar**, **Exportar projeto** (um arquivo só daquele projeto) e **Excluir projeto** (com confirmação, dizendo quantas
    receitas serão perdidas).

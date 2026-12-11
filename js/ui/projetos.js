@@ -2,7 +2,7 @@
  * @module ui/projetos
  * Seção "6 · Projetos": um projeto por modelo (por exemplo, um F-14D 1/48), com nome (obrigatório), escala, marca do kit,
  * assunto e notas (opcionais) e uma lista de receitas que funciona como as "Receitas salvas". As receitas de um projeto são
- * cópias: nascem de "Copiar para…" numa receita (salva ou de outro projeto) ou do "Salvar receita" do card 3, e podem
+ * cópias: nascem de "Copiar para…" numa receita (salva ou de outro projeto) ou do "Salvar receita" do card 1, e podem
  * ser reordenadas, assim como os próprios projetos (setas ou alça ⠿). Cada projeto se exporta sozinho; a importação (de backups e de projetos) é a do card 7, que também
  * pode transformar um backup antigo num projeto.
  */

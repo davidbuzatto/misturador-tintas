@@ -52,6 +52,8 @@ export function createSuggestions(ctx) {
           ctx.ui.ingredients.setModel('km');
           save();
           ctx.update();
+          // leva a pessoa ao card 1, onde estão as tintas, o resumo e o "Salvar receita"
+          $('mixResumo').scrollIntoView({ behavior: 'smooth', block: 'center' });
         };
         d.appendChild(b);
         out.appendChild(d);

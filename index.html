@@ -75,6 +75,10 @@ if ('serviceWorker' in navigator && window.isSecureContext) addEventListener('lo
       <label class="muted"><span data-i18n="mix.total">Total</span> <input type="number" id="total" min="0.5" step="0.5" value="10" style="width:70px" data-i18n-title="mix.total.title"> ml</label>
     </div>
     <div class="muted" id="sumInfo" style="margin-top:6px" aria-live="polite"></div>
+    <div class="resumo" id="mixResumo">
+      <div class="big"><div id="miniT"></div><div id="miniM"></div></div>
+      <div class="row"><span class="de" id="miniDe">–</span><span id="miniTxt" class="muted"></span><span style="flex:1"></span><button id="btnSave" class="pri" data-i18n="result.save">Salvar receita</button></div>
+    </div>
     <details style="margin-top:8px"><summary data-i18n="mix.model.summary">Modelo de mistura e força de tingimento</summary>
       <div style="margin-top:8px" class="row">
         <label><span data-i18n="mix.model.label">Modelo</span>
@@ -111,7 +115,7 @@ if ('serviceWorker' in navigator && window.isSecureContext) addEventListener('lo
         <div class="big"><div id="bigT"></div><div id="bigM"></div></div>
         <div class="cap"><span id="capT"></span><span id="capM"></span></div>
         <div class="row" style="margin-top:10px"><span class="de" id="deVal">–</span><span id="deTxt" class="muted"></span></div>
-        <div class="row" style="margin-top:10px"><button id="btnSave" class="pri" data-i18n="result.save">Salvar receita</button><button id="btnSug" data-i18n="result.suggest">Sugerir mistura automática</button>
+        <div class="row" style="margin-top:10px"><button id="btnSug" data-i18n="result.suggest">Sugerir mistura automática</button>
           <label class="muted"><span data-i18n="result.upto">Até</span> <select id="maxN"><option>1</option><option>2</option><option selected>3</option><option>4</option></select> <span data-i18n="result.paints">tintas</span></label>
           <label class="muted"><input type="checkbox" id="onlyOwn"> <span data-i18n="result.onlyOwn">Só as que tenho</span></label></div>
         <div id="sugOut" aria-live="polite"></div>

@@ -140,3 +140,18 @@ test('projeto: datas de início e fim são opcionais, só valem se existirem no 
   assert.equal(lido.projetos[0].inicio, '2026-12-05');
   assert.equal(lido.projetos[0].fim, '2027-01-20');
 });
+
+test('renomear: a receita continua a mesma, então copiar ou importar a versão com o nome antigo não duplica', async () => {
+  const { chaveReceita, copiarReceita, clonar } = await import('../js/state/projetos.js');
+  const { mesclarBackup } = await import('../js/state/backup.js');
+  const antiga = { name: 'Azul', date: '2026-12-01T10:00:00.000Z', mix: '#112233', ing: [{ code: 'a', v: 100 }] };
+  const renomeada = { ...clonar(antiga), name: 'Azul do F-14D' };
+  const lista = [renomeada];
+  assert.equal(copiarReceita(antiga, lista), false);
+  const state = { hist: lista, own: {}, projetos: [] };
+  assert.equal(mesclarBackup(state, { receitas: [antiga], tenho: {} }).receitasNovas, 0);
+  assert.equal(state.hist[0].name, 'Azul do F-14D');
+  // sem data (listas muito antigas), o nome continua distinguindo as receitas
+  const semData = { name: 'A', mix: '#112233', ing: antiga.ing };
+  assert.notEqual(chaveReceita(semData), chaveReceita({ ...semData, name: 'B' }));
+});

@@ -3,7 +3,8 @@ import assert from 'node:assert/strict';
 import { criarBackup, criarBackupDeProjeto, lerBackup, mesclarBackup, projetoDeBackup, tenhoLimpo, APP_ID, VERSAO_BACKUP } from '../js/state/backup.js';
 import { marcarEmLote, contarMarcadas } from '../js/state/tenho.js';
 
-const rec = (name, v = 5) => ({ date: '2026-01-01', name, mix: '#112233', target: { hex: '#aabbcc' }, ing: [{ code: 'A', v }] });
+// cada receita tem a sua data, como no app, que grava data e hora até o milissegundo: é ela que identifica a receita
+const rec = (name, v = 5) => ({ date: `2026-01-01 ${name}`, name, mix: '#112233', target: { hex: '#aabbcc' }, ing: [{ code: 'A', v }] });
 
 test('criarBackup: formato, versão e só marcas verdadeiras', () => {
   const b = criarBackup({ hist: [rec('x')], own: { l1: { A: true, B: false }, l2: {} } }, new Date('2026-02-03T00:00:00Z'));

@@ -41,6 +41,11 @@ input[type=range]{accent-color:var(--acc);width:100%}
 .big div{display:flex;align-items:flex-end;padding:8px;font-size:12px;font-weight:600}
 .cap{display:grid;grid-template-columns:1fr 1fr;font-size:12px;color:var(--dim);margin-top:5px}
 .de{font-size:28px;font-weight:700;font-variant-numeric:tabular-nums}
+/* resumo do resultado no card da mistura: a cor muda ali enquanto se ajustam as tintas */
+.resumo{margin-top:10px}
+.resumo .big{height:64px}
+.resumo .row{margin-top:8px}
+.resumo .de{font-size:20px}
 table{width:100%;border-collapse:collapse;font-size:13px}
 td,th{padding:5px 6px;border-top:1px solid var(--line);text-align:left}
 th{color:var(--dim);font-weight:500;font-size:12px}

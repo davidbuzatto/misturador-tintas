@@ -1,6 +1,7 @@
 /**
  * @module ui/result
- * Seção "3 · Resultado": amostras alvo × mistura, ΔE00 e comparação entre modelos.
+ * Seção "3 · Resultado": amostras alvo × mistura, ΔE00 e comparação entre modelos. As amostras e o ΔE aparecem também
+ * resumidos no card "1 · Mistura", junto do botão de salvar a receita.
  */
 
 import { hex2lab } from '../color/convert.js';
@@ -26,26 +27,34 @@ export function createResult(ctx) {
     return items.length ? mixHex(items, model) : null;
   }
 
+  /**
+   * Pinta um par de amostras (alvo e mistura) e o ΔE entre elas.
+   * @param {{alvo: string, mistura: string, de: string, texto: string}} ids elementos a preencher.
+   * @param {string} th hex do alvo.
+   * @param {string|null} mh hex da mistura.
+   */
+  function pintar(ids, th, mh) {
+    const alvo = $(ids.alvo);
+    const mistura = $(ids.mistura);
+    alvo.style.background = th;
+    mistura.style.background = mh || 'transparent';
+    alvo.style.color = contrastInk(th);
+    mistura.style.color = mh ? (hex2lab(mh)[0] > 55 ? '#000' : '#fff') : 'inherit';
+    alvo.textContent = t('result.target');
+    mistura.textContent = mh ? t('result.mix') : '—';
+    const d = mh ? deHex(th, mh) : null;
+    $(ids.de).textContent = mh ? t('result.de', { x: d.toFixed(1) }) : '–';
+    $(ids.texto).textContent = mh ? deText(d) : '';
+  }
+
   /** Renderiza amostras, ΔE e a tabela de modelos. */
   function render() {
     const th = state.target.hex;
     const mh = currentMix(state.model);
-    $('bigT').style.background = th;
-    $('bigM').style.background = mh || 'transparent';
-    $('bigT').style.color = contrastInk(th);
-    $('bigM').style.color = mh && hex2lab(mh)[0] > 55 ? '#000' : '#fff';
-    $('bigT').textContent = t('result.target');
-    $('bigM').textContent = mh ? t('result.mix') : '—';
+    pintar({ alvo: 'bigT', mistura: 'bigM', de: 'deVal', texto: 'deTxt' }, th, mh);
+    pintar({ alvo: 'miniT', mistura: 'miniM', de: 'miniDe', texto: 'miniTxt' }, th, mh);
     $('capT').textContent = state.target.label + ' · ' + th;
     $('capM').textContent = mh || '';
-    if (mh) {
-      const d = deHex(th, mh);
-      $('deVal').textContent = t('result.de', { x: d.toFixed(1) });
-      $('deTxt').textContent = deText(d);
-    } else {
-      $('deVal').textContent = '–';
-      $('deTxt').textContent = '';
-    }
     const body = $('cmp');
     body.innerHTML = '';
     MODELS.forEach(([id]) => {

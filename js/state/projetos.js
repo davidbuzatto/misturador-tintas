@@ -96,8 +96,11 @@ export function moverItem(lista, de, para) {
   return true;
 }
 
-/** Chave que identifica uma receita (para não duplicá-la ao copiar ou importar). */
-export const chaveReceita = (r) => `${r.date || ''}|${r.name || ''}|${r.mix}|${JSON.stringify(r.ing)}`;
+/**
+ * Chave que identifica uma receita (para não duplicá-la ao copiar ou importar). O nome pode ser trocado, então quem
+ * identifica é a data de criação; ele só entra nas receitas sem data (listas muito antigas).
+ */
+export const chaveReceita = (r) => `${r.date || `|${r.name || ''}`}|${r.mix}|${JSON.stringify(r.ing)}`;
 
 /**
  * Copia uma receita para uma lista (receitas salvas ou de um projeto), sem duplicar.

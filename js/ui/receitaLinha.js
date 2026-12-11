@@ -1,14 +1,14 @@
 /**
  * @module ui/receitaLinha
  * Uma receita numa lista: amostras (alvo, calculada, obtida), ingredientes, ΔE, cor obtida e anotação, e os botões
- * Carregar, Copiar para…, Excluir e as setas de reordenar (a alça ⠿ também arrasta). É a mesma linha nas "Receitas
+ * Carregar, Renomear, Copiar para…, Excluir e as setas de reordenar (a alça ⠿ também arrasta). É a mesma linha nas "Receitas
  * salvas" e nas receitas de cada projeto.
  */
 
 import { DEFAULT_SET } from '../data/sets.js';
 import { t } from '../i18n/index.js';
 import { clonar, moverItem } from '../state/projetos.js';
-import { confirmar } from './dialogo.js';
+import { confirmar, perguntar } from './dialogo.js';
 import { deHex, esc, setNome } from './dom.js';
 
 /** Item que está sendo arrastado: a lista e a posição de onde saiu (arrastar só reordena dentro da mesma lista). */
@@ -47,6 +47,7 @@ export function criarLinhaReceita(ctx, r, idx, lista, op) {
     `<div class="row" style="margin-top:4px"><label class="muted">${esc(t('rec.got'))} <input type="color" value="${r.obs || r.mix}"></label>` +
     `<input type="text" placeholder="${esc(t('rec.note'))}" aria-label="${esc(t('rec.note'))}" value="${esc(r.note || '')}" style="flex:1;min-width:120px"></div></div>` +
     `<div class="row acoes"><button class="sm" data-acao="carregar">${esc(t('rec.load'))}</button>` +
+    `<button class="sm" data-acao="renomear">${esc(t('rec.rename'))}</button>` +
     `<button class="sm" data-acao="copiar">${esc(t('rec.copy'))}</button>` +
     `<button class="sm" data-acao="excluir">${esc(t('rec.delete'))}</button>` +
     `<span class="mover"><button class="sm" data-acao="subir" title="${esc(t('rec.up'))}" aria-label="${esc(t('rec.up'))}"${idx === 0 ? ' disabled' : ''}>↑</button>` +
@@ -68,6 +69,15 @@ export function criarLinhaReceita(ctx, r, idx, lista, op) {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
   botao('copiar').onclick = () => op.copiar(r);
+  botao('renomear').onclick = async () => {
+    const nome = await perguntar({
+      titulo: t('rec.rename.title'), rotulo: t('rec.prompt'), valor: r.name || '', rotuloOk: t('rec.save.ok'), obrigatorio: t('rec.rename.required'),
+    });
+    if (nome === null) return;
+    r.name = nome.trim();
+    save();
+    op.aoMudar({ idx, acao: 'renomear' });
+  };
   botao('excluir').onclick = async () => {
     // a exclusão não tem volta (só o backup guarda a receita): pede confirmação, citando o nome
     const ok = await confirmar({
