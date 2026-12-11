@@ -42,9 +42,13 @@ test('index.html liga o manifesto, o ícone do iOS e registra o service worker',
   assert.match(h, /serviceWorker\.register\('sw\.js'\)/);
 });
 
-test('workflow de publicação copia os arquivos do app instalável', () => {
+test('workflow de publicação copia tudo o que o service worker guarda (um 404 impede a instalação)', () => {
   const w = ler('.github/workflows/pages.yml');
-  for (const f of ['manifest.webmanifest', 'sw.js', 'icones']) assert.ok(w.includes(f), `${f} não é copiado para o site`);
+  // o que as linhas "cp ... _site/" levam para o site: arquivos soltos e pastas inteiras
+  const copiados = [...w.matchAll(/^\s*cp (?:-r )?(.+?) _site\/\s*$/gm)].flatMap((m) => m[1].split(/\s+/));
+  for (const f of [...listados.filter((f) => f !== './'), 'sw.js']) {
+    assert.ok(copiados.includes(f) || copiados.includes(f.split('/')[0]), `${f} não é copiado para o site`);
+  }
 });
 
 test('service worker: rede primeiro (revalidando o cache HTTP) e cache só sem rede', async () => {
