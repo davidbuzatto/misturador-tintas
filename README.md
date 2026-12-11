@@ -13,7 +13,7 @@ faz a previsão chegar perto do que acontece na bancada. JavaScript puro, módul
   (diferença de cor percebida) até o alvo e quatro modelos de mistura lado a lado (pigmento × RGB).
 - **Sugere receitas:** a busca automática encontra misturas de 1 a 4 tintas que se aproximam do alvo, opcionalmente só com
   as tintas que você tem.
-- **Cor-alvo de qualquer catálogo:** mais de 5.000 cores em 20 catálogos, ou uma cor livre, escolhida num seletor próprio (quadrado de saturação e brilho, barra de matiz, código hex e, no Chrome e no Edge do computador, conta-gotas para pegar uma cor da tela) (a opção "Mostrar acabamento" exibe fosca, brilhante, metálica etc. nas amostras).
+- **Cor-alvo de qualquer catálogo:** mais de 5.000 cores em 20 catálogos, ou uma cor livre, escolhida num seletor próprio (quadrado de saturação e brilho, barra de matiz, código hex, **cor tirada de uma foto** aberta no próprio app (funciona também no celular) e, no Chrome e no Edge do computador, conta-gotas para pegar uma cor da tela) (a opção "Mostrar acabamento" exibe fosca, brilhante, metálica etc. nas amostras).
 - **Equivalentes em outras marcas:** para o alvo (ou para a mistura calculada), as tintas mais parecidas em cada marca
   (por ΔE00) e, quando o fabricante declara a equivalência, um selo **AMMO** ou **AK**.
 - **Catálogos completos:** botão no topo da página que abre todas as tintas de cada marca, inclusive as metálicas,
@@ -29,9 +29,9 @@ faz a previsão chegar perto do que acontece na bancada. JavaScript puro, módul
 No topo da página há o guia **"Como usar, passo a passo"**, com um exemplo completo (reproduzir a Tamiya XF-18) e o botão **"Fazer o exemplo para mim"**, que executa os primeiros passos na tela. Em resumo:
 
 1. Em **1 · Mistura**, escolha a marca e a linha das tintas que você tem (cada receita usa uma linha só) e adicione
-   tintas com "Adicionar tinta". Ali mesmo se vê a cor da mistura ao lado do alvo, o ΔE e o botão "Salvar receita".
+   tintas com "Adicionar tinta". Ali também aparece a receita **em gotas** (para pouca tinta), com a **diluição para aerógrafo** opcional, e se vê a cor da mistura ao lado do alvo, o ΔE e o botão "Salvar receita".
 2. Em **2 · Cor-alvo**, escolha a cor que quer reproduzir (abas por marca; "Livre" aceita qualquer cor).
-3. Em **3 · Resultado**, compare as cores em tamanho grande e os modelos de mistura. Use "Sugerir mistura automática" para o app procurar a receita.
+3. Em **3 · Resultado**, compare as cores em tamanho grande e os modelos de mistura. Use "Sugerir mistura automática" para o app procurar a receita, ou "Corrigir esta mistura" para saber quantas gotas acrescentar ao que já está no copinho (informando, se quiser, a cor que saiu de verdade, digitada ou tirada de uma foto).
 4. Em **4 · Equivalentes**, veja as tintas mais parecidas em outras marcas.
 5. Salve a receita (no card 1) e, depois de misturar de verdade, registre a "cor obtida".
 

@@ -13,14 +13,17 @@ import { IDIOMAS, applyStatic, idiomaDoNavegador, setLang, t } from './i18n/inde
 import { createStore } from './state/store.js';
 import { createAbout } from './ui/about.js';
 import { createCatalogo } from './ui/catalogo.js';
+import { createCorrecao } from './ui/correcao.js';
 import { $ } from './ui/dom.js';
 import { createEquivalents } from './ui/equivalents.js';
+import { createFoto } from './ui/foto.js';
 import { createHelp } from './ui/help.js';
 import { createParceiros } from './ui/parceiros.js';
 import { createSettings } from './ui/settings.js';
 import { createIngredients } from './ui/ingredients.js';
 import { createPicker } from './ui/picker.js';
 import { createProjetos } from './ui/projetos.js';
+import { createProtecao } from './ui/protecao.js';
 import { createRecipes } from './ui/recipes.js';
 import { createResult } from './ui/result.js';
 import { createSuggestions } from './ui/suggestions.js';
@@ -43,12 +46,31 @@ import { createTargets } from './ui/targets.js';
  * @property {Object} ui  API dos módulos de interface, preenchida na inicialização.
  */
 
+/**
+ * Escreve a versão ao lado do título. Ela vem do `package.json`, o único lugar onde é definida; se não der para ler, o
+ * título fica sem ela.
+ */
+async function mostrarVersao() {
+  try {
+    const { version } = await (await fetch('package.json')).json();
+    if (version) $('versao').textContent = `v${version}`;
+  } catch (e) {
+    /* sem a versão, o app funciona igual */
+  }
+}
+
 /** Inicializa a aplicação. */
 async function init() {
   // idioma primeiro: os textos fixos da página aparecem enquanto os catálogos carregam
-  const { state, save } = createStore();
+  const { state, save: gravar } = createStore();
+  // depois de gravar, a proteção dos dados é pedida assim que houver o que proteger
+  const save = () => {
+    gravar();
+    ctx.ui.protecao.aposSalvar();
+  };
   state.lang = setLang(state.lang || idiomaDoNavegador());
   applyStatic();
+  mostrarVersao();
   const catalogs = await loadCatalogs();
   const sets = buildSets(catalogs);
   // primeira execução (nada salvo): sem mistura e com a Tamiya X-2 White como cor-alvo
@@ -80,6 +102,8 @@ async function init() {
   ctx.ui.targets = createTargets(ctx);
   ctx.ui.picker = createPicker(ctx);
   ctx.ui.suggestions = createSuggestions(ctx);
+  ctx.ui.correcao = createCorrecao(ctx);
+  ctx.ui.foto = createFoto(ctx);
   ctx.ui.recipes = createRecipes(ctx);
   ctx.ui.projetos = createProjetos(ctx);
   ctx.ui.equivalents = createEquivalents(ctx);
@@ -87,6 +111,7 @@ async function init() {
   ctx.ui.about = createAbout(ctx);
   ctx.ui.help = createHelp(ctx);
   ctx.ui.settings = createSettings(ctx);
+  ctx.ui.protecao = createProtecao(ctx);
   ctx.ui.catalogo = createCatalogo(ctx);
   /** Redesenha o que mostra as marcas "tenho" (as janelas só se estiverem abertas). */
   ctx.mostrarTenho = () => {

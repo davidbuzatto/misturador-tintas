@@ -5,6 +5,7 @@
  * salvas" e nas receitas de cada projeto.
  */
 
+import { emGotas } from '../color/gotas.js';
 import { DEFAULT_SET } from '../data/sets.js';
 import { t } from '../i18n/index.js';
 import { clonar, moverItem } from '../state/projetos.js';
@@ -36,13 +37,16 @@ export function criarLinhaReceita(ctx, r, idx, lista, op) {
     })
     .join(' + ');
   const dr = r.obs ? deHex(r.target.hex, r.obs) : null;
+  // as mesmas proporções em gotas, na ordem dos ingredientes (some se alguma tinta não existir mais nos dados)
+  const tintas = r.ing.map((i) => ({ p: ctx.sets.paint(r.set || DEFAULT_SET, i.code)?.fit, v: i.v, s: i.s }));
+  const g = tintas.every((i) => i.p) ? emGotas(tintas, r.model || 'km', state.maxGotas) : null;
   div.innerHTML =
     `<div class="lado"><span class="alca" draggable="true" role="img" aria-label="${esc(t('rec.drag'))}" title="${esc(t('rec.drag'))}">⠿</span>` +
     `<div class="pair"><span class="sw" style="background:${r.target.hex}" title="${esc(t('rec.target'))}"></span>` +
     `<span class="sw" style="background:${r.mix}" title="${esc(t('rec.calc'))}"></span>` +
     (r.obs ? `<span class="sw" style="background:${r.obs}" title="${esc(t('rec.obtained'))}"></span>` : '') + '</div></div>' +
     `<div><b>${esc(r.name || t('rec.default'))}</b> <span class="muted">→ ${esc(r.target.label)} · ${esc(setNome(ctx.sets.get(r.set || DEFAULT_SET)))}</span><br>` +
-    `<span class="muted">${txt} · ${esc(t('rec.de.calc', { x: deHex(r.target.hex, r.mix).toFixed(1) }))}` +
+    `<span class="muted">${txt}${g ? ` · ${esc(t('drops.recipe', { gotas: g.gotas.join(' + ') }))}` : ''} · ${esc(t('rec.de.calc', { x: deHex(r.target.hex, r.mix).toFixed(1) }))}` +
     (dr !== null ? ` · ${esc(t('rec.de.real', { x: dr.toFixed(1) }))} · ${esc(t('rec.err', { x: deHex(r.mix, r.obs).toFixed(1) }))}` : '') + '</span>' +
     `<div class="row" style="margin-top:4px"><label class="muted">${esc(t('rec.got'))} <input type="color" value="${r.obs || r.mix}"></label>` +
     `<input type="text" placeholder="${esc(t('rec.note'))}" aria-label="${esc(t('rec.note'))}" value="${esc(r.note || '')}" style="flex:1;min-width:120px"></div></div>` +

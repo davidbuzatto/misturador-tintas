@@ -15,7 +15,7 @@ The interface is available in Brazilian Portuguese and English (switch it at the
   (perceived color difference) to the target, and four mixing models side by side (pigment vs. RGB).
 - **Suggests recipes:** the automatic search finds mixes of 1 to 4 paints that approach the target, optionally using only
   the paints you own.
-- **Target color from any catalog:** more than 5,000 colors in 20 catalogs, or a free color, picked in a built-in picker (saturation/brightness square, hue bar, hex code and, in desktop Chrome and Edge, an eyedropper to pick a color from the screen) (the "Show finish" option labels swatches as matte, gloss, metallic, etc.).
+- **Target color from any catalog:** more than 5,000 colors in 20 catalogs, or a free color, picked in a built-in picker (saturation/brightness square, hue bar, hex code, **color picked from a photo** opened in the app itself (works on phones too) and, in desktop Chrome and Edge, an eyedropper to pick a color from the screen) (the "Show finish" option labels swatches as matte, gloss, metallic, etc.).
 - **Equivalents in other brands:** for the target (or for the computed mix), the closest paints in each brand (by ΔE00)
   and, when the manufacturer declares the equivalence, an **AMMO** or **AK** badge.
 - **Full catalogs:** a button at the top of the page opens every paint of each brand, including the metallic,
@@ -31,9 +31,9 @@ The interface is available in Brazilian Portuguese and English (switch it at the
 At the top of the page there is a **"How to use it, step by step"** guide, with a complete example (reproducing Tamiya XF-18) and a **"Do the example for me"** button that performs the first steps on screen. In short:
 
 1. In **1 · Mix**, choose the brand and line of the paints you own (each recipe uses a single line) and add paints with
-   "Add paint". Right there you see the mix color next to the target, the ΔE and the "Save recipe" button.
+   "Add paint". The recipe also appears **in drops** (for small amounts), with optional **airbrush thinning**, and right there you see the mix color next to the target, the ΔE and the "Save recipe" button.
 2. In **2 · Target color**, choose the color to reproduce (one tab per brand; "Free" accepts any color).
-3. In **3 · Result**, compare the colors at a larger size and the mixing models. Use "Suggest an automatic mix" to let the app look for a recipe.
+3. In **3 · Result**, compare the colors at a larger size and the mixing models. Use "Suggest an automatic mix" to let the app look for a recipe, or "Fix this mix" to know how many drops to add to what is already in the cup (optionally from the color that actually came out, typed or picked from a photo).
 4. In **4 · Equivalents**, see the closest paints in other brands.
 5. Save the recipe (in card 1) and, after really mixing, record the "color obtained".
 

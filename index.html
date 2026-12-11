@@ -27,7 +27,7 @@ if ('serviceWorker' in navigator && window.isSecureContext) addEventListener('lo
 <a class="skip" href="#main" data-i18n="a11y.skip">Ir para o conteúdo</a>
 <header>
   <div class="hrow">
-    <h1 data-i18n="app.title">Misturador de Tintas</h1>
+    <div class="titulo"><img src="icones/icone.svg" alt="" width="32" height="32"><h1 data-i18n="app.title">Misturador de Tintas</h1><span class="muted" id="versao"></span></div>
     <div class="hctl">
       <button class="sm" id="btnCatalog" data-i18n="cat.button" data-i18n-title="cat.button.title">Catálogos completos</button>
       <button class="sm" id="btnReset" data-i18n="reset.button" data-i18n-title="reset.title">Restaurar configurações</button>
@@ -75,6 +75,13 @@ if ('serviceWorker' in navigator && window.isSecureContext) addEventListener('lo
       <label class="muted"><span data-i18n="mix.total">Total</span> <input type="number" id="total" min="0.5" step="0.5" value="10" style="width:70px" data-i18n-title="mix.total.title"> ml</label>
     </div>
     <div class="muted" id="sumInfo" style="margin-top:6px" aria-live="polite"></div>
+    <div class="gotas" id="gotasBox" hidden>
+      <div class="row"><b data-i18n="drops.title">Em gotas</b><span style="flex:1"></span><label class="muted" data-i18n-title="drops.max.title"><span data-i18n="drops.max">Máximo</span> <input type="number" id="maxGotas" min="2" max="60" step="1" style="width:64px"></label></div>
+      <div id="gotasTxt" aria-live="polite"></div>
+      <div class="muted" id="gotasDe"></div>
+      <div class="row diluir"><label class="muted"><input type="checkbox" id="diluir"> <span data-i18n="thin.on">Diluir para aerógrafo</span></label><span id="dilRazao" class="muted"><span data-i18n="thin.ratio">tinta : diluente</span> <input type="number" id="dilTinta" min="0.5" max="20" step="0.5" style="width:58px" data-i18n-aria-label="thin.paint"> : <input type="number" id="dilThinner" min="0.5" max="20" step="0.5" style="width:58px" data-i18n-aria-label="thin.thinner"></span></div>
+      <div id="dilTxt" aria-live="polite"></div>
+    </div>
     <div class="resumo" id="mixResumo">
       <div class="big"><div id="miniT"></div><div id="miniM"></div></div>
       <div class="row"><span class="de" id="miniDe">–</span><span id="miniTxt" class="muted"></span><span style="flex:1"></span><button id="btnSave" class="pri" data-i18n="result.save">Salvar receita</button></div>
@@ -103,7 +110,7 @@ if ('serviceWorker' in navigator && window.isSecureContext) addEventListener('lo
     <div class="row" id="tgtRow" style="margin-bottom:8px"><input type="text" id="tgtSearch" data-i18n-placeholder="target.search" data-i18n-aria-label="target.search" style="flex:1;min-width:140px"><label class="muted" id="tgtFinishBox"><input type="checkbox" id="tgtFinish"> <span data-i18n="target.showFinish">Mostrar acabamento</span></label></div>
     <div id="freeBox" class="livre" style="display:none">
       <div class="sc" id="freePicker"></div>
-      <div class="row"><span class="sw big" id="freeSw" aria-hidden="true"></span><input type="text" id="freeHex" value="#808080" maxlength="7" style="width:96px" data-i18n-aria-label="target.free.hex"><span class="rgb"><label class="muted" for="freeR">R</label><input type="number" id="freeR" min="0" max="255" step="1" data-i18n-title="target.free.r"><label class="muted" for="freeG">G</label><input type="number" id="freeG" min="0" max="255" step="1" data-i18n-title="target.free.g"><label class="muted" for="freeB">B</label><input type="number" id="freeB" min="0" max="255" step="1" data-i18n-title="target.free.b"></span><button class="sm" id="freeDrop" hidden data-i18n="target.free.drop" data-i18n-title="target.free.drop.title">Conta-gotas</button></div>
+      <div class="row"><span class="sw big" id="freeSw" aria-hidden="true"></span><input type="text" id="freeHex" value="#808080" maxlength="7" style="width:96px" data-i18n-aria-label="target.free.hex"><span class="rgb"><label class="muted" for="freeR">R</label><input type="number" id="freeR" min="0" max="255" step="1" data-i18n-title="target.free.r"><label class="muted" for="freeG">G</label><input type="number" id="freeG" min="0" max="255" step="1" data-i18n-title="target.free.g"><label class="muted" for="freeB">B</label><input type="number" id="freeB" min="0" max="255" step="1" data-i18n-title="target.free.b"></span><button class="sm" id="freeDrop" hidden data-i18n="target.free.drop" data-i18n-title="target.free.drop.title">Conta-gotas</button><button class="sm" id="freeFoto" data-i18n="target.free.photo" data-i18n-title="target.free.photo.title">Abrir foto</button><input type="file" id="fotoArquivo" accept="image/*" hidden></div>
     </div>
     <div class="grid" id="tgtGrid"></div>
   </section>
@@ -117,7 +124,7 @@ if ('serviceWorker' in navigator && window.isSecureContext) addEventListener('lo
         <div class="row" style="margin-top:10px"><span class="de" id="deVal">–</span><span id="deTxt" class="muted"></span></div>
         <div class="row" style="margin-top:10px"><button id="btnSug" data-i18n="result.suggest">Sugerir mistura automática</button>
           <label class="muted"><span data-i18n="result.upto">Até</span> <select id="maxN"><option>1</option><option>2</option><option selected>3</option><option>4</option></select> <span data-i18n="result.paints">tintas</span></label>
-          <label class="muted"><input type="checkbox" id="onlyOwn"> <span data-i18n="result.onlyOwn">Só as que tenho</span></label></div>
+          <label class="muted"><input type="checkbox" id="onlyOwn"> <span data-i18n="result.onlyOwn">Só as que tenho</span></label><button id="btnCorrigir" data-i18n="result.correct" data-i18n-title="result.correct.title">Corrigir esta mistura</button></div>
         <div id="sugOut" aria-live="polite"></div>
       </div>
       <div>
@@ -159,6 +166,7 @@ if ('serviceWorker' in navigator && window.isSecureContext) addEventListener('lo
     <h2 id="h-bk" data-i18n="card.backup">7 · Backup</h2>
     <p class="muted help" data-i18n="bk.help"></p>
     <div class="row"><button id="btnExp" data-i18n="rec.export" data-i18n-title="rec.export.title">Exportar backup</button><button id="btnImp" data-i18n="rec.import" data-i18n-title="rec.import.title">Importar backup</button><input type="file" id="fileImp" accept=".json" style="display:none" data-i18n-aria-label="rec.import"><span class="muted" id="bkMsg" aria-live="polite"></span></div>
+    <p class="muted" id="bkProt" hidden></p>
   </section>
 
   <section class="card full about" aria-labelledby="h-parc">
@@ -204,6 +212,15 @@ if ('serviceWorker' in navigator && window.isSecureContext) addEventListener('lo
   <p class="muted" id="escAjuda" hidden></p>
   <select id="escSelect" style="width:100%;margin-top:8px"></select>
   <div class="row fim" style="margin-top:12px"><button type="button" id="escCancelar" data-i18n="common.cancel">Cancelar</button><button type="button" class="pri" id="escOk"></button></div>
+</div></div>
+
+<div class="modal" id="fotoModal" role="dialog" aria-modal="true" aria-labelledby="fotoTitulo"><div class="box">
+  <div class="row"><b style="flex:1" id="fotoTitulo" data-i18n="foto.title">Cor de uma foto</b><button id="fotoFechar" data-i18n="common.close">Fechar</button></div>
+  <p class="muted" data-i18n="foto.help">Toque ou clique no ponto que quer (dá para arrastar a mira). A luz e a câmera alteram a cor: use como ponto de partida.</p>
+  <div class="fotowrap"><canvas id="fotoCanvas" tabindex="0" data-i18n-aria-label="foto.canvas"></canvas><span id="fotoMira" hidden></span></div>
+  <div class="row fotope"><span class="sw big" id="fotoSw" aria-hidden="true"></span><span id="fotoHex" aria-live="polite">–</span><label class="muted" data-i18n-title="foto.average.title"><input type="checkbox" id="fotoMedia"> <span data-i18n="foto.average">Média da área</span></label><span style="flex:1"></span><button id="fotoOutra" data-i18n="foto.other">Outra foto</button><button class="pri" id="fotoUsar" data-i18n="foto.use" disabled>Usar esta cor</button></div>
+</div>
+  <div id="fotoLente" aria-hidden="true" hidden><canvas id="fotoLenteCanvas" width="130" height="130"></canvas><span id="fotoLenteHex"></span></div>
 </div></div>
 
 <div class="modal" id="dlgModal" role="dialog" aria-modal="true" aria-labelledby="dlgTitulo" aria-describedby="dlgMensagem"><div class="box" style="max-width:460px">

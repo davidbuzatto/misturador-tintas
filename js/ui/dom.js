@@ -183,3 +183,15 @@ export function ativavel(el, onClick) {
     }
   });
 }
+
+/**
+ * Lê uma cor digitada: aceita "#rrggbb", "rrggbb" ou "#rgb". Devolve em minúsculas, com "#"; quem chama confere se ficou
+ * completa (`/^#[0-9a-f]{6}$/`).
+ * @param {string} texto o que foi digitado.
+ * @returns {string}
+ */
+export function lerHex(texto) {
+  let x = texto.trim().replace(/^#?/, '#').toLowerCase();
+  if (/^#[0-9a-f]{3}$/.test(x)) x = '#' + [...x.slice(1)].map((c) => c + c).join('');
+  return x;
+}

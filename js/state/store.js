@@ -51,6 +51,11 @@ export const STORAGE_KEY = 'misturador-tintas-v1';
  * @property {boolean} showFinish      mostra o acabamento nas amostras da seção "2 · Cor-alvo".
  * @property {string} lang             idioma da interface ("pt-BR" ou "en"; vazio = o do navegador).
  * @property {''|'light'|'dark'} theme  tema escolhido (vazio = o do sistema).
+ * @property {boolean} diluir  mostrar a diluição para aerógrafo.
+ * @property {number} dilTinta  partes de tinta na diluição.
+ * @property {number} dilThinner  partes de diluente.
+ * @property {number} maxGotas  máximo de gotas na receita em gotas.
+ * @property {boolean} fotoMedia  na cor de uma foto, tirar a média da área em vez de ler um pixel só.
  */
 
 /** @returns {AppState} estado padrão. */
@@ -74,6 +79,11 @@ function defaultState() {
     showFinish: false,
     lang: '',
     theme: '',
+    fotoMedia: false,
+    maxGotas: 20,
+    diluir: false,
+    dilTinta: 2,
+    dilThinner: 1,
   };
 }
 

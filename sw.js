@@ -9,15 +9,19 @@
  * - Só mexe em pedidos GET da própria origem; o resto (por exemplo, as páginas em `catalogos/`) segue pela rede.
  */
 
-const VERSAO = 'misturador-v2.0.4';
+const VERSAO = 'misturador-v2.1.0';
 
 const ARQUIVOS = [
   './',
   'index.html',
   'manifest.webmanifest',
+  'package.json',
   'css/styles.css',
+  'js/color/amostra.js',
   'js/color/convert.js',
+  'js/color/corrigir.js',
   'js/color/deltaE.js',
+  'js/color/gotas.js',
   'js/color/mixing.js',
   'js/color/nearest.js',
   'js/color/optimize.js',
@@ -33,22 +37,26 @@ const ARQUIVOS = [
   'js/i18n/pt-BR.js',
   'js/main.js',
   'js/state/backup.js',
+  'js/state/protecao.js',
   'js/state/projetos.js',
   'js/state/store.js',
   'js/state/tenho.js',
   'js/ui/about.js',
   'js/ui/catalogo.js',
+  'js/ui/correcao.js',
   'js/ui/dom.js',
   'js/ui/equivalents.js',
   'js/ui/help.js',
   'js/ui/dialogo.js',
   'js/ui/escolha.js',
+  'js/ui/foto.js',
   'js/ui/ingredients.js',
   'js/ui/parceiros.js',
   'js/ui/picker.js',
   'js/ui/receitaLinha.js',
   'js/ui/recipes.js',
   'js/ui/projetos.js',
+  'js/ui/protecao.js',
   'js/ui/result.js',
   'js/ui/seletorCor.js',
   'js/ui/settings.js',

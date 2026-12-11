@@ -9,7 +9,7 @@ import { alternarTenho } from '../state/tenho.js';
 import { criarSeletorCor } from './seletorCor.js';
 import { acabamentoDe } from '../data/acabamento.js';
 import { lineName, t } from '../i18n/index.js';
-import { $, ativavel, dicaAprox, eAprox, esc, ligarAjuda, ligarTenho } from './dom.js';
+import { $, ativavel, dicaAprox, eAprox, esc, lerHex, ligarAjuda, ligarTenho } from './dom.js';
 
 /** Valor de `state.lines[aba]` que significa "todas as linhas". */
 const ALL_LINES = '*';
@@ -177,13 +177,6 @@ export function createTargets(ctx) {
   /** Ids dos campos R, G e B da cor livre. */
   const CANAIS = ['freeR', 'freeG', 'freeB'];
 
-  /** Aceita "#rrggbb", "rrggbb" ou "#rgb" no campo hex. */
-  function lerHex(texto) {
-    let x = texto.trim().replace(/^#?/, '#').toLowerCase();
-    if (/^#[0-9a-f]{3}$/.test(x)) x = '#' + [...x.slice(1)].map((c) => c + c).join('');
-    return x;
-  }
-
   /** Liga os eventos da seção e faz a primeira renderização. */
   function bind() {
     ligarAjuda('tgtHelpBtn', 'tgtHelp');
@@ -211,6 +204,8 @@ export function createTargets(ctx) {
         new window.EyeDropper().open().then((r) => setFree(r.sRGBHex.toLowerCase())).catch(() => {});
       };
     }
+    // cor de uma foto do aparelho (funciona também no celular, onde não há o conta-gotas do navegador)
+    $('freeFoto').onclick = () => ctx.ui.foto.abrir((hex) => setFree(hex));
     $('tgtSearch').oninput = renderGrid;
     $('tgtFinish').checked = !!state.showFinish;
     $('tgtFinish').onchange = function () {

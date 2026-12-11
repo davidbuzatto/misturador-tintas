@@ -183,7 +183,7 @@ export function createIngredients(ctx) {
     $('total').onchange = function () {
       state.total = Math.max(0.5, +this.value || 10);
       save();
-      render();
+      ctx.update();
     };
     $('model').value = state.model;
     $('model').onchange = function () {

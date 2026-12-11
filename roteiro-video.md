@@ -6,7 +6,7 @@ de partida; fale do seu jeito). Os tempos são aproximados; se quiser um vídeo 
 
 **Antes de gravar**
 - Abra o app numa janela limpa: use **Restaurar configurações**, no topo, para começar como um usuário novo.
-- Tenha à mão: uma foto de um modelo real, ou de uma pintura de referência, para o conta-gotas (bloco 3); e um **backup
+- Tenha à mão: uma foto de um modelo real, ou de uma pintura de referência, para o **Abrir foto** (bloco 3); e um **backup
   antigo** (por exemplo, o do F-14D) para mostrar a importação (blocos 7 e 8).
 - Se for mostrar o celular (bloco 11), já tenha o app instalado nele.
 - Escolha o tema da gravação no seletor **Tema**, no topo (por padrão o app segue o do sistema).
@@ -40,9 +40,11 @@ no navegador ou instalado no celular. Vou mostrar tudo, do começo ao fim."
    tingimento e o **×** para remover.
 6. **Total** em ml: os mililitros de cada tinta aparecem embaixo do campo. **Normalizar 100%** e **Limpar** (que pede
    confirmação quando há tintas na mistura).
-7. O **resumo do resultado**: as amostras alvo e mistura mudando enquanto se arrasta o controle, o **ΔE** e o botão
+7. A receita **Em gotas**, logo abaixo das quantidades, e o **Máximo** de gotas. Marque **Diluir para aerógrafo** e mostre a
+   proporção tinta : diluente.
+8. O **resumo do resultado**: as amostras alvo e mistura mudando enquanto se arrasta o controle, o **ΔE** e o botão
    **Salvar receita**.
-8. Abra **Modelo de mistura e força de tingimento** e mostre as opções (pigmento com espalhamento estimado ou igual,
+9. Abra **Modelo de mistura e força de tingimento** e mostre as opções (pigmento com espalhamento estimado ou igual,
    RGB linear, RGB direto), dizendo que o padrão é o mais realista.
 
 **Fala:** "Primeiro, a linha de tintas que você tem. Cada receita usa uma linha só, porque tintas de químicas
@@ -63,12 +65,12 @@ quantidade."
 5. O **?** do card e a marcação "tenho" direto nas cores-alvo, com a borda verde (nas cartelas de norma, FS 595, RAL,
    BS 381C e RLM, não há marca, porque não são tintas que se compram).
 6. A aba **Livre**: o quadrado de saturação e brilho, a barra de matiz, os campos **hex** e **R G B**, e o
-   **Conta-gotas** pegando uma cor da foto de referência.
+   **Abrir foto**, tocando num ponto da foto de referência e usando a cor (no computador há também o
+   **Conta-gotas**, para pegar de qualquer ponto da tela).
 
 **Fala:** "No card 2 você escolhe a cor que quer reproduzir, em qualquer catálogo, de qualquer marca, inclusive normas
 como FS 595 e RAL. Se a cor que você quer não está em catálogo nenhum, use a cor livre: dá para escolher no quadrado,
-digitar o código hex ou os valores RGB, ou, no Chrome e no Edge do computador, pegar a cor de uma foto com o
-conta-gotas."
+digitar o código hex ou os valores RGB, ou abrir uma foto e tocar no ponto que tem a cor, inclusive no celular."
 
 ## 4. Card 3: o resultado e a sugestão automática (6:00–8:30)
 
@@ -80,7 +82,9 @@ conta-gotas."
 3. **Usar** numa receita: a tela volta ao card 1, onde entram as tintas e as proporções.
 4. Ajuste fino: mexa num controle e veja o ΔE mudar.
 5. **Salvar receita**, no card 1 (o app pede um nome): faça isso duas ou três vezes, com cores diferentes; elas vão aparecer no card 5.
-6. O aviso sobre tinta úmida e acabamento.
+6. **Corrigir esta mistura**: com uma mistura fora do alvo no card 1, informe as **gotas já no copinho** (e, se quiser, a
+   **cor que saiu**, pelo **Abrir foto**) e veja o que acrescentar; clique em **Usar**.
+7. O aviso sobre tinta úmida e acabamento.
 
 **Fala:** "O card 3 compara o alvo com a mistura calculada. O ΔE00 é a medida de diferença de cor usada na
 indústria: quanto menor, mais parecido. Não sabe por onde começar? Sugerir mistura automática testa as combinações e
@@ -196,7 +200,7 @@ dos blocos 5, 6, 7, 8, 10 e 11 (por exemplo: "tem também equivalentes em outras
 e backup, e dá para instalar no celular").
 
 **Ideias de cortes curtos para redes sociais**
-- A cor livre com o conta-gotas pegando a cor de uma foto (30 s).
+- A cor livre tirada de uma foto com o **Abrir foto** (30 s).
 - A sugestão automática encontrando uma receita com ΔE abaixo de 1 (30 s).
 - Marcar as tintas que você tem e filtrar "só as que tenho" (30 s).
 - Importar um backup antigo e transformá-lo num projeto (30 s).
