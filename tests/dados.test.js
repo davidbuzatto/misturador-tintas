@@ -132,7 +132,7 @@ test('buildCatalogs inclui Vallejo e catalogLines lista as linhas', async () => 
     hb: ler('humbrol-cores.json'),
     ral: ler('ral-cores.json'),
     ak: ler('ak-cores.json'),
-    am: ler('ammo-cores.json'),
+    am: ler('ammo-cores.json'), io: ler('ammo-ionic-cores.json'),
     sc: ler('scale75-cores.json'),
     tc: ler('tomcolors-cores.json'),
     px: ler('phoenix-cores.json'), tl: ler('talento-cores.json'), al: ler('acrilex-linhas-cores.json'), ar: ler('artesania-cores.json'), oc: ler('occre-cores.json'), cx: ler('createx-cores.json'), kl: ler('kaleido-cores.json'), bs: ler('bs381c-cores.json'), rlm: ler('rlm-cores.json'),

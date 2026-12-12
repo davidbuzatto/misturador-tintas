@@ -10,7 +10,7 @@ const dados = ler('phoenix-cores.json');
 const catalogos = buildCatalogs({
   ac: ler('acrilex-cores-oficial.json'), tm: ler('tamiya-cores-oficial.json'), rv: ler('revell-cores-oficial.json'),
   fs: ler('fs595-cores.json'), vl: ler('vallejo-cores.json'), mr: ler('mrcolor-cores.json'), hb: ler('humbrol-cores.json'),
-  ral: ler('ral-cores.json'), ak: ler('ak-cores.json'), am: ler('ammo-cores.json'), sc: ler('scale75-cores.json'),
+  ral: ler('ral-cores.json'), ak: ler('ak-cores.json'), am: ler('ammo-cores.json'), io: ler('ammo-ionic-cores.json'), sc: ler('scale75-cores.json'),
   tc: ler('tomcolors-cores.json'), px: dados,
 });
 const px = catalogos.phoenix;

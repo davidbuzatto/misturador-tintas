@@ -79,7 +79,7 @@ photo or from a thin swatch): they are fine for browsing but are not used as mix
 | RAL Classic | 216 | — | <https://www.ralcolorchart.com/ral-classic/> |
 | RLM (Luftwaffe) | 42 | — | [Scalemates](https://www.scalemates.com/colors/palette.php?id=2) (on-screen colors; Scalemates only gives the number, so the name is the code, "RLM 02") |
 | AK | 177 | Standard, Civil, Military | Real Colors catalog (PDF) |
-| AMMO by Mig | 417 | Acrylic Colors, ATOM | *Catalogue 2024* (PDF) |
+| AMMO by Mig | 597 | Acrylic Colors, ATOM, IONIC | *Catalogue 2024* and *IONIC Smart Colors* leaflet (PDF) |
 | Scale75 | 549 | Scalecolor (with Metal n' Alchemy and Inktense), Fantasy & Games, Warfront, Instant Colors, FX Fluor, Scalecolor Artist, Flow (oil), Drop & Paint, Scalecolor Games | official site <https://scale75.com> (brush swatches; Drop & Paint and Scalecolor Games only have the bottle photo, so their color is approximate) |
 | Tom Colors | 179 | Acrylic Colors (TC), UP (TCUP) | official store <https://www.tomcolors.com.br> (brush swatches; for the UP line, the paint applied on a card in the ad photos; five UP colors sold only in the set have a paint puddle or an estimate; six Skin Tones only have photos of a painted head, so those colors are approximate) |
 | Phoenix | 597 | Federal Standard, RLM, British Standard, RAL, ANA, IJA, IJN, Regia Aeronautica, Soviet & Russian (AMT), USN | the shop's website catalog <https://phoenix-special-colors.com.br> (**Duco** and **polyester** automotive paints; the colors are digital values chosen by the shop, not measured from paint, and differ a little from the FS 595 and RAL charts) |

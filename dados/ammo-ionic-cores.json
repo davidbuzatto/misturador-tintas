@@ -1,0 +1,1270 @@
+[
+ {
+  "code": "IONIC-0001",
+  "name": "WHITE",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#ffffff"
+ },
+ {
+  "code": "IONIC-0002",
+  "name": "IVORY",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#f1f1de"
+ },
+ {
+  "code": "IONIC-0003",
+  "name": "PEARL GREY",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#d8d7df"
+ },
+ {
+  "code": "IONIC-0004",
+  "name": "FOG GREY",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#d9e1e2"
+ },
+ {
+  "code": "IONIC-0005",
+  "name": "ALBUS WHITE",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#e7efe7"
+ },
+ {
+  "code": "IONIC-0006",
+  "name": "ZOMBIE GREEN",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#dfefdb"
+ },
+ {
+  "code": "IONIC-0007",
+  "name": "DECK GREY",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#bbbeae"
+ },
+ {
+  "code": "IONIC-0008",
+  "name": "FANG GREY",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#c9c4b0"
+ },
+ {
+  "code": "IONIC-0009",
+  "name": "BONE",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#eee8c5"
+ },
+ {
+  "code": "IONIC-0010",
+  "name": "DESERT SAND",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#d8bb86"
+ },
+ {
+  "code": "IONIC-0011",
+  "name": "ROTTEN YELLOW",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#e9df97"
+ },
+ {
+  "code": "IONIC-0012",
+  "name": "VANILLA",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#f2f0a1"
+ },
+ {
+  "code": "IONIC-0013",
+  "name": "ICE YELLOW",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#f8e59a"
+ },
+ {
+  "code": "IONIC-0014",
+  "name": "HIGH COVERAGE YELLOW",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#fff44f"
+ },
+ {
+  "code": "IONIC-0015",
+  "name": "SLIME YELLOW",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#ece81a"
+ },
+ {
+  "code": "IONIC-0016",
+  "name": "POISON YELLOW",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#d7c826"
+ },
+ {
+  "code": "IONIC-0017",
+  "name": "PLASMA GREEN",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#ac9f3c"
+ },
+ {
+  "code": "IONIC-0018",
+  "name": "PRIMARY YELLOW",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#f4e400"
+ },
+ {
+  "code": "IONIC-0019",
+  "name": "YELLOW",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#f7d117"
+ },
+ {
+  "code": "IONIC-0020",
+  "name": "SUN STONE",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#ffb81c"
+ },
+ {
+  "code": "IONIC-0021",
+  "name": "GOLDEN YELLOW",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#f2a900"
+ },
+ {
+  "code": "IONIC-0022",
+  "name": "BUBONIC OCHRE",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#b47e00"
+ },
+ {
+  "code": "IONIC-0023",
+  "name": "OCHRE",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#d19000"
+ },
+ {
+  "code": "IONIC-0024",
+  "name": "KHAKI",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#af9335"
+ },
+ {
+  "code": "IONIC-0025",
+  "name": "LIGHT GOLDEN FLESH",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#fdd086"
+ },
+ {
+  "code": "IONIC-0026",
+  "name": "ELF SKIN",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#f8cfa9"
+ },
+ {
+  "code": "IONIC-0027",
+  "name": "GNOME SKIN",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#ffbe9f"
+ },
+ {
+  "code": "IONIC-0028",
+  "name": "CHIBI SKIN",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#ffa06a"
+ },
+ {
+  "code": "IONIC-0029",
+  "name": "GOLDEN FLESH",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#f8ad6d"
+ },
+ {
+  "code": "IONIC-0030",
+  "name": "IMPERIAL FLESH",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#dda46f"
+ },
+ {
+  "code": "IONIC-0031",
+  "name": "SALMON",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#f18070"
+ },
+ {
+  "code": "IONIC-0032",
+  "name": "DWARF SKIN",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#e8927c"
+ },
+ {
+  "code": "IONIC-0033",
+  "name": "TERRACOTA",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#b33d50"
+ },
+ {
+  "code": "IONIC-0034",
+  "name": "TANNED FLESH",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#ad6960"
+ },
+ {
+  "code": "IONIC-0035",
+  "name": "NEUTRAL FLESH",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#d6938a"
+ },
+ {
+  "code": "IONIC-0036",
+  "name": "LIGHT CORAL",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#ffb1bb"
+ },
+ {
+  "code": "IONIC-0037",
+  "name": "OLD RED",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#dc8699"
+ },
+ {
+  "code": "IONIC-0038",
+  "name": "CORAL",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#f65275"
+ },
+ {
+  "code": "IONIC-0039",
+  "name": "UNDEAD SKIN",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#c4aab2"
+ },
+ {
+  "code": "IONIC-0040",
+  "name": "PALE SKIN",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#f5deda"
+ },
+ {
+  "code": "IONIC-0041",
+  "name": "VAMPIRE SKIN",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#f3ece8"
+ },
+ {
+  "code": "IONIC-0042",
+  "name": "ROTTEN FLESH",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#cbc793"
+ },
+ {
+  "code": "IONIC-0043",
+  "name": "ZOMBIE SKIN",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#e0b481"
+ },
+ {
+  "code": "IONIC-0044",
+  "name": "PEACH",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#ffa400"
+ },
+ {
+  "code": "IONIC-0045",
+  "name": "FLAME ORANGE",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#e9884d"
+ },
+ {
+  "code": "IONIC-0046",
+  "name": "LIGHT ORANGE",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#ff7f61"
+ },
+ {
+  "code": "IONIC-0047",
+  "name": "BLAZING ORANGE",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#eb3300"
+ },
+ {
+  "code": "IONIC-0048",
+  "name": "ORANGE",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#e35205"
+ },
+ {
+  "code": "IONIC-0049",
+  "name": "SHADOW ORANGE",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#cb7350"
+ },
+ {
+  "code": "IONIC-0050",
+  "name": "LIGHT RED",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#ff585d"
+ },
+ {
+  "code": "IONIC-0051",
+  "name": "DEVIL RED",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#e04e39"
+ },
+ {
+  "code": "IONIC-0052",
+  "name": "BLOOD RED",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#d3291c"
+ },
+ {
+  "code": "IONIC-0053",
+  "name": "SUPERHERO RED",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#e4002b"
+ },
+ {
+  "code": "IONIC-0054",
+  "name": "RED",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#b7312c"
+ },
+ {
+  "code": "IONIC-0055",
+  "name": "WINE RED",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#76232f"
+ },
+ {
+  "code": "IONIC-0056",
+  "name": "BLOOD MOON RED",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#9b2743"
+ },
+ {
+  "code": "IONIC-0057",
+  "name": "GRAPE RED",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#782f40"
+ },
+ {
+  "code": "IONIC-0058",
+  "name": "DARK RED",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#781f1c"
+ },
+ {
+  "code": "IONIC-0059",
+  "name": "CARDINAL PURPLE",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#592720"
+ },
+ {
+  "code": "IONIC-0060",
+  "name": "THANATOS GREY",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#a58496"
+ },
+ {
+  "code": "IONIC-0061",
+  "name": "DEAD MAGENTA",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#f0c6c0"
+ },
+ {
+  "code": "IONIC-0062",
+  "name": "COLD PINK",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#eab8e4"
+ },
+ {
+  "code": "IONIC-0063",
+  "name": "PINK",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#e782a9"
+ },
+ {
+  "code": "IONIC-0064",
+  "name": "LASER PINK",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#ff3eb5"
+ },
+ {
+  "code": "IONIC-0065",
+  "name": "GUM PINK",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#f5b6cd"
+ },
+ {
+  "code": "IONIC-0066",
+  "name": "TENTACLE PINK",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#ec86d0"
+ },
+ {
+  "code": "IONIC-0067",
+  "name": "LIGHT MAGENTA",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#af1685"
+ },
+ {
+  "code": "IONIC-0068",
+  "name": "MAGENTA",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#a20067"
+ },
+ {
+  "code": "IONIC-0069",
+  "name": "DARK MAGENTA",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#910048"
+ },
+ {
+  "code": "IONIC-0070",
+  "name": "MALICIOUS VIOLET",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#7e4966"
+ },
+ {
+  "code": "IONIC-0071",
+  "name": "MAGIC PURPLE",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#830065"
+ },
+ {
+  "code": "IONIC-0072",
+  "name": "OCTOPUS PURPLE",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#5f3754"
+ },
+ {
+  "code": "IONIC-0073",
+  "name": "SCAB RED",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#51252f"
+ },
+ {
+  "code": "IONIC-0074",
+  "name": "DARK VIOLET",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#4b3048"
+ },
+ {
+  "code": "IONIC-0075",
+  "name": "WARLOCK PURPLE",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#5f2167"
+ },
+ {
+  "code": "IONIC-0076",
+  "name": "DEEP VIOLET",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#51284f"
+ },
+ {
+  "code": "IONIC-0077",
+  "name": "MISTY GREY",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#666677"
+ },
+ {
+  "code": "IONIC-0078",
+  "name": "TWILIGHT PURPLE",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#464e7e"
+ },
+ {
+  "code": "IONIC-0079",
+  "name": "PURPLE",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#512d6d"
+ },
+ {
+  "code": "IONIC-0080",
+  "name": "BLUE VIOLET",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#9063cd"
+ },
+ {
+  "code": "IONIC-0081",
+  "name": "LAVENDER",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#9b7dd4"
+ },
+ {
+  "code": "IONIC-0082",
+  "name": "LIGHT LAVENDER",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#c5b4e3"
+ },
+ {
+  "code": "IONIC-0083",
+  "name": "DEAD PINK",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#dfc8e7"
+ },
+ {
+  "code": "IONIC-0084",
+  "name": "ICE BLUE",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#becaea"
+ },
+ {
+  "code": "IONIC-0085",
+  "name": "SMOKE GREY",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#a5a7bc"
+ },
+ {
+  "code": "IONIC-0086",
+  "name": "OXFORD BLUE",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#605d75"
+ },
+ {
+  "code": "IONIC-0087",
+  "name": "RAINFALL BLUE",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#5e8ab4"
+ },
+ {
+  "code": "IONIC-0088",
+  "name": "SHADOW GREY",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#34657d"
+ },
+ {
+  "code": "IONIC-0089",
+  "name": "MEDITERRANEAN BLUE",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#2774ae"
+ },
+ {
+  "code": "IONIC-0090",
+  "name": "WOLF GREY",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#b9d3dc"
+ },
+ {
+  "code": "IONIC-0091",
+  "name": "FROST BLUE",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#56b7e6"
+ },
+ {
+  "code": "IONIC-0092",
+  "name": "SKY BLUE",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#41abeb"
+ },
+ {
+  "code": "IONIC-0093",
+  "name": "LIGHTNING BLUE",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#0090da"
+ },
+ {
+  "code": "IONIC-0094",
+  "name": "ENCHANTED BLUE",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#0084d3"
+ },
+ {
+  "code": "IONIC-0095",
+  "name": "ULTRAMARINE BLUE",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#266ab6"
+ },
+ {
+  "code": "IONIC-0096",
+  "name": "PHTHALO BLUE",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#003fcc"
+ },
+ {
+  "code": "IONIC-0097",
+  "name": "ASTRAL BLUE",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#00207b"
+ },
+ {
+  "code": "IONIC-0098",
+  "name": "SAPPHIRE BLUE",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#011365"
+ },
+ {
+  "code": "IONIC-0099",
+  "name": "ABYSS BLUE",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#003b6f"
+ },
+ {
+  "code": "IONIC-0100",
+  "name": "MIDNIGHT BLUE",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#001652"
+ },
+ {
+  "code": "IONIC-0101",
+  "name": "PRUSSIAN BLUE",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#002d72"
+ },
+ {
+  "code": "IONIC-0102",
+  "name": "DARK SEA BLUE",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#003c45"
+ },
+ {
+  "code": "IONIC-0103",
+  "name": "OCEAN BLUE",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#004f59"
+ },
+ {
+  "code": "IONIC-0104",
+  "name": "DARK TURQUOISE",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#1b6875"
+ },
+ {
+  "code": "IONIC-0105",
+  "name": "STORM BLUE",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#115e67"
+ },
+ {
+  "code": "IONIC-0106",
+  "name": "TURQUOISE",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#008c95"
+ },
+ {
+  "code": "IONIC-0107",
+  "name": "SEAWATER",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#006a52"
+ },
+ {
+  "code": "IONIC-0108",
+  "name": "LIGHT TURQUOISE",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#00a39c"
+ },
+ {
+  "code": "IONIC-0109",
+  "name": "LIGHT BLUE",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#2ad2c9"
+ },
+ {
+  "code": "IONIC-0110",
+  "name": "CLOUD BLUE",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#8ae0da"
+ },
+ {
+  "code": "IONIC-0111",
+  "name": "VERDIGRIS",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#7ce0d3"
+ },
+ {
+  "code": "IONIC-0112",
+  "name": "GREEN OXIDE",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#8cf2be"
+ },
+ {
+  "code": "IONIC-0113",
+  "name": "PHANTOM BLUE",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#85bbae"
+ },
+ {
+  "code": "IONIC-0114",
+  "name": "MINT GREEN",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#38facf"
+ },
+ {
+  "code": "IONIC-0115",
+  "name": "LIGHT JADE GREEN",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#91d6ac"
+ },
+ {
+  "code": "IONIC-0116",
+  "name": "MAGIC GREEN",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#00c7b1"
+ },
+ {
+  "code": "IONIC-0117",
+  "name": "JADE GREEN",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#009681"
+ },
+ {
+  "code": "IONIC-0118",
+  "name": "EMERALD GREEN",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#00966c"
+ },
+ {
+  "code": "IONIC-0119",
+  "name": "GREEN",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#00873e"
+ },
+ {
+  "code": "IONIC-0120",
+  "name": "BLACK FOREST",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#1d3c34"
+ },
+ {
+  "code": "IONIC-0121",
+  "name": "SCALY GREEN",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#00554e"
+ },
+ {
+  "code": "IONIC-0122",
+  "name": "DARK MARINE GREEN",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#035f1d"
+ },
+ {
+  "code": "IONIC-0123",
+  "name": "LIZARD GREEN",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#335525"
+ },
+ {
+  "code": "IONIC-0124",
+  "name": "DARK GREEN",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#00491e"
+ },
+ {
+  "code": "IONIC-0125",
+  "name": "FOREST GREEN",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#215732"
+ },
+ {
+  "code": "IONIC-0126",
+  "name": "ORC GREEN",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#008522"
+ },
+ {
+  "code": "IONIC-0127",
+  "name": "NYMPH GREEN",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#47a23f"
+ },
+ {
+  "code": "IONIC-0128",
+  "name": "GOBLIN GREEN",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#7f9f64"
+ },
+ {
+  "code": "IONIC-0129",
+  "name": "MOSS GREEN",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#658d1b"
+ },
+ {
+  "code": "IONIC-0130",
+  "name": "LASER GREEN",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#7acc00"
+ },
+ {
+  "code": "IONIC-0131",
+  "name": "OLIVE GREEN",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#7a9a01"
+ },
+ {
+  "code": "IONIC-0132",
+  "name": "ACID GREEN",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#e1e000"
+ },
+ {
+  "code": "IONIC-0133",
+  "name": "MYSTIC GREEN",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#b3d57d"
+ },
+ {
+  "code": "IONIC-0134",
+  "name": "STONE GREEN",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#a7c186"
+ },
+ {
+  "code": "IONIC-0135",
+  "name": "ROTTEN GREEN",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#d0debb"
+ },
+ {
+  "code": "IONIC-0136",
+  "name": "GHOSTLY GREEN",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#d6e865"
+ },
+ {
+  "code": "IONIC-0137",
+  "name": "LIGHT OLIVE GREEN",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#b5bd00"
+ },
+ {
+  "code": "IONIC-0138",
+  "name": "FROG GREEN",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#9ea700"
+ },
+ {
+  "code": "IONIC-0139",
+  "name": "CAMO GREEN",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#9a9500"
+ },
+ {
+  "code": "IONIC-0140",
+  "name": "OGRE GREEN",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#526e3e"
+ },
+ {
+  "code": "IONIC-0141",
+  "name": "DRAGON GREEN",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#4e5b31"
+ },
+ {
+  "code": "IONIC-0142",
+  "name": "DESERT YELLOW",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#b9975b"
+ },
+ {
+  "code": "IONIC-0143",
+  "name": "TOMBSTONE YELLOW",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#a89968"
+ },
+ {
+  "code": "IONIC-0144",
+  "name": "OLD BONE",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#d5c2a5"
+ },
+ {
+  "code": "IONIC-0145",
+  "name": "DARK OCHRE",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#73531d"
+ },
+ {
+  "code": "IONIC-0146",
+  "name": "ROCK GREY",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#5e6738"
+ },
+ {
+  "code": "IONIC-0147",
+  "name": "BROWN GREEN",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#715c2a"
+ },
+ {
+  "code": "IONIC-0148",
+  "name": "GRAVEYARD EARTH",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#6f5137"
+ },
+ {
+  "code": "IONIC-0149",
+  "name": "SAND",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#d6a461"
+ },
+ {
+  "code": "IONIC-0150",
+  "name": "GOLDEN SAND",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#dc8633"
+ },
+ {
+  "code": "IONIC-0151",
+  "name": "MUSHROOM BROWN",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#a65523"
+ },
+ {
+  "code": "IONIC-0152",
+  "name": "LEATHER BROWN",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#9b5a1a"
+ },
+ {
+  "code": "IONIC-0153",
+  "name": "VERMIN BROWN",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#7c3a2d"
+ },
+ {
+  "code": "IONIC-0154",
+  "name": "BROWN",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#8b4720"
+ },
+ {
+  "code": "IONIC-0155",
+  "name": "LIGHT RUST",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#cb6015"
+ },
+ {
+  "code": "IONIC-0156",
+  "name": "RUST",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#8a2b2b"
+ },
+ {
+  "code": "IONIC-0157",
+  "name": "DEMON RED",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#936d73"
+ },
+ {
+  "code": "IONIC-0158",
+  "name": "DARK SKIN",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#5b3427"
+ },
+ {
+  "code": "IONIC-0159",
+  "name": "STONEWALL GREY",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#7b6469"
+ },
+ {
+  "code": "IONIC-0160",
+  "name": "BLACK BROWN",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#3f2021"
+ },
+ {
+  "code": "IONIC-0161",
+  "name": "BURNT UMBER",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#4e3629"
+ },
+ {
+  "code": "IONIC-0162",
+  "name": "RUINS GREY",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#a4aa96"
+ },
+ {
+  "code": "IONIC-0163",
+  "name": "WARM GREY",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#9e978e"
+ },
+ {
+  "code": "IONIC-0164",
+  "name": "MOON GREY",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#a8a99e"
+ },
+ {
+  "code": "IONIC-0165",
+  "name": "SWORD GREY",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#a4bcc2"
+ },
+ {
+  "code": "IONIC-0166",
+  "name": "ADMIRAL GREY",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#4f685d"
+ },
+ {
+  "code": "IONIC-0167",
+  "name": "STEEL SHADOW",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#253746"
+ },
+ {
+  "code": "IONIC-0168",
+  "name": "ARMOUR GREY",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#88a29a"
+ },
+ {
+  "code": "IONIC-0169",
+  "name": "NEUTRAL GREY",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#5b6770"
+ },
+ {
+  "code": "IONIC-0170",
+  "name": "COLD BLACK",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#212721"
+ },
+ {
+  "code": "IONIC-0171",
+  "name": "DARK GREY",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#1d252d"
+ },
+ {
+  "code": "IONIC-0172",
+  "name": "BLACK",
+  "line": "IONIC",
+  "finish": "Matte",
+  "hex": "#000000"
+ },
+ {
+  "code": "IONIC-0173",
+  "name": "BLACK METAL",
+  "line": "IONIC",
+  "finish": "Metallic",
+  "hex": "#666454",
+  "degrade": true
+ },
+ {
+  "code": "IONIC-0174",
+  "name": "STEEL",
+  "line": "IONIC",
+  "finish": "Metallic",
+  "hex": "#c4c9cc",
+  "degrade": true
+ },
+ {
+  "code": "IONIC-0175",
+  "name": "SILVER",
+  "line": "IONIC",
+  "finish": "Metallic",
+  "hex": "#ced3cf",
+  "degrade": true
+ },
+ {
+  "code": "IONIC-0176",
+  "name": "BURNT METAL",
+  "line": "IONIC",
+  "finish": "Metallic",
+  "hex": "#8e765a",
+  "degrade": true
+ },
+ {
+  "code": "IONIC-0177",
+  "name": "COPPER",
+  "line": "IONIC",
+  "finish": "Metallic",
+  "hex": "#ae7955",
+  "degrade": true
+ },
+ {
+  "code": "IONIC-0178",
+  "name": "BRONZE",
+  "line": "IONIC",
+  "finish": "Metallic",
+  "hex": "#c7a66a",
+  "degrade": true
+ },
+ {
+  "code": "IONIC-0179",
+  "name": "GOLD",
+  "line": "IONIC",
+  "finish": "Metallic",
+  "hex": "#cfbc6e",
+  "degrade": true
+ },
+ {
+  "code": "IONIC-0180",
+  "name": "BRASS",
+  "line": "IONIC",
+  "finish": "Metallic",
+  "hex": "#e8cf64",
+  "degrade": true
+ }
+]

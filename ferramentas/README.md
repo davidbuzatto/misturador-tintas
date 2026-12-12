@@ -14,6 +14,7 @@ necessários para usar o aplicativo**: os JSONs já estão no repositório. Serv
 | `extrair-mrcolor.mjs "arquivo.pdf"` | *Mr.Hobby Catalogue 2024-2025* (PDF) | poppler | `dados/mrcolor-cores.json` |
 | `extrair-ak.mjs "arquivo.pdf"` | catálogo AK Real Colors (PDF) | poppler | `dados/ak-cores.json` |
 | `extrair-ammo.mjs "arquivo.pdf"` | *AMMO Catalogue 2024* (PDF) | poppler | `dados/ammo-cores.json` |
+| `extrair-ionic.py "arquivo.pdf"` | folheto *IONIC Smart Colors* (PDF) | pdfplumber, pypdfium2, Pillow | `dados/ammo-ionic-cores.json` |
 | `extrair-humbrol.mjs` | imagens do site <https://uk.humbrol.com/catalogue> | rede, ffmpeg | `dados/humbrol-cores.json` |
 | `extrair-scale75.mjs` | site oficial <https://scale75.com> (11 coleções) | rede (Node puro; usa `png.mjs`) | `dados/scale75-cores.json`, `scale75-medidas.json`, `scale75-conferir.md` |
 | `extrair-tomcolors.mjs` | loja oficial <https://www.tomcolors.com.br> (20 páginas de categoria) | rede, ffmpeg | `dados/tomcolors-cores.json`, `tomcolors-medidas.json`, `tomcolors-conferir.md` |

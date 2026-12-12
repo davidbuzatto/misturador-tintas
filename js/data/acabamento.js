@@ -7,7 +7,7 @@
  * (fluorescentes, candy, washes, tintas e efeitos). Quando nada permite saber, o resultado é `null`.
  *
  * Ordem de decisão: (1) o nome diz "metálica"/"transparente"/"fluorescente"; (2) linha/série da Vallejo ou da Scale75;
- * (3) o acabamento informado pelo catálogo; (4) o prefixo do código Tamiya (X- brilhante, XF- fosco).
+ * (3) o acabamento informado pelo catálogo (na linha IONIC da AMMO ele vale antes do nome); (4) o prefixo do código Tamiya (X- brilhante, XF- fosco).
  * As etapas 1, 2 e 4 são **inferências**: `inferido` fica `true` para que a interface avise.
  * Função pura, sem DOM.
  */
@@ -73,6 +73,8 @@ function calcular(aba, p) {
   const declarado = p.finish ? DECLARADO[p.finish.toLowerCase()] || null : null;
   // FS 595, RAL, BS 381C e RLM são cartelas de cor de norma (nomes como "Steel Blue" ou "Gold" não indicam tinta metálica)
   if (aba === 'fs595' || aba === 'ral' || aba === 'bs' || aba === 'rlm') return { tipo: declarado, inferido: false };
+  // o folheto da IONIC declara o acabamento da linha toda: nomes como "Smoke Grey" ou "Steel Shadow" são só cores
+  if (aba === 'ammo' && p.line === 'IONIC') return { tipo: declarado, inferido: false };
   const nome = p.name || '';
 
   if (NOME_METAL.test(nome) && !NOME_NAO_METAL.test(nome)) return { tipo: 'metallic', inferido: declarado !== 'metallic' };

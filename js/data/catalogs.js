@@ -119,15 +119,15 @@ function revellLabel(d) {
 
 /**
  * Monta os catálogos normalizados a partir dos JSONs brutos (função pura, sem rede).
- * @param {{ac: object[], tm: object[], rv: object[], fs: object[], vl: object[], mr: object[], hb: object[], ral: object[], ak: object[], am: object[], sc?: object[], tc?: object[], px?: object[], tl?: object[], al?: object[], ar?: object[], oc?: object[], cx?: object[], kl?: object[], bs?: object[], rlm?: object[]}} raw conteúdo de
+ * @param {{ac: object[], tm: object[], rv: object[], fs: object[], vl: object[], mr: object[], hb: object[], ral: object[], ak: object[], am: object[], sc?: object[], tc?: object[], px?: object[], tl?: object[], al?: object[], ar?: object[], oc?: object[], cx?: object[], kl?: object[], bs?: object[], rlm?: object[], io?: object[]}} raw conteúdo de
  *        `acrilex-cores-oficial`, `tamiya-cores-oficial`, `revell-cores-oficial`,
- *        `fs595-cores`, `vallejo-cores`, `mrcolor-cores`, `humbrol-cores`, `ral-cores`, `ak-cores`, `ammo-cores`, `scale75-cores`, `tomcolors-cores`, `phoenix-cores` e `talento-cores`.
+ *        `fs595-cores`, `vallejo-cores`, `mrcolor-cores`, `humbrol-cores`, `ral-cores`, `ak-cores`, `ammo-cores`, `scale75-cores`, `tomcolors-cores`, `phoenix-cores`, `talento-cores` e `ammo-ionic-cores` (`io`).
  * @returns {Object<string, CatalogPaint[]>} catálogos por chave
  *          (`acrilex`, `tamiya`, `revell`, `fs595`, `vallejo`, `mrhobby`, `humbrol`, `ral`, `ak`, `ammo`, `scale75`, `tomcolors`, `phoenix`, `talento`, `artesania`, `occre`, `createx`, `kaleido`, `bs`, `rlm`).
  *          Os catálogos com várias linhas (`tamiya`, `revell`, `vallejo`, `mrhobby`, `ak`, `ammo`, `scale75`, `tomcolors`, `phoenix`, `talento`)
  *          marcam cada tinta com `line`.
  */
-export function buildCatalogs({ ac, tm, rv, fs, vl, mr, hb, ral, ak, am, sc = [], tc = [], px = [], tl = [], al = [], ar = [], oc = [], cx = [], kl = [], bs = [], rlm = [] }) {
+export function buildCatalogs({ ac, tm, rv, fs, vl, mr, hb, ral, ak, am, sc = [], tc = [], px = [], tl = [], al = [], ar = [], oc = [], cx = [], kl = [], bs = [], rlm = [], io = [] }) {
   // Tamiya: aditivos (sem cor) ficam de fora; linhas por base química (acrílica primeiro)
   const tamiya = (base, line) =>
     tm.filter((d) => d.hex && !d.aditivo && d.base === base).map((d) => ({ code: d.code, name: d.name, hex: d.hex, line }));
@@ -188,14 +188,15 @@ export function buildCatalogs({ ac, tm, rv, fs, vl, mr, hb, ral, ak, am, sc = []
       ...(d.equiv ? { equiv: d.equiv } : {}),
       ...(d.degrade ? { degrade: true } : {}),
     })),
-    // AMMO by Mig: linhas Acrylic Colors (A.MIG) e ATOM. A referência RAL/FS vai junto do nome, se ainda não estiver nele.
-    ammo: am.map((d) => ({
+    // AMMO by Mig: linhas Acrylic Colors (A.MIG), ATOM e IONIC. A referência RAL/FS vai junto do nome, se ainda não estiver nele.
+    ammo: [...am, ...io].map((d) => ({
       code: d.code,
       name: d.ref && !d.name.replace(/\s/g, '').toLowerCase().includes(d.ref.replace(/\s/g, '').toLowerCase()) ? `${d.name} (${d.ref})` : d.name,
       hex: d.hex,
       line: d.line,
       ...(d.ref ? { ref: d.ref } : {}),
       ...(d.equiv ? { equiv: d.equiv } : {}),
+      ...(d.finish ? { finish: d.finish } : {}),
       ...(d.degrade ? { degrade: true } : {}),
     })),
     // Scale75 (site oficial): Scalecolor (com as séries Metal n' Alchemy e Inktense), Fantasy & Games, Warfront,
@@ -271,7 +272,7 @@ export function buildCatalogs({ ac, tm, rv, fs, vl, mr, hb, ral, ak, am, sc = []
  * @returns {Promise<Object<string, CatalogPaint[]>>} catálogos por chave (ver {@link buildCatalogs}).
  */
 export async function loadCatalogs() {
-  const [ac, tm, rv, fs, vl, mr, hb, ral, ak, am, sc, tc, px, tl, al, ar, oc, cx, kl, bs, rlm] = await Promise.all([
+  const [ac, tm, rv, fs, vl, mr, hb, ral, ak, am, sc, tc, px, tl, al, ar, oc, cx, kl, bs, rlm, io] = await Promise.all([
     // (a ordem segue a de `buildCatalogs`)
     loadJson('acrilex-cores-oficial.json'),
     loadJson('tamiya-cores-oficial.json'),
@@ -294,8 +295,9 @@ export async function loadCatalogs() {
     loadJson('kaleido-cores.json'),
     loadJson('bs381c-cores.json'),
     loadJson('rlm-cores.json'),
+    loadJson('ammo-ionic-cores.json'),
   ]);
-  return buildCatalogs({ ac, tm, rv, fs, vl, mr, hb, ral, ak, am, sc, tc, px, tl, al, ar, oc, cx, kl, bs, rlm });
+  return buildCatalogs({ ac, tm, rv, fs, vl, mr, hb, ral, ak, am, sc, tc, px, tl, al, ar, oc, cx, kl, bs, rlm, io });
 }
 
 /**
