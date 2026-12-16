@@ -195,3 +195,51 @@ export function lerHex(texto) {
   if (/^#[0-9a-f]{3}$/.test(x)) x = '#' + [...x.slice(1)].map((c) => c + c).join('');
   return x;
 }
+
+/**
+ * Preenche um seletor de linha de tintas, agrupado por marca (o mesmo no card 1 e nos utilitários).
+ * @param {HTMLSelectElement} sel seletor.
+ * @param {import('../data/sets.js').IngredientSet[]} linhas todas as linhas.
+ */
+export function preencherLinhas(sel, linhas) {
+  sel.innerHTML = '';
+  let grupo = null;
+  let marca = '';
+  // marcas em ordem alfabética (a ordem das linhas dentro de cada marca é a de `data/sets.js`)
+  const ordenadas = [...linhas].sort((a, b) => a.marca.localeCompare(b.marca, 'pt', { sensitivity: 'base' }));
+  ordenadas.forEach((s) => {
+    if (s.marca !== marca) {
+      marca = s.marca;
+      grupo = document.createElement('optgroup');
+      grupo.label = marca;
+      sel.appendChild(grupo);
+    }
+    const o = document.createElement('option');
+    o.value = s.id;
+    o.textContent = setRotulo(s);
+    grupo.appendChild(o);
+  });
+}
+
+/**
+ * Texto de apoio ao lado do seletor: quantas tintas, a química e quantas ficaram de fora.
+ * @param {import('../data/sets.js').IngredientSet} s linha.
+ */
+export const textoDaLinha = (s) =>
+  t('mix.set.info', { n: s.paints.length, quimica: t(`chem.${s.quimica}`) }) + (s.excluidas ? t('mix.set.hidden', { n: s.excluidas }) : '');
+
+/**
+ * Mostra a caixa fechada do seletor como "Acrilex: Fosca", com a marca em tom mais claro. O texto é desenhado por cima do
+ * seletor (o clique passa por ele), e o do próprio seletor fica transparente. Sem recuo no `<select>`: o navegador o
+ * repetiria em todas as opções da lista aberta, que continua agrupada por marca.
+ * @param {HTMLSelectElement} sel seletor de linha, já com a linha escolhida, precedido por um `.selmarca`.
+ * @param {string} marca marca da linha escolhida.
+ */
+export function mostrarMarca(sel, marca) {
+  const texto = sel.previousElementSibling;
+  texto.innerHTML = `<span>${esc(marca)}:</span> <b>${esc(sel.selectedOptions[0].textContent)}</b>`;
+  // alarga o seletor se "marca: linha" não couber na largura natural dele (a seta precisa de espaço)
+  sel.style.width = '';
+  const preciso = texto.offsetWidth + 36;
+  if (preciso > sel.offsetWidth) sel.style.width = `${preciso}px`;
+}

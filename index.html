@@ -63,7 +63,7 @@ if ('serviceWorker' in navigator && window.isSecureContext) addEventListener('lo
     <h2 id="h-mix" data-i18n="card.mix">1 · Mistura</h2>
     <p class="muted help" data-i18n="mix.help"></p>
     <div class="row" style="margin-bottom:6px">
-      <label class="muted"><span data-i18n="mix.set.label">Tintas</span> <select id="ingSet" data-i18n-title="mix.set.title"></select></label>
+      <label class="muted"><span data-i18n="mix.set.label">Tintas</span> <span class="sellinha"><span class="selmarca" aria-hidden="true"></span><select id="ingSet" data-i18n-title="mix.set.title"></select></span></label>
       <span class="muted" id="ingSetInfo"></span>
     </div>
     <div id="ings"></div>
@@ -162,8 +162,19 @@ if ('serviceWorker' in navigator && window.isSecureContext) addEventListener('lo
     <div id="projetos"></div>
   </details>
 
+  <details class="card full" id="utilSec">
+    <summary class="cardsum"><h2 id="h-util" data-i18n="card.utils">7 · Utilitários</h2><span class="cardres" data-i18n="util.title">Clarear e escurecer</span></summary>
+    <h3 data-i18n="util.title">Clarear e escurecer</h3>
+    <p class="muted help" data-i18n="util.help"></p>
+    <p class="muted help" data-i18n="util.color">Cor a ajustar:</p>
+    <div class="tabs" id="utilOrigem"><button data-origem="catalogo" data-i18n="util.fromCatalog">Catálogo</button><button data-origem="salvas" data-i18n="util.fromSaved">Receitas salvas</button><button data-origem="projetos" data-i18n="util.fromProjects">Projetos</button></div>
+    <div id="utilEscolha"></div>
+    <div class="row" style="margin-top:10px"><span class="tabs" id="utilDirecao" style="margin:0"><button data-direcao="claro" data-i18n="util.lighter">Clarear</button><button data-direcao="escuro" data-i18n="util.darker">Escurecer</button></span><label class="muted"><input type="checkbox" id="utilTenho"> <span data-i18n="result.onlyOwn">Só as que tenho</span></label></div>
+    <div id="utilOut" aria-live="polite"></div>
+  </details>
+
   <section class="card full" aria-labelledby="h-bk">
-    <h2 id="h-bk" data-i18n="card.backup">7 · Backup</h2>
+    <h2 id="h-bk" data-i18n="card.backup">8 · Backup</h2>
     <p class="muted help" data-i18n="bk.help"></p>
     <div class="row"><button id="btnExp" data-i18n="rec.export" data-i18n-title="rec.export.title">Exportar backup</button><button id="btnImp" data-i18n="rec.import" data-i18n-title="rec.import.title">Importar backup</button><input type="file" id="fileImp" accept=".json" style="display:none" data-i18n-aria-label="rec.import"><span class="muted" id="bkMsg" aria-live="polite"></span></div>
     <p class="muted" id="bkProt" hidden></p>

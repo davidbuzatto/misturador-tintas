@@ -22,6 +22,7 @@ export function createRecipes(ctx) {
    * @param {{idx: number, acao: string}} [foco] receita movida, para devolver o foco à seta dela.
    */
   function render(foco) {
+    ctx.ui.utilitarios.refresh();
     $('recRes').textContent = tn('rec.count', state.hist.length); // o resumo que aparece com o card fechado
     desenharListaReceitas(ctx, $('hist'), state.hist, t('rec.empty'), {
       aoMudar: render,

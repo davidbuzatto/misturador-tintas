@@ -9,7 +9,7 @@
  * - Só mexe em pedidos GET da própria origem; o resto (por exemplo, as páginas em `catalogos/`) segue pela rede.
  */
 
-const VERSAO = 'misturador-v2.1.1';
+const VERSAO = 'misturador-v2.2.0';
 
 const ARQUIVOS = [
   './',
@@ -18,6 +18,7 @@ const ARQUIVOS = [
   'package.json',
   'css/styles.css',
   'js/color/amostra.js',
+  'js/color/clarear.js',
   'js/color/convert.js',
   'js/color/corrigir.js',
   'js/color/deltaE.js',
@@ -62,6 +63,7 @@ const ARQUIVOS = [
   'js/ui/settings.js',
   'js/ui/suggestions.js',
   'js/ui/targets.js',
+  'js/ui/utilitarios.js',
   'dados/acrilex-cores-oficial.json',
   'dados/acrilex-linhas-cores.json',
   'dados/ak-cores.json',

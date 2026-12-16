@@ -51,6 +51,22 @@ input[type=range]{accent-color:var(--acc);width:100%}
 .gotas #gotasTxt b{font-size:18px;font-variant-numeric:tabular-nums}
 .diluir{margin-top:8px;padding-top:8px;border-top:1px solid var(--line)}
 #dilRazao[hidden]{display:none}
+#utilSec h3{margin:0 0 6px;font-size:14px}
+#utilOrigem[hidden]{display:none}
+.utilgrade{margin-top:8px}
+.utilgrupo{margin:10px 0 0}
+.utilnome{flex:1;min-width:150px}
+.utilescada{display:flex;gap:6px}
+.utildegrau{display:flex;flex-direction:column;align-items:center;gap:2px;font-size:12px;padding:3px}
+span.utildegrau{color:var(--dim);border:1px solid transparent}
+.utilamostra{display:block;width:38px;height:32px;border-radius:6px;border:1px solid var(--line)}
+/* seletor de linha: a marca, em tom mais claro, aparece dentro da caixa, antes da linha escolhida */
+.sellinha{position:relative;display:inline-block}
+.sellinha select{-webkit-text-fill-color:transparent}
+.sellinha optgroup,.sellinha option{-webkit-text-fill-color:var(--ink);background:var(--card)}
+.selmarca{position:absolute;left:9px;top:50%;transform:translateY(-50%);white-space:nowrap;pointer-events:none}
+.selmarca span{color:var(--dim)}
+.selmarca b{color:var(--ink);font-weight:400}
 .fixsw{width:28px;height:28px;border-radius:6px;border:1px solid var(--line)}
 .resumo{margin-top:10px}
 .resumo .big{height:64px}

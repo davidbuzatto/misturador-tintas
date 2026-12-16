@@ -6,7 +6,7 @@
  */
 
 import { t, tn } from '../i18n/index.js';
-import { $, esc, setRotulo } from './dom.js';
+import { $, esc, mostrarMarca, preencherLinhas, textoDaLinha } from './dom.js';
 import { confirmar } from './dialogo.js';
 
 /**
@@ -104,28 +104,6 @@ export function createIngredients(ctx) {
     ctx.update();
   }
 
-  /** Preenche o seletor de linha de tintas, agrupado por marca. */
-  function fillSets() {
-    const sel = $('ingSet');
-    sel.innerHTML = '';
-    let grupo = null;
-    let marca = '';
-    // marcas em ordem alfabética (a ordem das linhas dentro de cada marca é a de `data/sets.js`)
-    const ordenadas = [...ctx.sets.list].sort((a, b) => a.marca.localeCompare(b.marca, 'pt', { sensitivity: 'base' }));
-    ordenadas.forEach((s) => {
-      if (s.marca !== marca) {
-        marca = s.marca;
-        grupo = document.createElement('optgroup');
-        grupo.label = marca;
-        sel.appendChild(grupo);
-      }
-      const o = document.createElement('option');
-      o.value = s.id;
-      o.textContent = setRotulo(s);
-      grupo.appendChild(o);
-    });
-  }
-
   /**
    * Escolhe a linha de tintas dos ingredientes (sem tocar na mistura): prepara os espectros e
    * atualiza o seletor e o texto de apoio.
@@ -135,9 +113,8 @@ export function createIngredients(ctx) {
     const s = ctx.sets.prepare(id);
     state.ingSet = s.id;
     $('ingSet').value = s.id;
-    $('ingSetInfo').textContent =
-      t('mix.set.info', { n: s.paints.length, quimica: t(`chem.${s.quimica}`) }) +
-      (s.excluidas ? t('mix.set.hidden', { n: s.excluidas }) : '');
+    mostrarMarca($('ingSet'), s.marca);
+    $('ingSetInfo').textContent = textoDaLinha(s);
   }
 
   /**
@@ -151,7 +128,7 @@ export function createIngredients(ctx) {
 
   /** Liga os eventos dos controles estáticos da seção. */
   function bind() {
-    fillSets();
+    preencherLinhas($('ingSet'), ctx.sets.list);
     setSet(state.ingSet);
     $('ingSet').onchange = async function () {
       const novo = this.value;
@@ -195,7 +172,7 @@ export function createIngredients(ctx) {
 
   /** Redesenha tudo com os textos do idioma atual. */
   function refresh() {
-    fillSets();
+    preencherLinhas($('ingSet'), ctx.sets.list);
     setSet(state.ingSet);
     render();
   }

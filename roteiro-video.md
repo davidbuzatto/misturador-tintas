@@ -136,7 +136,12 @@ confirmação."
 marca, datas e notas. As receitas do projeto são cópias, então você pode ajustá-las sem mexer nas salvas. Dá para
 reordenar tanto as receitas quanto os projetos, e exportar um projeto sozinho."
 
-## 8. Card 7: backup (13:15–14:30)
+## 7b. Card 7: utilitários
+
+Abra o card **Utilitários**, escolha uma cor (do catálogo, das receitas salvas ou de um projeto), clique em **Clarear** e
+em **Escurecer**, mostre os selos ("mesmo tom", "muda o tom") e toque numa amostra para levá-la ao card 1.
+
+## 8. Card 8: backup (13:15–14:30)
 
 **Mostrar:**
 1. **Exportar backup**: o arquivo leva as receitas salvas, os projetos (com as receitas deles) e as tintas "tenho".
@@ -146,7 +151,7 @@ reordenar tanto as receitas quanto os projetos, e exportar um projeto sozinho."
    **projeto novo**, e sugere o nome do projeto a partir do nome do arquivo.
 4. O arquivo de um projeto, vindo de "Exportar projeto", volta pelo mesmo botão.
 
-**Fala:** "O backup fica no card 7. Ele guarda as suas receitas, os seus projetos e as tintas que você marcou. Importar
+**Fala:** "O backup fica no card 8. Ele guarda as suas receitas, os seus projetos e as tintas que você marcou. Importar
 nunca apaga nada: só soma ao que você já tem. Se você tem backups de modelos antigos, importe-os e escolha 'projeto novo':
 cada modelo vira um projeto com as suas receitas."
 

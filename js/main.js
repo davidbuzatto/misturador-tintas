@@ -28,6 +28,7 @@ import { createRecipes } from './ui/recipes.js';
 import { createResult } from './ui/result.js';
 import { createSuggestions } from './ui/suggestions.js';
 import { createTargets } from './ui/targets.js';
+import { createUtilitarios } from './ui/utilitarios.js';
 
 /**
  * Contexto compartilhado entre os módulos de interface.
@@ -107,6 +108,7 @@ async function init() {
   ctx.ui.recipes = createRecipes(ctx);
   ctx.ui.projetos = createProjetos(ctx);
   ctx.ui.equivalents = createEquivalents(ctx);
+  ctx.ui.utilitarios = createUtilitarios(ctx);
   ctx.ui.parceiros = createParceiros();
   ctx.ui.about = createAbout(ctx);
   ctx.ui.help = createHelp(ctx);
@@ -117,6 +119,7 @@ async function init() {
   ctx.mostrarTenho = () => {
     ctx.ui.targets.renderGrid();
     ctx.ui.picker.refresh();
+    ctx.ui.utilitarios.refresh();
     if (ctx.ui.catalogo) ctx.ui.catalogo.refresh();
   };
   ctx.update = () => {
